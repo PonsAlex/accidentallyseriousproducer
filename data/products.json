@@ -1886,5 +1886,16 @@
     "status": "active",
     "createdAt": "2026-11-27T22:50:14.084Z",
     "updatedAt": "2026-11-27T22:50:14.084Z"
+  },
+  {
+    "id": "godlike-loops-godlike-throw",
+    "slug": "godlike-loops-godlike-throw",
+    "programId": "godlike-loops",
+    "name": "GODLIKE THROW",
+    "category": "plugin",
+    "description": "GODLIKE THROW",
+    "status": "active",
+    "createdAt": "2026-11-28T21:44:06.225Z",
+    "updatedAt": "2026-11-28T21:44:06.225Z"
   }
 ]

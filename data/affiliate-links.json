@@ -1846,5 +1846,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-11-27T22:50:14.084Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-godlike-loops-godlike-throw",
+    "productId": "godlike-loops-godlike-throw",
+    "programId": "godlike-loops",
+    "destinationUrl": "https://godlikeloops.com/product/godlike-throw/",
+    "fallbackUrl": "https://godlikeloops.com/product/godlike-throw/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-28T21:44:06.225Z",
+    "allowFallback": true
   }
 ]
