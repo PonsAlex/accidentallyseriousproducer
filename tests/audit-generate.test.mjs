@@ -1,11 +1,46 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync, readdirSync } from "node:fs";
 import {
   describeShare,
   nextDeadline,
   renderAuditPage,
   summariseMonth
 } from "../scripts/audit-generate.mjs";
+
+// The audit closes the month it audits. Once the page exists, nothing else lands in
+// that radar: the November audit states "104 reviews between 2026-11-01 and
+// 2026-11-28", and a review published on the 30th would make that sentence false on a
+// page already published and argued from.
+//
+// October is the documented exception: its audit went out on the 25th and the radar
+// kept running for six more days, because the model was still being decided. From
+// November on an audit must say so — `closesMonth: true` is required, not assumed.
+test("an audit closes its month: nothing lands after it", () => {
+  const ledger = JSON.parse(readFileSync("data/reviews.json", "utf8")).reviews;
+  const files = readdirSync("data/audits").filter((name) => name.endsWith(".json"));
+
+  for (const file of files) {
+    const audit = JSON.parse(readFileSync(`data/audits/${file}`, "utf8"));
+    if (audit.month <= "2026-10") continue;
+
+    assert.equal(
+      audit.closesMonth,
+      true,
+      `data/audits/${file} must declare closesMonth: true — the audit closes the month`
+    );
+
+    const late = ledger.filter((row) => {
+      const published = String(row.publishedAt ?? "").slice(0, 10);
+      return published.slice(0, 7) === audit.month && published > audit.date;
+    });
+    assert.deepEqual(
+      late.map((row) => row.recordId),
+      [],
+      `${audit.month} is closed by its audit; these landed after ${audit.date}`
+    );
+  }
+});
 
 function review(overrides = {}) {
   return {

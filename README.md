@@ -84,7 +84,6 @@ cadence below governs.
 evening cut, not held behind a pending change, not waiting for anything else to be
 ready. The word is the editor's, and it means the finding is time-sensitive enough
 that the delay is the damage.
-
 This has been misunderstood twice, both times the same way: the item was merged
 promptly but the page still ordered reviews oldest-first, so it went live in
 fifty-fifth place and nobody saw it. **Published and buried is not published.** A
@@ -92,6 +91,15 @@ furo is only shipped when it is at the top of the page it lands on, which means 
 ordering is part of the shipment, not a follow-up. The radar now reads newest first
 precisely so that this cannot happen again.
 
+**The monthly audit closes the month it audits.** Once `data/audits/<month>.json` is
+published, that radar is finished: nothing else lands in it, and the month's count is
+frozen at whatever the audit stated. The audit is dated, so the check is mechanical —
+the test suite fails if a review carries a publication date later than its month's
+audit, unless the audit says `closesMonth: true` and is right about it.
+
+October is the exception that named the rule: its audit went out on the 25th and the
+radar kept running for six more days, so the page said twelve while the month said
+eighteen. From November on it does not happen.
 **Affiliate partner promotions are the standing exception.** Items from
 **W. A. Production**, **Carbonated** and **Sound Morph** ship the moment they are
 verified, without waiting for 20:00 and without the editor having to say so each
