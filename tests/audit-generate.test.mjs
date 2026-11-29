@@ -134,7 +134,7 @@ test("the page does not let a product name inject markup", () => {
     title: "Audit",
     deck: "Deck",
     opening: [],
-    defended: {},
+    defended: { x: "because it renders here" },
     demoted: {},
     mistakes: [],
     closing: []
