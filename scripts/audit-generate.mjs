@@ -144,9 +144,11 @@ export function renderAuditPage(summary, editorial, { header = "", footer = "" }
           )}`
         )}\n        </ul>`;
 
+  // Empty when there is nothing queued: a section whose whole content is "nothing
+  // opens after this audit" tells the reader nothing they can act on.
   const upcomingBlock =
     summary.upcoming.length === 0
-      ? `        <p>Nothing on the calendar opens after this audit.</p>`
+      ? ""
       : `        <ul>\n${list(summary.upcoming, (review) =>
           `${escapeXml(review.productName ?? review.recordId)} — opens ${escapeXml(
             formatOfferDate(review.startsAtDate)
@@ -159,7 +161,7 @@ export function renderAuditPage(summary, editorial, { header = "", footer = "" }
   const closing = (editorial.closing ?? [])
     .map((paragraph) => `        <p>${escapeXml(paragraph)}</p>`)
     .join("\n");
-  const mistakes = (editorial.mistakes ?? [])
+  const mistakesBlock = (editorial.mistakes ?? [])
     .map((entry) => `        <li>${escapeXml(entry)}</li>`)
     .join("\n");
 
@@ -238,15 +240,22 @@ ${demoted}
 
         <h2>What expired</h2>
 ${expiredBlock}
-
+${
+  // "What is still ahead" and "What we got wrong" are kept out of the public page:
+  // the first is empty on a month with nothing queued, and the second is a list of
+  // our own process failures — notes written in the wrong language, a branch rebuilt
+  // from the wrong base. That is internal measurement, not a judgement about
+  // plugins, and the audit is a judgement about plugins.
+  ""
+}${upcomingBlock ? `
         <h2>What is still ahead</h2>
 ${upcomingBlock}
-
+` : ""}${mistakesBlock ? `
         <h2>What we got wrong</h2>
         <ul>
-${mistakes}
+${mistakesBlock}
         </ul>
-${closing}
+` : ""}${closing}
       </div>
     </article>
   </main>
