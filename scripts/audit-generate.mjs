@@ -105,23 +105,26 @@ export function renderAuditPage(summary, editorial, { header = "", footer = "" }
     )
     .join("\n");
 
-  const fireList = summary.reviews
-    .filter((review) => review.verdict === "Fire")
+  // Only the ones with a sentence get printed. In October every Fire could be
+  // defended one by one; in November there were fifty, and a list of fifty names
+  // with six comments is a list, not an audit.
+  const fireReviews = summary.reviews.filter((review) => review.verdict === "Fire");
+  const fireNamed = fireReviews.filter((review) => editorial.defended?.[review.recordId]);
+  const fireList = fireNamed
     .map((review) => {
-      const line = editorial.defended?.[review.recordId];
-      return `        <li><strong>${escapeXml(review.productName ?? review.recordId)}</strong>${
-        line ? ` — ${escapeXml(line)}` : ""
-      }</li>`;
+      const line = editorial.defended[review.recordId];
+      return `        <li><strong>${escapeXml(review.productName ?? review.recordId)}</strong> — ${escapeXml(line)}</li>`;
     })
     .join("\n");
 
-  const demoted = summary.reviews
-    .filter((review) => review.verdict !== "Fire")
+  const demotedReviews = summary.reviews.filter((review) => review.verdict !== "Fire");
+  const demotedNamed = demotedReviews.filter((review) => editorial.demoted?.[review.recordId]);
+  const demoted = demotedNamed
     .map((review) => {
-      const line = editorial.demoted?.[review.recordId];
+      const line = editorial.demoted[review.recordId];
       return `        <li><strong>${escapeXml(review.verdict)}</strong> · ${escapeXml(
         review.productName ?? review.recordId
-      )}${line ? ` — ${escapeXml(line)}` : ""}</li>`;
+      )} — ${escapeXml(line)}</li>`;
     })
     .join("\n");
 
@@ -222,11 +225,13 @@ ${verdictRows}
         </p>
 
         <h2>The ones we would defend</h2>
+        <p class="audit-aside">${fireNamed.length} of the ${fireReviews.length} called Fire, named. The rest we would still play, and would not argue for.</p>
         <ul>
 ${fireList}
         </ul>
 
         <h2>The ones we put down</h2>
+        <p class="audit-aside">${demotedNamed.length} of the ${demotedReviews.length} that were not called Fire, and why.</p>
         <ul>
 ${demoted}
         </ul>

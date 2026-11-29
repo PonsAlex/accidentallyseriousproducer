@@ -1,0 +1,42 @@
+{
+  "slug": "audit-novembro-26",
+  "month": "2026-11",
+  "date": "2026-11-29",
+  "eyebrow": "Plugin Audit",
+  "title": "Plugin Audit: November 2026",
+  "deck": "A hundred and four finds, fifty of them called Fire. This is where we check that number instead of defending it.",
+  "opening": [
+    "A hundred and four things landed on the radar in November, published over twenty-eight days. In October the same exercise produced twelve.",
+    "Fifty of the hundred and four are Fire, forty-three Stash, eleven Digital Furniture. Nothing was called Nah, which is the first number in this audit that is not a compliment — either the filter upstream is doing its job, or the radar stopped saying no."
+  ],
+  "ratioNote": "Half of a dozen is a coin. Half of a hundred is a description of what the filter lets through, and it is worth reading as one.",
+  "defended": {
+    "newfangled-obliterate-2": "It exists because the developer refused to fix a bug. That is not a marketing story, it is why the plugin sounds the way it does.",
+    "crlff-qr-250": "A $99 reverb free until January 2027, with a sentence that promises it will never be free again. A deadline with teeth is worth more than a countdown.",
+    "goeran-meyer-zenith": "A twelve-module mastering chain, no account, no licence key, and the page says it stays free. Nothing else in the month is that complete and that unguarded.",
+    "martinic-eclipser": "It solves a problem that had no free answer: muxing ten channels, Atmos bed included, into a file YouTube accepts.",
+    "full-bucket-mps": "No price anywhere on the page, because there is no price, and it still ships builds for Akai MPC and Force.",
+    "ik-tonemodels-parametric": "Capture that models how the controls respond instead of photographing one setting — and given away to people who already bought the hardware."
+  },
+  "demoted": {
+    "tone-empire-optored": "A $79 compressor for nothing with a code that is not printed on the vendor's own page and has no confirmed expiry. We published a guess and called it a date.",
+    "ujam-vogue": "Written as a courtesy to another shop's customers. The signup is open, but the offer belongs to someone else's list.",
+    "apd-free-black-friday-mega-bundle": "Seventeen items worth $709. Bundles like this are where a shop clears what it cannot move, and the arithmetic is the only thing we checked.",
+    "steinberg-classics": "Legacy instruments with legacy installers — and we demoted it in October. Promoting it again in November is a mistake, listed below.",
+    "zero-g-total-bass-drums": "It needs the full Kontakt. The free library and the real cost differ by the price of Kontakt.",
+    "safari-audio-gorilla-drive": "A $9.99 saturation with a creator code. Fine at what it does, and not Fire."
+  },
+  "mistakes": [
+    "Twenty-eight of the hundred and four verdict notes were written in Portuguese on a site that is entirely in English. They render as the Verdict line on every card, so the leak was on the page, not buried in the data.",
+    "The Waves scoop went up promptly and landed fifty-fifth, because the radar still ordered reviews oldest-first. Published and buried is not published, and the fix took two hours to notice.",
+    "A claim that the Classics collection now included Model-E was drafted before it was checked. The page lists five instruments and none of them is Model-E; the card went out without the claim, but the order was backwards.",
+    "Minimal Audio's Static was rejected as '$10, not free' when the page carried a free badge beside the struck-through price. The editor's screenshot corrected it.",
+    "Steinberg Classics was demoted in October and promoted to Fire in November, which means the November decision ignored the October audit.",
+    "Four branches had to be rebuilt from main in one week — one contaminated by a commit that had already merged, one born from a stale origin/main. None of it reached a reader; all of it cost content time."
+  ],
+  "closing": [
+    "Eleven offers expired in November and the badge fired on its own at the next build. That is the first month the mechanism did what it was built for, and it only works because someone publishes.",
+    "Seventy-six of the hundred and four carry no end date. That is not carelessness: the model requires a deadline and the vendors do not publish one, which is the schema question this audit keeps deferring.",
+    "Next audit: the last Sunday of December, the 27th."
+  ]
+}
