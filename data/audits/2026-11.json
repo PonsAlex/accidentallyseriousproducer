@@ -2,6 +2,7 @@
   "slug": "audit-novembro-26",
   "month": "2026-11",
   "date": "2026-11-29",
+  "closesMonth": true,
   "eyebrow": "Plugin Audit",
   "title": "Plugin Audit: November 2026",
   "deck": "A hundred and four finds, fifty of them called Fire. This is where we check that number instead of defending it.",
