@@ -27,17 +27,7 @@
     "zero-g-total-bass-drums": "It needs the full Kontakt. The free library and the real cost differ by the price of Kontakt.",
     "safari-audio-gorilla-drive": "A $9.99 saturation with a creator code. Fine at what it does, and not Fire."
   },
-  "mistakes": [
-    "Twenty-eight of the hundred and four verdict notes were written in Portuguese on a site that is entirely in English. They render as the Verdict line on every card, so the leak was on the page, not buried in the data.",
-    "The Waves scoop went up promptly and landed fifty-fifth, because the radar still ordered reviews oldest-first. Published and buried is not published, and the fix took two hours to notice.",
-    "A claim that the Classics collection now included Model-E was drafted before it was checked. The page lists five instruments and none of them is Model-E; the card went out without the claim, but the order was backwards.",
-    "Minimal Audio's Static was rejected as '$10, not free' when the page carried a free badge beside the struck-through price. The editor's screenshot corrected it.",
-    "Steinberg Classics was demoted in October and promoted to Fire in November, which means the November decision ignored the October audit.",
-    "Four branches had to be rebuilt from main in one week — one contaminated by a commit that had already merged, one born from a stale origin/main. None of it reached a reader; all of it cost content time."
-  ],
   "closing": [
-    "Eleven offers expired in November and the badge fired on its own at the next build. That is the first month the mechanism did what it was built for, and it only works because someone publishes.",
-    "Seventy-six of the hundred and four carry no end date. That is not carelessness: the model requires a deadline and the vendors do not publish one, which is the schema question this audit keeps deferring.",
     "Next audit: the last Sunday of December, the 27th."
   ]
 }
