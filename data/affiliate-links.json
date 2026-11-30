@@ -667,7 +667,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-10T14:07:04.852Z",
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -678,7 +678,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-10T14:07:04.852Z",
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -689,7 +689,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-10T14:07:04.852Z",
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -887,7 +887,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-12T12:59:36.882Z",
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -1448,7 +1448,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-21T13:47:38.252Z",
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -1856,6 +1856,105 @@
     "status": "active",
     "requiresReview": false,
     "lastVerifiedAt": "2026-11-28T21:44:06.225Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-instachord-2-and-expansions",
+    "productId": "wa-production-instachord-2-and-expansions",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/instachord-2-and-expansions#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-psychopan",
+    "productId": "wa-production-psychopan",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/psychopan#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-imperfect",
+    "productId": "wa-production-imperfect",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/imperfect#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-xtt-by-vinai",
+    "productId": "wa-production-xtt-by-vinai",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/xtt-by-vinai#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-nanobeast",
+    "productId": "wa-production-nanobeast",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/nanobeast#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-make-me-scream-2",
+    "productId": "wa-production-make-me-scream-2",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/make-me-scream-2#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-w-a-production-black-friday-2026-bundle",
+    "productId": "wa-production-w-a-production-black-friday-2026-bundle",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/bundles/view/w-a-production-black-friday-2026-bundle#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-unitedplugins-black-friday-2026-bundle",
+    "productId": "wa-production-unitedplugins-black-friday-2026-bundle",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/bundles/view/unitedplugins-black-friday-2026-bundle#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-meldaproduction-black-friday-2026-bundle",
+    "productId": "wa-production-meldaproduction-black-friday-2026-bundle",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/bundles/view/meldaproduction-black-friday-2026-bundle#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
   }
 ]
