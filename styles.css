@@ -2449,3 +2449,158 @@ asp-partner-banner {
   color: var(--muted);
   line-height: 1.5;
 }
+
+/* ── Plugin Audit, magazine edition ───────────────────────────────────────────
+   The audit is graded, not counted: five tiers, each with its meaning, and the
+   products under it. The layout carries that hierarchy — a ruled tier header, then
+   a grid, so a reader can scan the ranking without reading a paragraph first. */
+
+.audit-magazine .article-header {
+  border-bottom: 2px solid var(--ink, #111);
+  padding-bottom: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.audit-lede {
+  font-size: clamp(1.06rem, 2.1vw, 1.24rem);
+  line-height: 1.62;
+  max-width: 34em;
+}
+
+.audit-lede::first-letter {
+  float: left;
+  font-size: 3.1em;
+  line-height: 0.86;
+  padding: 0.06em 0.12em 0 0;
+  font-weight: 700;
+}
+
+.audit-criteria {
+  margin: 2.6rem 0;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid var(--line, #d8d4cc);
+  background: var(--paper, #f7f4ee);
+}
+
+.audit-criteria h2 {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0 0 0.7rem;
+}
+
+.audit-criteria ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+
+.audit-criteria li::before {
+  content: "·";
+  margin-right: 0.5rem;
+  opacity: 0.55;
+}
+
+.audit-tier {
+  margin-top: 3.4rem;
+}
+
+.audit-tier-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+  border-top: 3px solid var(--ink, #111);
+  padding-top: 0.7rem;
+  margin-bottom: 1.6rem;
+}
+
+.audit-tier-header h2 {
+  font-size: clamp(1.5rem, 3.6vw, 2.1rem);
+  line-height: 1.05;
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.audit-tier-meaning {
+  font-size: 0.9rem;
+  opacity: 0.72;
+  margin: 0;
+}
+
+.audit-product {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line, #d8d4cc);
+}
+
+@media (min-width: 720px) {
+  .audit-tier {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.6rem;
+  }
+  .audit-tier-header {
+    grid-column: 1 / -1;
+  }
+}
+
+.audit-product-maker {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.66;
+  margin: 0;
+}
+
+.audit-product h3 {
+  font-size: 1.12rem;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.audit-product-description {
+  margin: 0;
+  font-size: 0.94rem;
+  opacity: 0.86;
+}
+
+.audit-product-verdict {
+  margin: 0.15rem 0 0;
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--accent, #c8452f);
+  font-style: italic;
+  font-size: 0.96rem;
+}
+
+.audit-product-echo {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  opacity: 0.55;
+}
+
+.audit-colophon {
+  margin-top: 3.6rem;
+  padding-top: 1.4rem;
+  border-top: 3px solid var(--ink, #111);
+}
+
+.audit-note {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  opacity: 0.68;
+  max-width: 46em;
+}
+
+.audit-tagline {
+  font-size: 1.02rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  margin: 1.2rem 0 0.4rem;
+}
