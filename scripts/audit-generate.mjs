@@ -282,8 +282,153 @@ Options:
 Numbers come from the ledger and are not negotiable. Everything the audit
 asserts as judgement comes from the decisions file.`;
 
-export function parseArgs(argv) {
-  const options = {
+/**
+ * The magazine shape. The month is graded into tiers instead of being counted: the
+ * audit already knows the numbers, and what a reader wants from an audit is the
+ * ranking and the reason, not another table.
+ *
+ * This is a second reading, deliberately: the radar's verdict is a first reaction
+ * written in a minute, and the audit is the same judgement a fortnight later with
+ * the whole month in view. Where they disagree, the page says so on the product.
+ */
+/**
+ * Fire, Stash and Digital Furniture are the radar's first reaction; the audit grades
+ * the same month later. They are different scales, so only a real disagreement earns
+ * a line on the card — a Fire that the audit puts at the bottom, or the reverse.
+ */
+function radarVerdictDisagrees(radarVerdict, classification) {
+  if (!radarVerdict) return false;
+  const bottom = classification === "Niche" || classification === "Low Impact";
+  if (radarVerdict === "Fire") return bottom;
+  return classification === "Editor's Pick";
+}
+export function renderMagazinePage(audit, summary, { header = "", footer = "" } = {}) {
+  const canonical = `https://accidentallyseriousproducer.com/articles/${audit.slug}.html`;
+  const title = `${audit.publication}: ${audit.month.replace("-", " ")}`;
+  const monthLabel = audit.month.replace("-", " ");
+  const deck = audit.editionVerdict?.title ?? audit.tagline ?? "";
+
+  const criteria = (audit.criteria ?? [])
+    .map((item) => `          <li>${escapeXml(item)}</li>`)
+    .join("\n");
+
+  const tiers = (audit.groups ?? [])
+    .map((group) => {
+      const meaning =
+        audit.classifications?.find((entry) => entry.name === group.classification)?.meaning ?? "";
+      const products = group.products
+        .map((product) => {
+          const parts = [
+            product.manufacturer
+              ? `          <p class="audit-product-maker">${escapeXml(product.manufacturer)}</p>`
+              : "",
+            `          <h3>${escapeXml(product.name)}</h3>`,
+            product.description
+              ? `          <p class="audit-product-description">${escapeXml(product.description)}</p>`
+              : "",
+            product.verdict
+              ? `          <p class="audit-product-verdict">${escapeXml(product.verdict)}</p>`
+              : "",
+            // The radar said one thing and the audit says another. The two scales are
+            // different vocabularies, so only a real disagreement is worth the line:
+            // a Fire graded Niche or Low Impact, or something that was not Fire
+            // graded the edition's best.
+            radarVerdictDisagrees(product.radarVerdict, group.classification)
+              ? `          <p class="audit-product-echo">The radar called this ${escapeXml(product.radarVerdict)}.</p>`
+              : ""
+          ].filter(Boolean);
+          return `        <article class="audit-product">\n${parts.join("\n")}\n        </article>`;
+        })
+        .join("\n");
+
+      return `      <section class="audit-tier">
+        <header class="audit-tier-header">
+          <h2>${escapeXml(group.classification)}</h2>
+          ${meaning ? `<p class="audit-tier-meaning">${escapeXml(meaning)}</p>` : ""}
+        </header>
+${products}
+      </section>`;
+    })
+    .join("\n");
+
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>${escapeXml(title)} | ${SITE_NAME}</title>
+  <meta name="description" content="${escapeXml(deck)}">
+  <link rel="canonical" href="${canonical}">
+  <link rel="alternate" type="application/atom+xml" title="${SITE_NAME}" href="/feed.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="${escapeXml(title)}">
+  <meta property="og:description" content="${escapeXml(deck)}">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:site_name" content="${SITE_NAME}">
+
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": ${JSON.stringify(title)},
+    "description": ${JSON.stringify(deck)},
+    "datePublished": "${audit.date}",
+    "dateModified": "${audit.date}",
+    "author": { "@type": "Person", "name": "ASP" },
+    "publisher": { "@type": "Organization", "name": ${JSON.stringify(SITE_NAME)} },
+    "mainEntityOfPage": "${canonical}"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  ${header}
+
+  <main id="main-content" tabindex="-1">
+    <article class="article-page audit-magazine">
+      <header class="article-header shell narrow">
+        <p class="eyebrow">${escapeXml(audit.publication)}</p>
+        <h1>${escapeXml(monthLabel)}</h1>
+        <p class="article-deck">${escapeXml(deck)}</p>
+        <p class="section-note">${escapeXml(audit.source ?? "")} · Independent editorial review · ${escapeXml(audit.date)}</p>
+      </header>
+
+      <div class="shell narrow article-body">
+        ${audit.editionVerdict?.summary ? `<p class="audit-lede">${escapeXml(audit.editionVerdict.summary)}</p>` : ""}
+
+        ${
+          criteria
+            ? `<aside class="audit-criteria">
+          <h2>How we judge</h2>
+          <ul>
+${criteria}
+          </ul>
+        </aside>`
+            : ""
+        }
+
+${tiers}
+
+        <footer class="audit-colophon">
+          ${audit.editorialNote ? `<p class="audit-note">${escapeXml(audit.editorialNote)}</p>` : ""}
+          ${audit.tagline ? `<p class="audit-tagline">${escapeXml(audit.tagline)}</p>` : ""}
+          <p class="audit-note">The audit closes the month: ${summary.total} reviews, published between ${escapeXml(String(summary.firstPublished ?? "").slice(0, 10))} and ${escapeXml(String(summary.lastPublished ?? "").slice(0, 10))}.</p>
+        </footer>
+      </div>
+    </article>
+  </main>
+
+  ${footer}
+</body>
+</html>
+`;
+}
+
+export function parseArgs(argv) {  const options = {
     month: null,
     decisions: null,
     reviews: path.join(rootDirectory, "data", "reviews.json"),
@@ -366,7 +511,10 @@ async function main() {
 
   const homeHtml = await readFile(path.join(rootDirectory, "index.html"), "utf8");
   const chrome = extractChrome(homeHtml);
-  const html = renderAuditPage(summary, editorial, chrome);
+  // Two shapes: the counted audit of October, and the graded magazine of November.
+  const html = Array.isArray(editorial.groups) && editorial.groups.length > 0
+    ? renderMagazinePage(editorial, summary, chrome)
+    : renderAuditPage(summary, editorial, chrome);
 
   // The filename follows the slug, because the canonical URL is built from it: a
   // page whose canonical names a file that does not exist is worse than no page.
