@@ -302,10 +302,21 @@ function radarVerdictDisagrees(radarVerdict, classification) {
   if (radarVerdict === "Fire") return bottom;
   return classification === "Editor's Pick";
 }
+const MONTH_NAMES = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December"
+];
+
+/** "2026-11" is a filing code, not a month. The masthead says November 2026. */
+export function spellMonth(month) {
+  const [year, index] = String(month ?? "").split("-");
+  const name = MONTH_NAMES[Number(index) - 1];
+  return name ? `${name} ${year}` : String(month ?? "");
+}
 export function renderMagazinePage(audit, summary, { header = "", footer = "" } = {}) {
   const canonical = `https://accidentallyseriousproducer.com/articles/${audit.slug}.html`;
-  const title = `${audit.publication}: ${audit.month.replace("-", " ")}`;
-  const monthLabel = audit.month.replace("-", " ");
+  const monthLabel = spellMonth(audit.month);
+  const title = `${audit.publication}: ${monthLabel}`;
   const deck = audit.editionVerdict?.title ?? audit.tagline ?? "";
 
   const criteria = (audit.criteria ?? [])
