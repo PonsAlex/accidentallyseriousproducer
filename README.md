@@ -100,6 +100,26 @@ audit, unless the audit says `closesMonth: true` and is right about it.
 October is the exception that named the rule: its audit went out on the 25th and the
 radar kept running for six more days, so the page said twelve while the month said
 eighteen. From November on it does not happen.
+
+**The audit's shape is the November 2026 edition.** `data/audits/2026-11.json` is the
+template, and later months copy it unless the editor asks for something else or the
+month breaks it:
+
+```
+masthead        Plugin Audit: <Month> <Year>, decked with the edition's verdict
+lede            one paragraph: what the month argued, not what it counted
+criteria        the five we judge by, stated once
+five tiers      Editor's Pick · Worth Exploring · Interesting · Niche · Low Impact,
+                each with its meaning and its products
+product         maker in small caps, name, what it is, the sentence giving the grade
+divergence      where the audit and the radar disagree in a way a reader would
+                notice, the card says so — "The radar called this Fire."
+colophon        the editorial note and the tagline
+```
+
+It is a judgement about plugins, not a report on the pipeline: no numbers table, no
+list of what expired, and nothing about how the site is built. Those live in the deals
+page, the radar and the commits.
 **Affiliate partner promotions are the standing exception.** Items from
 **W. A. Production**, **Carbonated** and **Sound Morph** ship the moment they are
 verified, without waiting for 20:00 and without the editor having to say so each
