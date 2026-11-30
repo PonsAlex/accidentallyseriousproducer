@@ -85,15 +85,15 @@
     "requiresReview": false,
     "headline": "Officially started: every plugin in the store is at least 60% off for the whole of November. Every order also carries a free plugin of your choice — MTurboDelay, worth $215, VocalShaper or Put Me On Drums by K-391 — until 2 December.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": null,
     "regularPrice": null,
     "currency": null,
     "discountPercent": null,
-    "dateConfidence": "low",
+    "dateConfidence": "medium",
     "contentConfidence": "high",
     "createdAt": "2026-11-06T15:39:32.676Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:30:00.000Z",
     "regularPriceSource": null,
     "placement": "partner-shelf",
     "placementOrder": 1
@@ -240,15 +240,15 @@
     "placementOrder": 6,
     "headline": "Modulo at $12 instead of $49.9 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 12,
     "regularPrice": 49.9,
     "currency": "USD",
     "discountPercent": 76,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-12T12:59:36.882Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-soundmorph-fire-water-bundle-2026",
@@ -574,7 +574,7 @@
     "placementOrder": 2,
     "headline": "Everything they make, in one purchase: $399 against $4,990.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": 399,
     "regularPrice": 4990,
     "currency": "USD",
@@ -582,7 +582,7 @@
     "dateConfidence": "medium",
     "contentConfidence": "high",
     "createdAt": "2026-11-21T13:47:38.252Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-deluxe-vocal-bundle-black-friday-2026",
@@ -594,7 +594,7 @@
     "placementOrder": 3,
     "headline": "A whole vocal chain for $9.90 against $364 — the steepest cut on the shelf this week.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": 9.9,
     "regularPrice": 364,
     "currency": "USD",
@@ -602,7 +602,7 @@
     "dateConfidence": "medium",
     "contentConfidence": "high",
     "createdAt": "2026-11-21T13:47:38.252Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-chopbeast-2-black-friday-2026",
@@ -614,7 +614,7 @@
     "placementOrder": 4,
     "headline": "Chop, flip and rearrange samples: $12.90 against $79.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": 12.9,
     "regularPrice": 79,
     "currency": "USD",
@@ -622,7 +622,7 @@
     "dateConfidence": "medium",
     "contentConfidence": "high",
     "createdAt": "2026-11-21T13:47:38.252Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-instacomposer-4-black-friday-2026",
@@ -634,15 +634,15 @@
     "placementOrder": 5,
     "headline": "InstaComposer 4 at $29.9 instead of $129 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 29.9,
     "regularPrice": 129,
     "currency": "USD",
     "discountPercent": 77,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-21T13:47:38.252Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-soundmorph-robotic-lifeforms-2-2026",
@@ -741,10 +741,10 @@
     "regularPrice": 699,
     "currency": "USD",
     "discountPercent": 96,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-ultimate-synths-bundle-black-friday-2026",
@@ -754,15 +754,15 @@
     "requiresReview": false,
     "headline": "Ultimate Synths Bundle at $36 instead of $1050 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 36,
     "regularPrice": 1050,
     "currency": "USD",
     "discountPercent": 97,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-psychopan-black-friday-2026",
@@ -772,15 +772,15 @@
     "requiresReview": false,
     "headline": "PsychoPan at $14.9 instead of $49.9 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 14.9,
     "regularPrice": 49.9,
     "currency": "USD",
     "discountPercent": 70,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-imperfect-black-friday-2026",
@@ -790,15 +790,15 @@
     "requiresReview": false,
     "headline": "Imperfect at $9.9 instead of $89 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 9.9,
     "regularPrice": 89,
     "currency": "USD",
     "discountPercent": 89,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-mixboss-black-friday-2026",
@@ -808,15 +808,15 @@
     "requiresReview": false,
     "headline": "MixBoss at $12.9 instead of $59.9 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 12.9,
     "regularPrice": 59.9,
     "currency": "USD",
     "discountPercent": 78,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-xtt-by-vinai-black-friday-2026",
@@ -826,15 +826,15 @@
     "requiresReview": false,
     "headline": "XTT by VINAI at $9.9 instead of $39.9 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 9.9,
     "regularPrice": 39.9,
     "currency": "USD",
     "discountPercent": 75,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-nanobeast-black-friday-2026",
@@ -844,15 +844,15 @@
     "requiresReview": false,
     "headline": "NanoBeast at $9.9 instead of $49.9 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": 9.9,
     "regularPrice": 49.9,
     "currency": "USD",
     "discountPercent": 80,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-make-me-scream-2-black-friday-2026",
@@ -862,15 +862,15 @@
     "requiresReview": false,
     "headline": "Make Me Scream 2 at $9.9 instead of $69 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": 9.9,
     "regularPrice": 69,
     "currency": "USD",
     "discountPercent": 86,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-detroubler-black-friday-2026",
@@ -880,15 +880,15 @@
     "requiresReview": false,
     "headline": "Detroubler at $9.9 instead of $39.9 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 9.9,
     "regularPrice": 39.9,
     "currency": "USD",
     "discountPercent": 75,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-w-a-production-black-friday-2026-bundle-black-friday-2026",
@@ -896,14 +896,14 @@
     "affiliateLinkId": "link-wa-production-w-a-production-black-friday-2026-bundle",
     "publicationStatus": "published",
     "requiresReview": false,
-    "headline": "W. A. Production Black Friday 2026 Bundle at $29.9 instead of $1636 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
+    "headline": "The $1,636 W. A. Production Black Friday bundle at $29.90 — its own countdown has not been confirmed, so it is filed as ending tonight.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "promoPrice": 29.9,
     "regularPrice": 1636,
     "currency": "USD",
     "discountPercent": 98,
-    "dateConfidence": "medium",
+    "dateConfidence": "low",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
     "updatedAt": "2026-11-30T21:00:00.000Z"
@@ -916,15 +916,15 @@
     "requiresReview": false,
     "headline": "UnitedPlugins Black Friday 2026 Bundle at $69 instead of $360 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 69,
     "regularPrice": 360,
     "currency": "USD",
     "discountPercent": 81,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "promo-wa-production-meldaproduction-black-friday-2026-bundle-black-friday-2026",
@@ -934,14 +934,14 @@
     "requiresReview": false,
     "headline": "MeldaProduction Black Friday 2026 Bundle at $59 instead of $235 — the Black Friday run continues through Cyber Monday Week and ends with the year.",
     "startsAt": null,
-    "endsAt": "2026-12-31T23:59:59-03:00",
+    "endsAt": "2026-12-07T23:59:59-03:00",
     "promoPrice": 59,
     "regularPrice": 235,
     "currency": "USD",
     "discountPercent": 75,
-    "dateConfidence": "medium",
+    "dateConfidence": "high",
     "contentConfidence": "high",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   }
 ]

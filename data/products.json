@@ -1926,13 +1926,13 @@
     "id": "wa-production-imperfect",
     "slug": "wa-production-imperfect",
     "programId": "wa-production",
-    "name": "Imperfect",
+    "name": "Imperfect 1.6",
     "category": "plugin",
-    "description": "W.A. Production Imperfect",
+    "description": "W.A. Production Imperfect 1.6 synthesizer",
     "developer": "W. A. Production",
     "status": "active",
     "createdAt": "2026-11-30T21:00:00.000Z",
-    "updatedAt": "2026-11-30T21:00:00.000Z"
+    "updatedAt": "2026-11-30T21:30:00.000Z"
   },
   {
     "id": "wa-production-xtt-by-vinai",
