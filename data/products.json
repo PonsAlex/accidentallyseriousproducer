@@ -2005,5 +2005,49 @@
     "status": "active",
     "createdAt": "2026-11-30T21:00:00.000Z",
     "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "plugin-boutique-bloom-palette-object-lite",
+    "slug": "plugin-boutique-bloom-palette-object-lite",
+    "programId": "plugin-boutique",
+    "name": "Bloom Palette Object Lite",
+    "category": "plugin",
+    "description": "Bloom Palette Object Lite",
+    "status": "active",
+    "createdAt": "2026-11-30T21:45:38.772Z",
+    "updatedAt": "2026-11-30T21:45:38.772Z"
+  },
+  {
+    "id": "the-crow-hill-company-gum",
+    "slug": "the-crow-hill-company-gum",
+    "programId": "the-crow-hill-company",
+    "name": "GUM",
+    "category": "plugin",
+    "description": "GUM",
+    "status": "active",
+    "createdAt": "2026-11-30T21:45:38.905Z",
+    "updatedAt": "2026-11-30T21:45:38.905Z"
+  },
+  {
+    "id": "fracture-sounds-blueprint-string-chords",
+    "slug": "fracture-sounds-blueprint-string-chords",
+    "programId": "fracture-sounds",
+    "name": "Blueprint: String Chords",
+    "category": "other",
+    "description": "Blueprint: String Chords",
+    "status": "active",
+    "createdAt": "2026-11-30T21:45:39.025Z",
+    "updatedAt": "2026-11-30T21:45:39.025Z"
+  },
+  {
+    "id": "toybox-audio-thump-one",
+    "slug": "toybox-audio-thump-one",
+    "programId": "toybox-audio",
+    "name": "Thump One",
+    "category": "plugin",
+    "description": "Thump One",
+    "status": "active",
+    "createdAt": "2026-11-30T21:45:39.176Z",
+    "updatedAt": "2026-11-30T21:45:39.176Z"
   }
 ]

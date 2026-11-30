@@ -1464,6 +1464,54 @@
       "endsAtDate": null,
       "href": "/go/link-godlike-loops-godlike-throw",
       "updatedAt": "2026-11-28"
+    },
+    {
+      "recordId": "crow-hill-gum",
+      "blockId": "product-review-crow-hill-gum",
+      "publishedAt": "2026-12-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "The Crow Hill Company - GUM",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-the-crow-hill-company-gum",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "recordId": "fracture-sounds-blueprint-string-chords",
+      "blockId": "product-review-fracture-sounds-blueprint-string-chords",
+      "publishedAt": "2026-12-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Fracture Sounds - Blueprint: String Chords",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-fracture-sounds-blueprint-string-chords",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "recordId": "pluginboutique-bloom-palette-object-lite",
+      "blockId": "product-review-pluginboutique-bloom-palette-object-lite",
+      "publishedAt": "2026-12-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Plugin Boutique - Bloom Palette Object Lite",
+      "startsAtDate": null,
+      "endsAtDate": "2026-12-31",
+      "href": "/go/link-plugin-boutique-bloom-palette-object-lite",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "recordId": "toybox-audio-thump-one",
+      "blockId": "product-review-toybox-audio-thump-one",
+      "publishedAt": "2026-12-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Toybox Audio - Thump One",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-toybox-audio-thump-one",
+      "updatedAt": "2026-12-01"
     }
   ]
 }

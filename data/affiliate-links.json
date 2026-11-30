@@ -1956,5 +1956,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-plugin-boutique-bloom-palette-object-lite",
+    "productId": "plugin-boutique-bloom-palette-object-lite",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/articles/2146-Beat-Challenge-Get-Bloom-Palette-Object-Lite-Free-Win-Over-3-500-in-Prizes",
+    "fallbackUrl": "https://www.pluginboutique.com/articles/2146-Beat-Challenge-Get-Bloom-Palette-Object-Lite-Free-Win-Over-3-500-in-Prizes",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:45:38.772Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-the-crow-hill-company-gum",
+    "productId": "the-crow-hill-company-gum",
+    "programId": "the-crow-hill-company",
+    "destinationUrl": "https://thecrowhillcompany.com/tools/gum-free/",
+    "fallbackUrl": "https://thecrowhillcompany.com/tools/gum-free/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:45:38.905Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-fracture-sounds-blueprint-string-chords",
+    "productId": "fracture-sounds-blueprint-string-chords",
+    "programId": "fracture-sounds",
+    "destinationUrl": "https://fracturesounds.com/product/blueprint-string-chords/",
+    "fallbackUrl": "https://fracturesounds.com/product/blueprint-string-chords/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:45:39.025Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-toybox-audio-thump-one",
+    "productId": "toybox-audio-thump-one",
+    "programId": "toybox-audio",
+    "destinationUrl": "https://www.toyboxaudio.com/pages/thump-one",
+    "fallbackUrl": "https://www.toyboxaudio.com/pages/thump-one",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T21:45:39.176Z",
+    "allowFallback": true
   }
 ]

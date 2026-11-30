@@ -2,8 +2,7 @@
   {
     "id": "plugin-boutique",
     "name": "Plugin Boutique",
-    "group": "Beatport Group",
-    "homepage": "https://www.pluginboutique.com/",
+    "homepage": "https://www.pluginboutique.com/articles/2146-Beat-Challenge-Get-Bloom-Palette-Object-Lite-Free-Win-Over-3-500-in-Prizes",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -160,7 +159,7 @@
   {
     "id": "the-crow-hill-company",
     "name": "The Crow Hill Company",
-    "homepage": "https://thecrowhillcompany.com/tools/100-year-old-piano/",
+    "homepage": "https://thecrowhillcompany.com/tools/gum-free/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -993,6 +992,22 @@
     "id": "lancaster-audio",
     "name": "Lancaster Audio",
     "homepage": "https://lancasteraudio.com/shop/plugins/pulse-2/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "fracture-sounds",
+    "name": "Fracture Sounds",
+    "homepage": "https://fracturesounds.com/product/blueprint-string-chords/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "toybox-audio",
+    "name": "Toybox Audio",
+    "homepage": "https://www.toyboxaudio.com/pages/thump-one",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
