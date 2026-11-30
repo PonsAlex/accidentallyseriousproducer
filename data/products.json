@@ -675,7 +675,7 @@
     "developer": "W. A. Production",
     "status": "active",
     "createdAt": "2026-11-10T14:07:04.852Z",
-    "updatedAt": "2026-11-10T14:07:04.852Z"
+    "updatedAt": "2026-11-30T21:00:00.000Z"
   },
   {
     "id": "wa-production-detroubler",
@@ -687,7 +687,7 @@
     "developer": "W. A. Production",
     "status": "active",
     "createdAt": "2026-11-10T14:07:04.852Z",
-    "updatedAt": "2026-11-10T14:07:04.852Z"
+    "updatedAt": "2026-11-30T21:00:00.000Z"
   },
   {
     "id": "wa-production-ultimate-synths-bundle",
@@ -699,7 +699,7 @@
     "developer": "W. A. Production",
     "status": "active",
     "createdAt": "2026-11-10T14:07:04.852Z",
-    "updatedAt": "2026-11-10T14:07:04.852Z"
+    "updatedAt": "2026-11-30T21:00:00.000Z"
   },
   {
     "id": "wa-production-ultimate-mastering-tools",
@@ -905,7 +905,7 @@
     "developer": "W. A. Production",
     "status": "active",
     "createdAt": "2026-11-12T12:59:36.882Z",
-    "updatedAt": "2026-11-12T12:59:36.882Z"
+    "updatedAt": "2026-11-30T21:00:00.000Z"
   },
   {
     "id": "gazillion-industries-smplutility",
@@ -1485,7 +1485,7 @@
     "developer": "W. A. Production",
     "status": "active",
     "createdAt": "2026-11-21T13:47:38.252Z",
-    "updatedAt": "2026-11-21T13:47:38.252Z"
+    "updatedAt": "2026-11-30T21:00:00.000Z"
   },
   {
     "id": "sonescent-imager",
@@ -1897,5 +1897,113 @@
     "status": "active",
     "createdAt": "2026-11-28T21:44:06.225Z",
     "updatedAt": "2026-11-28T21:44:06.225Z"
+  },
+  {
+    "id": "wa-production-instachord-2-and-expansions",
+    "slug": "wa-production-instachord-2-and-expansions",
+    "programId": "wa-production",
+    "name": "InstaChord 2 & Expansions",
+    "category": "bundle",
+    "description": "W.A. Production InstaChord 2 & Expansions",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-psychopan",
+    "slug": "wa-production-psychopan",
+    "programId": "wa-production",
+    "name": "PsychoPan",
+    "category": "plugin",
+    "description": "W.A. Production PsychoPan",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-imperfect",
+    "slug": "wa-production-imperfect",
+    "programId": "wa-production",
+    "name": "Imperfect",
+    "category": "plugin",
+    "description": "W.A. Production Imperfect",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-xtt-by-vinai",
+    "slug": "wa-production-xtt-by-vinai",
+    "programId": "wa-production",
+    "name": "XTT by VINAI",
+    "category": "plugin",
+    "description": "W.A. Production XTT by VINAI",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-nanobeast",
+    "slug": "wa-production-nanobeast",
+    "programId": "wa-production",
+    "name": "NanoBeast",
+    "category": "plugin",
+    "description": "W.A. Production NanoBeast",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-make-me-scream-2",
+    "slug": "wa-production-make-me-scream-2",
+    "programId": "wa-production",
+    "name": "Make Me Scream 2",
+    "category": "plugin",
+    "description": "W.A. Production Make Me Scream 2",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-w-a-production-black-friday-2026-bundle",
+    "slug": "wa-production-w-a-production-black-friday-2026-bundle",
+    "programId": "wa-production",
+    "name": "W. A. Production Black Friday 2026 Bundle",
+    "category": "bundle",
+    "description": "W.A. Production W. A. Production Black Friday 2026 Bundle",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-unitedplugins-black-friday-2026-bundle",
+    "slug": "wa-production-unitedplugins-black-friday-2026-bundle",
+    "programId": "wa-production",
+    "name": "UnitedPlugins Black Friday 2026 Bundle",
+    "category": "bundle",
+    "description": "W.A. Production UnitedPlugins Black Friday 2026 Bundle",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
+  },
+  {
+    "id": "wa-production-meldaproduction-black-friday-2026-bundle",
+    "slug": "wa-production-meldaproduction-black-friday-2026-bundle",
+    "programId": "wa-production",
+    "name": "MeldaProduction Black Friday 2026 Bundle",
+    "category": "bundle",
+    "description": "W.A. Production MeldaProduction Black Friday 2026 Bundle",
+    "developer": "W. A. Production",
+    "status": "active",
+    "createdAt": "2026-11-30T21:00:00.000Z",
+    "updatedAt": "2026-11-30T21:00:00.000Z"
   }
 ]
