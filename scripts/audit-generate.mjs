@@ -403,7 +403,7 @@ ${products}
     <article class="article-page audit-magazine">
       <header class="article-header shell narrow">
         <p class="eyebrow">${escapeXml(audit.publication)}</p>
-        <h1>${escapeXml(monthLabel)}</h1>
+        <h1>${escapeXml(`${audit.publication}: ${monthLabel}`)}</h1>
         <p class="article-deck">${escapeXml(deck)}</p>
         <p class="section-note">${escapeXml(audit.source ?? "")} · Independent editorial review · ${escapeXml(audit.date)}</p>
       </header>
