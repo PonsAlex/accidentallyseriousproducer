@@ -799,7 +799,7 @@
     "fallbackUrl": "https://www.pluginboutique.com/deals-2",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-10T22:46:57.136Z",
+    "lastVerifiedAt": "2026-11-30T22:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -821,7 +821,7 @@
     "fallbackUrl": "https://www.pluginboutique.com/deals-2",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-10T22:58:11.849Z",
+    "lastVerifiedAt": "2026-11-30T22:00:00.000Z",
     "allowFallback": true
   },
   {
@@ -1999,6 +1999,50 @@
     "status": "active",
     "requiresReview": false,
     "lastVerifiedAt": "2026-11-30T21:45:39.176Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-melody-sauce-3-upgrade",
+    "productId": "pb-melody-sauce-3-upgrade",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/manufacturers/300-EVAbeat",
+    "fallbackUrl": "https://www.pluginboutique.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T22:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-zenology-pro",
+    "productId": "pb-zenology-pro",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/15308-ZENOLOGY-PRO",
+    "fallbackUrl": "https://www.pluginboutique.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T22:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-lo-fly-dirt",
+    "productId": "pb-lo-fly-dirt",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/manufacturers/146-AIR-Music-Technology",
+    "fallbackUrl": "https://www.pluginboutique.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T22:00:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-vintage-rock-grooves",
+    "productId": "pb-vintage-rock-grooves",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/manufacturers/296-BFD",
+    "fallbackUrl": "https://www.pluginboutique.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-11-30T22:00:00.000Z",
     "allowFallback": true
   }
 ]

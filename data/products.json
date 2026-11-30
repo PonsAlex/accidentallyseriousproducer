@@ -808,13 +808,13 @@
     "id": "glitchmachines-complete-collection",
     "slug": "glitchmachines-complete-collection",
     "programId": "plugin-boutique",
-    "name": "Complete Collection",
+    "name": "Parabole",
     "category": "bundle",
-    "description": "Glitchmachines' plugin collection, on sale at Plugin Boutique",
+    "description": "Glitchmachines Parabole",
     "developer": "Glitchmachines",
     "status": "active",
     "createdAt": "2026-11-10T22:46:57.136Z",
-    "updatedAt": "2026-11-10T22:46:57.136Z"
+    "updatedAt": "2026-11-30T22:00:00.000Z"
   },
   {
     "id": "sonarworks-soundid",
@@ -832,13 +832,13 @@
     "id": "scaler-music-scaler",
     "slug": "scaler-music-scaler",
     "programId": "plugin-boutique",
-    "name": "Scaler Music",
+    "name": "Scaler 3 Upgrade",
     "category": "bundle",
-    "description": "Scaler by Scaler Music, on sale at Plugin Boutique",
+    "description": "Scaler Music Scaler 3 Upgrade",
     "developer": "Scaler Music",
     "status": "active",
     "createdAt": "2026-11-10T22:58:11.849Z",
-    "updatedAt": "2026-11-10T23:25:24.869Z"
+    "updatedAt": "2026-11-30T22:00:00.000Z"
   },
   {
     "id": "reasonable-audio-preamble",
@@ -2049,5 +2049,53 @@
     "status": "active",
     "createdAt": "2026-11-30T21:45:39.176Z",
     "updatedAt": "2026-11-30T21:45:39.176Z"
+  },
+  {
+    "id": "pb-melody-sauce-3-upgrade",
+    "slug": "pb-melody-sauce-3-upgrade",
+    "programId": "plugin-boutique",
+    "name": "Melody Sauce 3 Upgrade",
+    "category": "plugin",
+    "description": "EVAbeat Melody Sauce 3 Upgrade",
+    "developer": "EVAbeat",
+    "status": "active",
+    "createdAt": "2026-11-30T22:00:00.000Z",
+    "updatedAt": "2026-11-30T22:00:00.000Z"
+  },
+  {
+    "id": "pb-zenology-pro",
+    "slug": "pb-zenology-pro",
+    "programId": "plugin-boutique",
+    "name": "ZENOLOGY PRO",
+    "category": "plugin",
+    "description": "Roland ZENOLOGY PRO",
+    "developer": "Roland",
+    "status": "active",
+    "createdAt": "2026-11-30T22:00:00.000Z",
+    "updatedAt": "2026-11-30T22:00:00.000Z"
+  },
+  {
+    "id": "pb-lo-fly-dirt",
+    "slug": "pb-lo-fly-dirt",
+    "programId": "plugin-boutique",
+    "name": "Lo-Fly Dirt",
+    "category": "plugin",
+    "description": "AIR Music Technology Lo-Fly Dirt",
+    "developer": "AIR Music Technology",
+    "status": "active",
+    "createdAt": "2026-11-30T22:00:00.000Z",
+    "updatedAt": "2026-11-30T22:00:00.000Z"
+  },
+  {
+    "id": "pb-vintage-rock-grooves",
+    "slug": "pb-vintage-rock-grooves",
+    "programId": "plugin-boutique",
+    "name": "Vintage Rock Grooves",
+    "category": "plugin",
+    "description": "BFD Vintage Rock Grooves",
+    "developer": "BFD",
+    "status": "active",
+    "createdAt": "2026-11-30T22:00:00.000Z",
+    "updatedAt": "2026-11-30T22:00:00.000Z"
   }
 ]
