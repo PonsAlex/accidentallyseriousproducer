@@ -2055,5 +2055,60 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-01T19:33:16.862Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-timexile-flows",
+    "productId": "timexile-flows",
+    "programId": "timexile",
+    "destinationUrl": "https://www.timexile.com/flows",
+    "fallbackUrl": "https://www.timexile.com/flows",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-01T19:42:22.437Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-nusofting-sinnah",
+    "productId": "nusofting-sinnah",
+    "programId": "nusofting",
+    "destinationUrl": "https://nusofting.net/plugins/sinnah",
+    "fallbackUrl": "https://nusofting.net/plugins/sinnah",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-01T19:42:22.570Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-push-and-groove-beadscape-core",
+    "productId": "push-and-groove-beadscape-core",
+    "programId": "push-and-groove",
+    "destinationUrl": "https://pushandgroove.com/beadscape-core/",
+    "fallbackUrl": "https://pushandgroove.com/beadscape-core/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-01T19:42:22.705Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-occult-audio-tallow-waterphone",
+    "productId": "occult-audio-tallow-waterphone",
+    "programId": "occult-audio",
+    "destinationUrl": "https://www.occult-audio.com/product/tallow-waterphone/",
+    "fallbackUrl": "https://www.occult-audio.com/product/tallow-waterphone/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-01T19:42:22.882Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-ashborne-audio-irontooth",
+    "productId": "ashborne-audio-irontooth",
+    "programId": "ashborne-audio",
+    "destinationUrl": "https://ashborneaudio.com/irontooth",
+    "fallbackUrl": "https://ashborneaudio.com/irontooth",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-01T19:42:23.022Z",
+    "allowFallback": true
   }
 ]

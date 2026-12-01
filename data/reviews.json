@@ -1466,6 +1466,18 @@
       "updatedAt": "2026-11-28"
     },
     {
+      "recordId": "ashborne-audio-irontooth",
+      "blockId": "product-review-ashborne-audio-irontooth",
+      "publishedAt": "2026-12-01",
+      "verdict": "Digital Furniture",
+      "status": "Free",
+      "productName": "Ashborne Audio - Irontooth",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-ashborne-audio-irontooth",
+      "updatedAt": "2026-12-01"
+    },
+    {
       "recordId": "crow-hill-gum",
       "blockId": "product-review-crow-hill-gum",
       "publishedAt": "2026-12-01",
@@ -1502,6 +1514,30 @@
       "updatedAt": "2026-12-01"
     },
     {
+      "recordId": "nusofting-sinnah",
+      "blockId": "product-review-nusofting-sinnah",
+      "publishedAt": "2026-12-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "NuSofting - Sinnah",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-nusofting-sinnah",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "recordId": "occult-audio-tallow-waterphone",
+      "blockId": "product-review-occult-audio-tallow-waterphone",
+      "publishedAt": "2026-12-01",
+      "verdict": "Digital Furniture",
+      "status": "Free",
+      "productName": "Occult Audio - TALLOW: Waterphone",
+      "startsAtDate": null,
+      "endsAtDate": "2026-12-31",
+      "href": "/go/link-occult-audio-tallow-waterphone",
+      "updatedAt": "2026-12-01"
+    },
+    {
       "recordId": "pluginboutique-bloom-palette-object-lite",
       "blockId": "product-review-pluginboutique-bloom-palette-object-lite",
       "publishedAt": "2026-12-01",
@@ -1511,6 +1547,30 @@
       "startsAtDate": null,
       "endsAtDate": "2026-12-31",
       "href": "/go/link-plugin-boutique-bloom-palette-object-lite",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "recordId": "push-and-groove-beadscape-core",
+      "blockId": "product-review-push-and-groove-beadscape-core",
+      "publishedAt": "2026-12-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Push and Groove - Beadscape Core",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-push-and-groove-beadscape-core",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "recordId": "timexile-flows",
+      "blockId": "product-review-timexile-flows",
+      "publishedAt": "2026-12-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Timexile - FLOWS",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-timexile-flows",
       "updatedAt": "2026-12-01"
     },
     {

@@ -679,7 +679,7 @@
   {
     "id": "ashborne-audio",
     "name": "Ashborne Audio",
-    "homepage": "https://ashborneaudio.com/dreadnought",
+    "homepage": "https://ashborneaudio.com/irontooth",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1008,6 +1008,38 @@
     "id": "toybox-audio",
     "name": "Toybox Audio",
     "homepage": "https://www.toyboxaudio.com/pages/thump-one",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "timexile",
+    "name": "Timexile",
+    "homepage": "https://www.timexile.com/flows",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "nusofting",
+    "name": "NuSofting",
+    "homepage": "https://nusofting.net/plugins/sinnah",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "push-and-groove",
+    "name": "Push and Groove",
+    "homepage": "https://pushandgroove.com/beadscape-core/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "occult-audio",
+    "name": "Occult Audio",
+    "homepage": "https://www.occult-audio.com/product/tallow-waterphone/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
