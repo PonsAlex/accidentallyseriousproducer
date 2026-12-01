@@ -2108,5 +2108,60 @@
     "status": "active",
     "createdAt": "2026-12-01T19:33:16.862Z",
     "updatedAt": "2026-12-01T19:33:16.862Z"
+  },
+  {
+    "id": "timexile-flows",
+    "slug": "timexile-flows",
+    "programId": "timexile",
+    "name": "FLOWS",
+    "category": "plugin",
+    "description": "FLOWS",
+    "status": "active",
+    "createdAt": "2026-12-01T19:42:22.437Z",
+    "updatedAt": "2026-12-01T19:42:22.437Z"
+  },
+  {
+    "id": "nusofting-sinnah",
+    "slug": "nusofting-sinnah",
+    "programId": "nusofting",
+    "name": "Sinnah",
+    "category": "plugin",
+    "description": "Sinnah",
+    "status": "active",
+    "createdAt": "2026-12-01T19:42:22.570Z",
+    "updatedAt": "2026-12-01T19:42:22.570Z"
+  },
+  {
+    "id": "push-and-groove-beadscape-core",
+    "slug": "push-and-groove-beadscape-core",
+    "programId": "push-and-groove",
+    "name": "Beadscape Core",
+    "category": "plugin",
+    "description": "Beadscape Core",
+    "status": "active",
+    "createdAt": "2026-12-01T19:42:22.705Z",
+    "updatedAt": "2026-12-01T19:42:22.705Z"
+  },
+  {
+    "id": "occult-audio-tallow-waterphone",
+    "slug": "occult-audio-tallow-waterphone",
+    "programId": "occult-audio",
+    "name": "TALLOW: Waterphone",
+    "category": "other",
+    "description": "TALLOW: Waterphone",
+    "status": "active",
+    "createdAt": "2026-12-01T19:42:22.882Z",
+    "updatedAt": "2026-12-01T19:42:22.882Z"
+  },
+  {
+    "id": "ashborne-audio-irontooth",
+    "slug": "ashborne-audio-irontooth",
+    "programId": "ashborne-audio",
+    "name": "Irontooth",
+    "category": "plugin",
+    "description": "Irontooth",
+    "status": "active",
+    "createdAt": "2026-12-01T19:42:23.022Z",
+    "updatedAt": "2026-12-01T19:42:23.022Z"
   }
 ]
