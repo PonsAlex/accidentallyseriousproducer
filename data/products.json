@@ -2097,5 +2097,16 @@
     "status": "active",
     "createdAt": "2026-11-30T22:00:00.000Z",
     "updatedAt": "2026-11-30T22:00:00.000Z"
+  },
+  {
+    "id": "epica-audio-denoiser",
+    "slug": "epica-audio-denoiser",
+    "programId": "epica-audio",
+    "name": "Denoiser",
+    "category": "plugin",
+    "description": "Denoiser",
+    "status": "active",
+    "createdAt": "2026-12-01T19:33:16.862Z",
+    "updatedAt": "2026-12-01T19:33:16.862Z"
   }
 ]

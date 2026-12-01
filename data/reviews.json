@@ -1478,6 +1478,18 @@
       "updatedAt": "2026-12-01"
     },
     {
+      "recordId": "epica-audio-denoiser",
+      "blockId": "product-review-epica-audio-denoiser",
+      "publishedAt": "2026-12-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Épica Audio - Denoiser",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-epica-audio-denoiser",
+      "updatedAt": "2026-12-01"
+    },
+    {
       "recordId": "fracture-sounds-blueprint-string-chords",
       "blockId": "product-review-fracture-sounds-blueprint-string-chords",
       "publishedAt": "2026-12-01",
