@@ -431,7 +431,7 @@
   {
     "id": "godlike-loops",
     "name": "Godlike Loops",
-    "homepage": "https://godlikeloops.com/product/godlike-throw/",
+    "homepage": "https://godlikeloops.com/product/godlike-loft-piano-free-upright-piano-plugin/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -671,7 +671,7 @@
   {
     "id": "13x-audio",
     "name": "13x Audio",
-    "homepage": "https://13x.audio/products/loft",
+    "homepage": "https://13x.audio/products/moi",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1040,6 +1040,22 @@
     "id": "occult-audio",
     "name": "Occult Audio",
     "homepage": "https://www.occult-audio.com/product/tallow-waterphone/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "2b-played-music",
+    "name": "2B Played Music",
+    "homepage": "https://2bplayed.com/product/slimverb-2/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "semedo",
+    "name": "semedo",
+    "homepage": "https://ko-fi.com/s/0db7a0cf81",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

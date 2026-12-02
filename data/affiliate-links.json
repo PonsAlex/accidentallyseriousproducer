@@ -2110,5 +2110,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-01T19:42:23.022Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-13x-audio-moi",
+    "productId": "13x-audio-moi",
+    "programId": "13x-audio",
+    "destinationUrl": "https://13x.audio/products/moi",
+    "fallbackUrl": "https://13x.audio/products/moi",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-02T21:45:04.781Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-godlike-loops-loft-piano",
+    "productId": "godlike-loops-loft-piano",
+    "programId": "godlike-loops",
+    "destinationUrl": "https://godlikeloops.com/product/godlike-loft-piano-free-upright-piano-plugin/",
+    "fallbackUrl": "https://godlikeloops.com/product/godlike-loft-piano-free-upright-piano-plugin/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-02T21:45:04.918Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-2b-played-music-slimverb-2",
+    "productId": "2b-played-music-slimverb-2",
+    "programId": "2b-played-music",
+    "destinationUrl": "https://2bplayed.com/product/slimverb-2/",
+    "fallbackUrl": "https://2bplayed.com/product/slimverb-2/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-02T21:45:05.073Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-semedo-semedo-notes-2",
+    "productId": "semedo-semedo-notes-2",
+    "programId": "semedo",
+    "destinationUrl": "https://ko-fi.com/s/0db7a0cf81",
+    "fallbackUrl": "https://ko-fi.com/s/0db7a0cf81",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-02T21:45:05.256Z",
+    "allowFallback": true
   }
 ]
