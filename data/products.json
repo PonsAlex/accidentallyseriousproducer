@@ -2163,5 +2163,49 @@
     "status": "active",
     "createdAt": "2026-12-01T19:42:23.022Z",
     "updatedAt": "2026-12-01T19:42:23.022Z"
+  },
+  {
+    "id": "13x-audio-moi",
+    "slug": "13x-audio-moi",
+    "programId": "13x-audio",
+    "name": "MOI",
+    "category": "plugin",
+    "description": "MOI",
+    "status": "active",
+    "createdAt": "2026-12-02T21:36:54.224Z",
+    "updatedAt": "2026-12-02T21:36:54.224Z"
+  },
+  {
+    "id": "godlike-loops-loft-piano",
+    "slug": "godlike-loops-loft-piano",
+    "programId": "godlike-loops",
+    "name": "LOFT Piano",
+    "category": "plugin",
+    "description": "LOFT Piano",
+    "status": "active",
+    "createdAt": "2026-12-02T21:36:54.523Z",
+    "updatedAt": "2026-12-02T21:36:54.523Z"
+  },
+  {
+    "id": "2b-played-music-slimverb-2",
+    "slug": "2b-played-music-slimverb-2",
+    "programId": "2b-played-music",
+    "name": "SlimVerb 2",
+    "category": "plugin",
+    "description": "SlimVerb 2",
+    "status": "active",
+    "createdAt": "2026-12-02T21:36:54.811Z",
+    "updatedAt": "2026-12-02T21:36:54.811Z"
+  },
+  {
+    "id": "semedo-semedo-notes-2",
+    "slug": "semedo-semedo-notes-2",
+    "programId": "semedo",
+    "name": "Semedo Notes 2",
+    "category": "plugin",
+    "description": "Semedo Notes 2",
+    "status": "active",
+    "createdAt": "2026-12-02T21:36:55.128Z",
+    "updatedAt": "2026-12-02T21:36:55.128Z"
   }
 ]
