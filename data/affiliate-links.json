@@ -2165,5 +2165,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-03T13:38:51.689Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-hornet-plugins-stereoview",
+    "productId": "hornet-plugins-stereoview",
+    "programId": "hornet-plugins",
+    "destinationUrl": "https://www.hornetplugins.com/plugins/hornet-stereoview/",
+    "fallbackUrl": "https://www.hornetplugins.com/plugins/hornet-stereoview/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T15:19:18.936Z",
+    "allowFallback": true
   }
 ]
