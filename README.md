@@ -84,6 +84,14 @@ cadence below governs.
 the writer opens it, the editor reviews it and authorises publication. Automatic merge
 is off. It saved minutes and cost credibility — a correction published live reads as
 carelessness, whatever the correction was for.
+**The editor sends the link and a print of the whole page; the writer extracts the
+facts and the picture.** The print is the source of record: it is what the vendor
+actually shows, including the parts the HTML hides — a countdown, a price rendered by
+script, a format list in a tab. The picture comes out of the print whole and uncropped;
+the card letterboxes and centres it, and clicking opens it at its own resolution.
+
+The editor then reviews and sends back whatever came out badly. That second pass is
+part of the loop, not a failure of it: eight of the first ten pictures needed it.
 **A furo ships in its own pull request, merged on the spot.** Not bundled into the
 evening cut, not held behind a pending change, not waiting for anything else to be
 ready. The word is the editor's, and it means the finding is time-sensitive enough
