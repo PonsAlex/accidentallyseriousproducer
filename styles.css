@@ -2645,3 +2645,85 @@ asp-partner-banner {
     max-width: 22rem;
   }
 }
+
+/* ── Product figures: a window, not a poster ──────────────────────────────────
+   The card shows the whole picture inside a fixed frame, letterboxed rather than
+   cropped, because a card that cuts the sides off a plugin's interface hides the
+   part the reader wanted to see. Clicking opens it at full resolution. */
+
+.product-figure,
+.offer-figure {
+  margin: 0 0 1rem;
+  background: #0d0d0f;
+  border: 1px solid var(--line, #d8d4cc);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.product-figure img,
+.offer-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0d0d0f;
+}
+
+.product-figure--zoomable {
+  cursor: zoom-in;
+}
+
+.product-figure--zoomable:focus-visible {
+  outline: 2px solid var(--accent, #c8452f);
+  outline-offset: 3px;
+}
+
+.product-lightbox {
+  border: 0;
+  padding: 0;
+  background: #0d0d0f;
+  color: #f4f1ea;
+  max-width: min(96vw, 1600px);
+  max-height: 94vh;
+}
+
+.product-lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.82);
+}
+
+.product-lightbox figure {
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem;
+}
+
+.product-lightbox img {
+  display: block;
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+}
+
+.product-lightbox figcaption {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  max-width: 70ch;
+  margin: 0 auto;
+}
+
+.product-lightbox button {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  background: #f4f1ea;
+  color: #111;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}

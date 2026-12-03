@@ -324,6 +324,7 @@ export function renderArticlePage({ blocks, slug, title, deck, eyebrow, date, no
 
   <link rel="stylesheet" href="/styles.css">
   <script type="module" src="/assets/affiliate-elements.mjs"></script>
+  <script type="module" src="/assets/product-lightbox.mjs"></script>
 
   <script type="application/ld+json">
   {
