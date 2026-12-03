@@ -2,7 +2,8 @@ import {
   copyFile,
   cp,
   mkdir,
-  rm
+  rm,
+  writeFile
 } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -94,6 +95,30 @@ async function main() {
 
   const outputDataDirectory = path.join(outputDirectory, "data");
   await mkdir(outputDataDirectory, { recursive: true });
+  // The deals page works in product ids; the image files are named after review
+  // records. This derived file is the bridge, written at build time so the browser
+  // never has to know about record ids at all.
+  {
+    const { listProductImages, loadImageCopy, recordProductIndex } = await import("./product-images.mjs");
+    const images = listProductImages(rootDirectory);
+    const copy = loadImageCopy(rootDirectory);
+    const recordToProduct = recordProductIndex(rootDirectory);
+    const forClient = {};
+    for (const [recordId, image] of images) {
+      const productId = recordToProduct.get(recordId) ?? recordId;
+      forClient[productId] = {
+        src: image.src,
+        alt: copy[recordId]?.alt ?? null,
+        credit: copy[recordId]?.credit ?? null
+      };
+    }
+    await writeFile(
+      path.join(outputDataDirectory, "product-images.json"),
+      `${JSON.stringify(forClient, null, 2)}\n`,
+      "utf8"
+    );
+  }
+
   await Promise.all(
     publicDataFiles.map((filename) =>
       copyFile(

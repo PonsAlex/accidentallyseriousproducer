@@ -42,3 +42,22 @@ export function loadAffiliateData({ refresh = false } = {}) {
 
   return dataPromise;
 }
+/**
+ * Product images are a separate object rather than an array, so they get their own
+ * fetch. A missing file means no pictures, not a broken page: the deals shelf must
+ * render exactly as it did before images existed.
+ */
+let imagesPromise;
+
+export function loadProductImages({ refresh = false } = {}) {
+  if (!imagesPromise || refresh) {
+    imagesPromise = fetch("/data/product-images.json", {
+      headers: { Accept: "application/json" },
+      cache: "no-cache",
+      credentials: "same-origin"
+    })
+      .then((response) => (response.ok ? response.json() : {}))
+      .catch(() => ({}));
+  }
+  return imagesPromise;
+}

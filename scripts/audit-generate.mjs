@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { SITE_NAME, SITE_ORIGIN, extractChrome, escapeXml } from "./discovery.mjs";
 import { OFFER_PHASES, formatOfferDate, offerPhase } from "./offer-phase.mjs";
+import { imageFigure, listProductImages, loadImageCopy } from "./product-images.mjs";
 
 /**
  * The monthly Plugin Audit: an audit of our own judgement, not a list of what we
@@ -313,7 +314,7 @@ export function spellMonth(month) {
   const name = MONTH_NAMES[Number(index) - 1];
   return name ? `${name} ${year}` : String(month ?? "");
 }
-export function renderMagazinePage(audit, summary, { header = "", footer = "" } = {}) {
+export function renderMagazinePage(audit, summary, { header = "", footer = "", pictures = null } = {}) {
   const canonical = `https://accidentallyseriousproducer.com/articles/${audit.slug}.html`;
   const monthLabel = spellMonth(audit.month);
   const title = `${audit.publication}: ${monthLabel}`;
@@ -330,6 +331,13 @@ export function renderMagazinePage(audit, summary, { header = "", footer = "" } 
       const products = group.products
         .map((product) => {
           const parts = [
+            pictures && product.recordId
+              ? imageFigure(product.recordId, {
+                  title: product.name,
+                  images: pictures.images,
+                  copy: pictures.copy
+                })
+              : "",
             product.manufacturer
               ? `          <p class="audit-product-maker">${escapeXml(product.manufacturer)}</p>`
               : "",
@@ -523,8 +531,12 @@ async function main() {
   const homeHtml = await readFile(path.join(rootDirectory, "index.html"), "utf8");
   const chrome = extractChrome(homeHtml);
   // Two shapes: the counted audit of October, and the graded magazine of November.
+  const pictures = {
+    images: listProductImages(rootDirectory),
+    copy: loadImageCopy(rootDirectory)
+  };
   const html = Array.isArray(editorial.groups) && editorial.groups.length > 0
-    ? renderMagazinePage(editorial, summary, chrome)
+    ? renderMagazinePage(editorial, summary, { ...chrome, pictures })
     : renderAuditPage(summary, editorial, chrome);
 
   // The filename follows the slug, because the canonical URL is built from it: a

@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { EDITORIAL_STATUSES, EDITORIAL_VERDICTS } from "../assets/content-blocks.mjs";
 import { createConsoleExportEnvelope, prepareConsoleImport } from "../assets/console-export.mjs";
 import { offerPhase, offerWindowLabel, OFFER_PHASES } from "./offer-phase.mjs";
+import { imageFigure, listProductImages, loadImageCopy } from "./product-images.mjs";
 
 /**
  * Generate a published article page from the Console state.
@@ -211,10 +212,21 @@ export function publicationBlockers(blocks) {
   return blockers;
 }
 
-function renderReviewSection(block, now = new Date()) {
+function renderReviewSection(block, now = new Date(), pictures = null) {
   const { content, metadata } = block;
   const lines = ["        <section class=\"product-review\">"];
   lines.push(`          <div class="verdict-badge ${verdictClass(metadata.verdict)}">${escapeHtml(metadata.verdict)}</div>`);
+
+  // A picture goes above the name, because a reader recognises the plugin before
+  // reading what it is called. Cards without one keep the old shape exactly.
+  if (pictures) {
+    const figure = imageFigure(block.id.replace(/^product-review-/, ""), {
+      title: content.title,
+      images: pictures.images,
+      copy: pictures.copy
+    });
+    if (figure) lines.push(figure);
+  }
 
   const window = {
     startsAtDate: content.startsAtDate ?? null,
@@ -278,8 +290,10 @@ function renderReviewSection(block, now = new Date()) {
   return lines.join("\n");
 }
 
-export function renderArticlePage({ blocks, slug, title, deck, eyebrow, date, now = new Date() }) {
-  const sections = blocks.map((block) => renderReviewSection(block, now)).join("\n\n");
+export function renderArticlePage({ blocks, slug, title, deck, eyebrow, date, now = new Date(), pictures = null }) {
+  const sections = blocks
+    .map((block) => renderReviewSection(block, now, pictures))
+    .join("\n\n");
   const canonical = `${SITE_ORIGIN}/articles/${slug}.html`;
   const metaTitle = escapeHtml(title);
   const metaDescription = escapeHtml(deck || title);
@@ -526,7 +540,8 @@ async function main() {
     title: options.title,
     deck: options.deck,
     eyebrow: options.eyebrow,
-    date
+    date,
+    pictures: { images: listProductImages(rootDirectory), copy: loadImageCopy(rootDirectory) }
   });
 
   const outputPath = path.resolve(rootDirectory, options.output ?? path.join("articles", `${options.slug}.html`));
