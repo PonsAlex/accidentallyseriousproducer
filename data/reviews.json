@@ -1634,6 +1634,30 @@
       "updatedAt": "2026-12-03"
     },
     {
+      "recordId": "acustica-audio-vista",
+      "blockId": "product-review-acustica-audio-vista",
+      "publishedAt": "2026-12-03",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Acustica Audio - VISTA",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-acustica-audio-vista",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "form-and-frequency-my-drum-core-lite",
+      "blockId": "product-review-form-and-frequency-my-drum-core-lite",
+      "publishedAt": "2026-12-03",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Form & Frequency - My Drum Core Lite",
+      "startsAtDate": null,
+      "endsAtDate": "2027-01-28",
+      "href": "/go/link-form-frequency-my-drum-core-lite",
+      "updatedAt": "2026-12-03"
+    },
+    {
       "recordId": "hornet-plugins-stereoview",
       "blockId": "product-review-hornet-plugins-stereoview",
       "publishedAt": "2026-12-03",
@@ -1646,6 +1670,18 @@
       "updatedAt": "2026-12-03"
     },
     {
+      "recordId": "hot-shower-audio-bathrooms",
+      "blockId": "product-review-hot-shower-audio-bathrooms",
+      "publishedAt": "2026-12-03",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Hot Shower Audio - bathROOMS",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-hot-shower-audio-bathrooms",
+      "updatedAt": "2026-12-03"
+    },
+    {
       "recordId": "loot-audio-loot-bridge",
       "blockId": "product-review-loot-audio-loot-bridge",
       "publishedAt": "2026-12-03",
@@ -1655,6 +1691,54 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-loot-audio-loot-bridge",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "parish-audio-ge10",
+      "blockId": "product-review-parish-audio-ge10",
+      "publishedAt": "2026-12-03",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Parish Audio - GE10",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-parish-audio-ge10",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "temecula-dsp-core",
+      "blockId": "product-review-temecula-dsp-core",
+      "publishedAt": "2026-12-03",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Temecula DSP - CORE",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-temecula-dsp-core",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "tinyant-purpl",
+      "blockId": "product-review-tinyant-purpl",
+      "publishedAt": "2026-12-03",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "tinyant productions - purpl",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-tinyant-productions-purpl",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "vinci-sounds-bow-and-battery",
+      "blockId": "product-review-vinci-sounds-bow-and-battery",
+      "publishedAt": "2026-12-03",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Vinci Sounds - Bow & Battery",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-vinci-sounds-bow-battery",
       "updatedAt": "2026-12-03"
     }
   ]

@@ -63,7 +63,7 @@
   {
     "id": "acustica-audio",
     "name": "Acustica Audio",
-    "homepage": "https://www.acusticaaudio.com",
+    "homepage": "https://www.acustica-audio.com/shop/products/VISTA",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1064,6 +1064,54 @@
     "id": "loot-audio",
     "name": "Loot Audio",
     "homepage": "https://www.lootaudio.com/loot-bridge",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "temecula-dsp",
+    "name": "Temecula DSP",
+    "homepage": "https://www.temeculadsp.com/core",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "vinci-sounds",
+    "name": "Vinci Sounds",
+    "homepage": "https://vincisounds.gumroad.com/l/iwaexd",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "form-frequency",
+    "name": "Form & Frequency",
+    "homepage": "https://www.formandfrequency.com/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "parish-audio",
+    "name": "Parish Audio",
+    "homepage": "https://parishaudio.com/products/ge10-graphic-equalizer",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "tinyant-productions",
+    "name": "tinyant productions",
+    "homepage": "https://tinyantproductions.com/purpl",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "hot-shower-audio",
+    "name": "Hot Shower Audio",
+    "homepage": "https://hotshoweraudio.com/bathrooms",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

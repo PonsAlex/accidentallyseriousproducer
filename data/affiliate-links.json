@@ -2176,5 +2176,82 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-03T15:19:18.936Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-temecula-dsp-core",
+    "productId": "temecula-dsp-core",
+    "programId": "temecula-dsp",
+    "destinationUrl": "https://www.temeculadsp.com/core",
+    "fallbackUrl": "https://www.temeculadsp.com/core",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:21.923Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-vinci-sounds-bow-battery",
+    "productId": "vinci-sounds-bow-battery",
+    "programId": "vinci-sounds",
+    "destinationUrl": "https://vincisounds.gumroad.com/l/iwaexd",
+    "fallbackUrl": "https://vincisounds.gumroad.com/l/iwaexd",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:22.177Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-acustica-audio-vista",
+    "productId": "acustica-audio-vista",
+    "programId": "acustica-audio",
+    "destinationUrl": "https://www.acustica-audio.com/shop/products/VISTA",
+    "fallbackUrl": "https://www.acustica-audio.com/shop/products/VISTA",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:22.449Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-form-frequency-my-drum-core-lite",
+    "productId": "form-frequency-my-drum-core-lite",
+    "programId": "form-frequency",
+    "destinationUrl": "https://www.formandfrequency.com/",
+    "fallbackUrl": "https://www.formandfrequency.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:22.712Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-parish-audio-ge10",
+    "productId": "parish-audio-ge10",
+    "programId": "parish-audio",
+    "destinationUrl": "https://parishaudio.com/products/ge10-graphic-equalizer",
+    "fallbackUrl": "https://parishaudio.com/products/ge10-graphic-equalizer",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:22.958Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-tinyant-productions-purpl",
+    "productId": "tinyant-productions-purpl",
+    "programId": "tinyant-productions",
+    "destinationUrl": "https://tinyantproductions.com/purpl",
+    "fallbackUrl": "https://tinyantproductions.com/purpl",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:23.176Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-hot-shower-audio-bathrooms",
+    "productId": "hot-shower-audio-bathrooms",
+    "programId": "hot-shower-audio",
+    "destinationUrl": "https://hotshoweraudio.com/bathrooms",
+    "fallbackUrl": "https://hotshoweraudio.com/bathrooms",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T18:34:23.369Z",
+    "allowFallback": true
   }
 ]
