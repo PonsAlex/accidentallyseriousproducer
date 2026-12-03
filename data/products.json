@@ -2218,5 +2218,16 @@
     "status": "active",
     "createdAt": "2026-12-03T13:38:51.689Z",
     "updatedAt": "2026-12-03T13:38:51.689Z"
+  },
+  {
+    "id": "hornet-plugins-stereoview",
+    "slug": "hornet-plugins-stereoview",
+    "programId": "hornet-plugins",
+    "name": "StereoView",
+    "category": "plugin",
+    "description": "StereoView",
+    "status": "active",
+    "createdAt": "2026-12-03T15:19:18.936Z",
+    "updatedAt": "2026-12-03T15:19:18.936Z"
   }
 ]
