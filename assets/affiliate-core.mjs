@@ -419,7 +419,8 @@ export function renderAffiliateOffer({
   currentDate = new Date(),
   compact = false,
   showDisclosure = false,
-  debug = false
+  debug = false,
+  image = null
 }) {
   if (!promotion) {
     return debug
@@ -505,6 +506,7 @@ export function renderAffiliateOffer({
 
   return `
     <article class="affiliate-offer${compact ? " affiliate-offer--compact" : ""}" data-promotion-state="${state}">
+      ${image ? `<figure class="offer-figure"><img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt ?? title)}" loading="lazy" decoding="async">${image.credit ? `<figcaption>${escapeHtml(image.credit)}</figcaption>` : ""}</figure>` : ""}
       <div class="offer-main">
         ${renderOfferStatus(state)}
         <div class="offer-heading">

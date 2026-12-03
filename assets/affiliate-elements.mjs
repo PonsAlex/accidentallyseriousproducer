@@ -5,7 +5,7 @@ import {
   selectPartnerOffers,
   selectPromotion
 } from "./affiliate-core.mjs";
-import { loadAffiliateData } from "./affiliate-data.mjs";
+import { loadAffiliateData, loadProductImages } from "./affiliate-data.mjs";
 
 function attributeIsEnabled(element, name) {
   if (!element.hasAttribute(name)) {
@@ -58,7 +58,7 @@ export class AffiliateOfferElement extends HTMLElement {
     this.setAttribute("aria-busy", "true");
 
     try {
-      const data = await loadAffiliateData();
+      const [data, images] = await Promise.all([loadAffiliateData(), loadProductImages()]);
       if (this.renderToken !== renderToken) {
         return;
       }

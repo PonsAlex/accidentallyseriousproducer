@@ -2604,3 +2604,44 @@ asp-partner-banner {
   letter-spacing: -0.01em;
   margin: 1.2rem 0 0.4rem;
 }
+
+/* ── Product images ───────────────────────────────────────────────────────────
+   The same figure appears on the radar, the audit and the deals shelf, so it is
+   styled once. A card without a picture is not a card with a hole: the figure is
+   simply absent and the layout closes up behind it. */
+
+.product-figure,
+.offer-figure {
+  margin: 0 0 1rem;
+}
+
+.product-figure img,
+.offer-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--line, #d8d4cc);
+  background: var(--paper, #f7f4ee);
+}
+
+.product-figure figcaption,
+.offer-figure figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.audit-product .product-figure img {
+  aspect-ratio: 16 / 9;
+}
+
+@media (min-width: 720px) {
+  .offer-figure {
+    max-width: 22rem;
+  }
+}
