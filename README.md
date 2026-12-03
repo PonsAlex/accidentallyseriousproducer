@@ -80,6 +80,10 @@ cadence below governs.
   the first hour" — that judgement belongs to the person who owns the calendar, and
   saying it out loud is what makes it an order rather than an interpretation.
 
+**Nothing is merged without the editor reading it.** The pull request is the deliverable:
+the writer opens it, the editor reviews it and authorises publication. Automatic merge
+is off. It saved minutes and cost credibility — a correction published live reads as
+carelessness, whatever the correction was for.
 **A furo ships in its own pull request, merged on the spot.** Not bundled into the
 evening cut, not held behind a pending change, not waiting for anything else to be
 ready. The word is the editor's, and it means the finding is time-sensitive enough

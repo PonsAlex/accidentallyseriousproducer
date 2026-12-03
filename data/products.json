@@ -2229,5 +2229,82 @@
     "status": "active",
     "createdAt": "2026-12-03T15:19:18.936Z",
     "updatedAt": "2026-12-03T15:19:18.936Z"
+  },
+  {
+    "id": "temecula-dsp-core",
+    "slug": "temecula-dsp-core",
+    "programId": "temecula-dsp",
+    "name": "CORE",
+    "category": "bundle",
+    "description": "CORE",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:21.923Z",
+    "updatedAt": "2026-12-03T18:34:21.923Z"
+  },
+  {
+    "id": "vinci-sounds-bow-battery",
+    "slug": "vinci-sounds-bow-battery",
+    "programId": "vinci-sounds",
+    "name": "Bow & Battery",
+    "category": "other",
+    "description": "Bow & Battery",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:22.177Z",
+    "updatedAt": "2026-12-03T18:34:22.177Z"
+  },
+  {
+    "id": "acustica-audio-vista",
+    "slug": "acustica-audio-vista",
+    "programId": "acustica-audio",
+    "name": "VISTA",
+    "category": "other",
+    "description": "VISTA",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:22.449Z",
+    "updatedAt": "2026-12-03T18:34:22.449Z"
+  },
+  {
+    "id": "form-frequency-my-drum-core-lite",
+    "slug": "form-frequency-my-drum-core-lite",
+    "programId": "form-frequency",
+    "name": "My Drum Core Lite",
+    "category": "other",
+    "description": "My Drum Core Lite",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:22.712Z",
+    "updatedAt": "2026-12-03T18:34:22.712Z"
+  },
+  {
+    "id": "parish-audio-ge10",
+    "slug": "parish-audio-ge10",
+    "programId": "parish-audio",
+    "name": "GE10",
+    "category": "plugin",
+    "description": "GE10",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:22.958Z",
+    "updatedAt": "2026-12-03T18:34:22.958Z"
+  },
+  {
+    "id": "tinyant-productions-purpl",
+    "slug": "tinyant-productions-purpl",
+    "programId": "tinyant-productions",
+    "name": "purpl",
+    "category": "plugin",
+    "description": "purpl",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:23.176Z",
+    "updatedAt": "2026-12-03T18:34:23.176Z"
+  },
+  {
+    "id": "hot-shower-audio-bathrooms",
+    "slug": "hot-shower-audio-bathrooms",
+    "programId": "hot-shower-audio",
+    "name": "bathROOMS",
+    "category": "plugin",
+    "description": "bathROOMS",
+    "status": "active",
+    "createdAt": "2026-12-03T18:34:23.369Z",
+    "updatedAt": "2026-12-03T18:34:23.369Z"
   }
 ]

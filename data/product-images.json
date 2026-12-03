@@ -2,5 +2,93 @@
   "epica-audio-denoiser": {
     "alt": "The Denoiser interface: a Learn control and a single large knob above a noise reduction display",
     "credit": "Épica Audio"
+  },
+  "loot-audio-loot-bridge": {
+    "alt": "Loot Loops: four coloured loop lanes with a full console strip per track, a master bus row and the master level meter",
+    "credit": "Loot Audio"
+  },
+  "hornet-plugins-stereoview": {
+    "alt": "The StereoView polar display: a golden stereo field plotted against a red antiphase boundary, set to the Fireworks mode",
+    "credit": "HoRNet Plugins"
+  },
+  "temecula-dsp-core": {
+    "alt": "The CORE EQ in spectral mode: a teal response curve with three band handles over the analyser, the band panel reading 3.50 kHz, +5.0 dB and Q 2.00",
+    "credit": "Temecula DSP"
+  },
+  "parish-audio-ge10": {
+    "alt": "The GE10 graphic equaliser: eleven faders from input through ten octave bands to output, each with its gain printed underneath",
+    "credit": "Parish Audio"
+  },
+  "tinyant-purpl": {
+    "alt": "The purpl interface: a purple panel with garden-named controls around a central bloom dial, titled a reverb that blooms",
+    "credit": "tinyant productions"
+  },
+  "hot-shower-audio-bathrooms": {
+    "alt": "The bathROOMS interface showing a cutaway room with position, surface, slap, wash and temp controls around it",
+    "credit": "Hot Shower Audio"
+  },
+  "acustica-audio-vista": {
+    "alt": "The VISTA analysis window: four overlaid frequency response curves on a magnitude grid from 20 Hz to 20 kHz",
+    "credit": "Acustica Audio"
+  },
+  "form-and-frequency-my-drum-core-lite": {
+    "alt": "The kit map from My Drum Core, showing kick, snare, hats, rack and floor toms and cymbals as a diagram",
+    "credit": "Form & Frequency"
+  },
+  "vinci-sounds-bow-and-battery": {
+    "alt": "The Bow & Battery cover: a cello and a frame drum beneath the title, subtitled Cinematic Strings & Percussion",
+    "credit": "Vinci Sounds"
+  },
+  "semedo-notes-2": {
+    "alt": "Semedo Notes 2: the MIDI note editor with detected notes in colour across a keyboard, the detection panel on the left and a transport below",
+    "credit": "semedo"
+  },
+  "2b-played-slimverb-2": {
+    "alt": "The SlimVerb 2 panel: a large reverb feed dial in the centre, with drive, high filter, mix, damp, low, high and level around it",
+    "credit": "2B Played Music"
+  },
+  "godlike-loops-loft-piano": {
+    "alt": "LOFT Piano: an upright piano photographed in a warm room, with softness and warmth on the left, room and release on the right, and a keyboard below",
+    "credit": "Godlike Loops"
+  },
+  "13x-audio-moi": {
+    "alt": "The MOI vocal chain: seven coloured strips for tune, squash, heat, air, double, echo and space, each with its own controls",
+    "credit": "13x Audio"
+  },
+  "ashborne-audio-irontooth": {
+    "alt": "The Irontooth interface: Fang, Clip and Output dials above input, view and output meters, in teal on black",
+    "credit": "Ashborne Audio"
+  },
+  "occult-audio-tallow-waterphone": {
+    "alt": "The TALLOW: Waterphone cover: a line drawing of a struck waterphone above the title, with the words submerged, strange, alive",
+    "credit": "Occult Audio"
+  },
+  "push-and-groove-beadscape-core": {
+    "alt": "Beadscape Core: a live grain view along the top, grain engine dials below it and a texture panel with four tape characters on the right",
+    "credit": "Push and Groove"
+  },
+  "nusofting-sinnah": {
+    "alt": "The Sinnah synthesiser panel: wave, harmonics and noise sources, an ADSR envelope, a three-band EQ and a delay matrix",
+    "credit": "NuSofting"
+  },
+  "timexile-flows": {
+    "alt": "The FLOWS interface: four loop pads with mix, dynamics and filter controls, a date dial in the middle and the title five years of improv",
+    "credit": "Timexile"
+  },
+  "toybox-audio-thump-one": {
+    "alt": "Thump One in coral pink: the shape display across the top, kick controls for punch, table, drive, level and a layer section on the right",
+    "credit": "Toybox Audio"
+  },
+  "crow-hill-gum": {
+    "alt": "The GUM interface: a large circular dial with a bird at its centre, four numbered dials beside it and a piano keyboard beneath",
+    "credit": "The Crow Hill Company"
+  },
+  "pluginboutique-bloom-palette-object-lite": {
+    "alt": "Bloom Palette Object: white, teal and yellow shapes floating over an orange background, with disc controls on either side",
+    "credit": "Plugin Boutique"
+  },
+  "fracture-sounds-blueprint-string-chords": {
+    "alt": "Blueprint String Chords: dynamics, colour, stereo width and reverb dials above sustain, staccato and performance switches, with a close, mid and far mic mix",
+    "credit": "Fracture Sounds"
   }
 }
