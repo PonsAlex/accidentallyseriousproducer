@@ -2727,3 +2727,27 @@ asp-partner-banner {
   font-size: 0.85rem;
   cursor: pointer;
 }
+
+/* The frame is invisible: only the picture is on the page. The box keeps its size so
+   cards line up, the picture is contained inside it and centred, and whatever space
+   is left over belongs to the page rather than to a drawn rectangle. */
+.product-figure,
+.offer-figure {
+  margin: 0 0 1rem;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.product-figure img,
+.offer-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+  border: 0;
+  margin: 0 auto;
+}
