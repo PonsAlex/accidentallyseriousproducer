@@ -2207,5 +2207,16 @@
     "status": "active",
     "createdAt": "2026-12-02T21:45:05.256Z",
     "updatedAt": "2026-12-02T21:45:05.256Z"
+  },
+  {
+    "id": "loot-audio-loot-bridge",
+    "slug": "loot-audio-loot-bridge",
+    "programId": "loot-audio",
+    "name": "Loot Bridge",
+    "category": "plugin",
+    "description": "Loot Bridge",
+    "status": "active",
+    "createdAt": "2026-12-03T13:28:31.653Z",
+    "updatedAt": "2026-12-03T13:28:31.653Z"
   }
 ]

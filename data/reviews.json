@@ -1475,7 +1475,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-ashborne-audio-irontooth",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "crow-hill-gum",
@@ -1487,7 +1487,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-the-crow-hill-company-gum",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "epica-audio-denoiser",
@@ -1499,7 +1499,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-epica-audio-denoiser",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "fracture-sounds-blueprint-string-chords",
@@ -1511,7 +1511,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-fracture-sounds-blueprint-string-chords",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "nusofting-sinnah",
@@ -1523,7 +1523,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-nusofting-sinnah",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "occult-audio-tallow-waterphone",
@@ -1535,7 +1535,7 @@
       "startsAtDate": null,
       "endsAtDate": "2026-12-31",
       "href": "/go/link-occult-audio-tallow-waterphone",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "pluginboutique-bloom-palette-object-lite",
@@ -1547,7 +1547,7 @@
       "startsAtDate": null,
       "endsAtDate": "2026-12-31",
       "href": "/go/link-plugin-boutique-bloom-palette-object-lite",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "push-and-groove-beadscape-core",
@@ -1559,7 +1559,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-push-and-groove-beadscape-core",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "timexile-flows",
@@ -1571,7 +1571,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-timexile-flows",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "toybox-audio-thump-one",
@@ -1583,7 +1583,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-toybox-audio-thump-one",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "13x-audio-moi",
@@ -1595,7 +1595,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-13x-audio-moi",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "2b-played-slimverb-2",
@@ -1607,7 +1607,7 @@
       "startsAtDate": null,
       "endsAtDate": "2026-12-03",
       "href": "/go/link-2b-played-music-slimverb-2",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "godlike-loops-loft-piano",
@@ -1619,7 +1619,7 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-godlike-loops-loft-piano",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
     },
     {
       "recordId": "semedo-notes-2",
@@ -1631,7 +1631,19 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-semedo-semedo-notes-2",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "loot-audio-loot-bridge",
+      "blockId": "product-review-loot-audio-loot-bridge",
+      "publishedAt": "2026-12-03",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Loot Audio - Loot Bridge",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-loot-audio-loot-bridge",
+      "updatedAt": "2026-12-03"
     }
   ]
 }

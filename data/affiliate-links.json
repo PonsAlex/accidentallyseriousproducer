@@ -2154,5 +2154,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-02T21:45:05.256Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-loot-audio-loot-bridge",
+    "productId": "loot-audio-loot-bridge",
+    "programId": "loot-audio",
+    "destinationUrl": "https://www.lootaudio.com/loot-bridge",
+    "fallbackUrl": "https://www.lootaudio.com/loot-bridge",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-03T13:28:31.653Z",
+    "allowFallback": true
   }
 ]
