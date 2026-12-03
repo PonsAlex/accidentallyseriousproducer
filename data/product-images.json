@@ -2,5 +2,41 @@
   "epica-audio-denoiser": {
     "alt": "The Denoiser interface: a Learn control and a single large knob above a noise reduction display",
     "credit": "Épica Audio"
+  },
+  "loot-audio-loot-bridge": {
+    "alt": "Loot Loops, the four-track tempo-synced loop arranger, with four coloured loop lanes and a full console strip per track",
+    "credit": "Loot Audio"
+  },
+  "hornet-plugins-stereoview": {
+    "alt": "The StereoView polar display: a golden stereo field plotted against an antiphase boundary",
+    "credit": "HoRNet Plugins"
+  },
+  "temecula-dsp-core": {
+    "alt": "The CORE suite interface, with its EQ curve and band handles across a dark spectrum display",
+    "credit": "Temecula DSP"
+  },
+  "parish-audio-ge10": {
+    "alt": "The GE10 graphic equaliser: ten vertical faders from 31 Hz to 16 kHz with input and output gain",
+    "credit": "Parish Audio"
+  },
+  "tinyant-purpl": {
+    "alt": "The purpl interface: a purple panel of garden-named controls around a central bloom dial",
+    "credit": "tinyant productions"
+  },
+  "hot-shower-audio-bathrooms": {
+    "alt": "The bathROOMS interface showing a cutaway room with position, surface, slap, wash and temp controls",
+    "credit": "Hot Shower Audio"
+  },
+  "acustica-audio-vista": {
+    "alt": "The VISTA measurement window with several overlaid frequency response curves on a dark grid",
+    "credit": "Acustica Audio"
+  },
+  "form-and-frequency-my-drum-core-lite": {
+    "alt": "The kit map from My Drum Core, showing kick, snare, hats, rack, floor tom and cymbals as a diagram",
+    "credit": "Form & Frequency"
+  },
+  "vinci-sounds-bow-and-battery": {
+    "alt": "The Bow & Battery cover: a cello and a frame drum beneath the title, subtitled Cinematic Strings & Percussion",
+    "credit": "Vinci Sounds"
   }
 }
