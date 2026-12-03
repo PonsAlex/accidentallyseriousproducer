@@ -1,5 +1,7 @@
 import {
   copyFile,
+  readdir,
+  readFile,
   cp,
   mkdir,
   rm,
@@ -148,6 +150,41 @@ async function main() {
   // The archive index, feed, sitemap and robots are derived from the pages just
   // copied, so a published post cannot be missing from them.
   const discovery = await buildDiscovery({ outputDirectory });
+
+  // The hero button is the one link on the site that must never name a month
+  // somebody forgot to update. The build already knows which article is newest, so
+  // it rewrites every `data-latest-radar` link instead of warning that it is stale —
+  // a warning nobody reads is the same as no check at all.
+  if (discovery.home?.newest) {
+    const indexPath = path.join(outputDirectory, "index.html");
+    const home = await readFile(indexPath, "utf8");
+    // The newest article could be an audit; the hero wants the newest radar. The date
+    // each radar speaks from is in its own page, so read it rather than guess from a
+    // filename that says "december" and sorts nothing.
+    const radarDirectory = path.join(outputDirectory, "articles");
+    let newestRadar = discovery.home.newest;
+    let newestDate = "";
+    for (const name of await readdir(radarDirectory)) {
+      if (!/^radar-.*\.html$/.test(name)) continue;
+      const html = await readFile(path.join(radarDirectory, name), "utf8");
+      const match = html.match(/"datePublished":\s*"(\d{4}-\d{2}-\d{2})"/);
+      if (match && match[1] > newestDate) {
+        newestDate = match[1];
+        newestRadar = `/articles/${name}`;
+      }
+    }
+    const rewritten = home.replace(
+      /(<a\b[^>]*\bdata-latest-radar\b[^>]*\bhref=")([^"]*)(")/g,
+      (match, before, href, after) => `${before}${newestRadar}${after}`
+    ).replace(
+      /(<a\b[^>]*\bhref=")([^"]*)("[^>]*\bdata-latest-radar\b)/g,
+      (match, before, href, after) => `${before}${newestRadar}${after}`
+    );
+    if (rewritten !== home) {
+      await writeFile(indexPath, rewritten, "utf8");
+      console.log(`  Home: botão do hero apontado para ${newestRadar}`);
+    }
+  }
   console.log(
     `Descoberta: ${discovery.articles} artigo(s) no arquivo, feed e sitemap gerados.`
   );
