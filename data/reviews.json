@@ -1766,6 +1766,18 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "recordId": "jst-freqsniper",
+      "blockId": "product-review-jst-freqsniper",
+      "publishedAt": "2026-12-04",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "JST - FreqSniper",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-jst-freqsniper",
+      "updatedAt": "2026-12-04"
+    },
+    {
       "recordId": "prod-shane-forgets",
       "blockId": "product-review-prod-shane-forgets",
       "publishedAt": "2026-12-04",
