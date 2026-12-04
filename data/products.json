@@ -2350,5 +2350,16 @@
     "status": "active",
     "createdAt": "2026-12-04T12:46:20.514Z",
     "updatedAt": "2026-12-04T12:46:20.514Z"
+  },
+  {
+    "id": "jst-freqsniper",
+    "slug": "jst-freqsniper",
+    "programId": "jst",
+    "name": "FreqSniper",
+    "category": "plugin",
+    "description": "FreqSniper",
+    "status": "active",
+    "createdAt": "2026-12-04T22:42:12.733Z",
+    "updatedAt": "2026-12-04T22:42:12.733Z"
   }
 ]
