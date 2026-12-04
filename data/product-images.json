@@ -106,5 +106,9 @@
   "prod-shane-forgets": {
     "alt": "Shane Forgets in a rusted metal case: five blue dials labelled time, recall, fade, rewrite and mix, above default, sync and freeze buttons",
     "credit": "prod. Shane"
+  },
+  "jst-freqsniper": {
+    "alt": "FreqSniper: the spectrum in magenta with three notches placed on the harshest peaks, mode set to dynamic and the FQ, gain and Q dials below",
+    "credit": "JST"
   }
 }

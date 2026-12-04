@@ -2297,5 +2297,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-04T12:46:20.514Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-jst-freqsniper",
+    "productId": "jst-freqsniper",
+    "programId": "jst",
+    "destinationUrl": "https://www.nailthemix.com/free-freqsniper-plugin",
+    "fallbackUrl": "https://www.nailthemix.com/free-freqsniper-plugin",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-04T22:33:41.450Z",
+    "allowFallback": true
   }
 ]
