@@ -2306,5 +2306,27 @@
     "status": "active",
     "createdAt": "2026-12-03T18:34:23.369Z",
     "updatedAt": "2026-12-03T18:34:23.369Z"
+  },
+  {
+    "id": "the-usual-suspects-jade",
+    "slug": "the-usual-suspects-jade",
+    "programId": "the-usual-suspects",
+    "name": "Jade",
+    "category": "plugin",
+    "description": "Jade",
+    "status": "active",
+    "createdAt": "2026-12-04T00:10:23.271Z",
+    "updatedAt": "2026-12-04T00:10:23.271Z"
+  },
+  {
+    "id": "soundrave-catcan-delay",
+    "slug": "soundrave-catcan-delay",
+    "programId": "soundrave",
+    "name": "CatCan Delay",
+    "category": "plugin",
+    "description": "CatCan Delay",
+    "status": "active",
+    "createdAt": "2026-12-04T00:10:23.462Z",
+    "updatedAt": "2026-12-04T00:10:23.462Z"
   }
 ]

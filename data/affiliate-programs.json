@@ -1115,5 +1115,21 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "the-usual-suspects",
+    "name": "The Usual Suspects",
+    "homepage": "https://theusualsuspects.io/downloads/jade",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "soundrave",
+    "name": "SoundRave",
+    "homepage": "https://plugin.soundrave.org/plugins/catcan-delay/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]

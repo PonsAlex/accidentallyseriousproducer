@@ -2253,5 +2253,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-03T18:34:23.369Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-the-usual-suspects-jade",
+    "productId": "the-usual-suspects-jade",
+    "programId": "the-usual-suspects",
+    "destinationUrl": "https://theusualsuspects.io/downloads/jade",
+    "fallbackUrl": "https://theusualsuspects.io/downloads/jade",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-04T00:10:23.271Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-soundrave-catcan-delay",
+    "productId": "soundrave-catcan-delay",
+    "programId": "soundrave",
+    "destinationUrl": "https://plugin.soundrave.org/plugins/catcan-delay/",
+    "fallbackUrl": "https://plugin.soundrave.org/plugins/catcan-delay/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-04T00:10:23.462Z",
+    "allowFallback": true
   }
 ]

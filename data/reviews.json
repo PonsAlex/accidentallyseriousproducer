@@ -1706,6 +1706,18 @@
       "updatedAt": "2026-12-03"
     },
     {
+      "recordId": "soundrave-catcan-delay",
+      "blockId": "product-review-soundrave-catcan-delay",
+      "publishedAt": "2026-12-03",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "SoundRave - CatCan Delay",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-soundrave-catcan-delay",
+      "updatedAt": "2026-12-03"
+    },
+    {
       "recordId": "temecula-dsp-core",
       "blockId": "product-review-temecula-dsp-core",
       "publishedAt": "2026-12-03",
@@ -1715,6 +1727,18 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-temecula-dsp-core",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "recordId": "the-usual-suspects-jade",
+      "blockId": "product-review-the-usual-suspects-jade",
+      "publishedAt": "2026-12-03",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "The Usual Suspects - Jade",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-the-usual-suspects-jade",
       "updatedAt": "2026-12-03"
     },
     {

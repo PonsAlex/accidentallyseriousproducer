@@ -90,5 +90,13 @@
   "fracture-sounds-blueprint-string-chords": {
     "alt": "Blueprint String Chords: dynamics, colour, stereo width and reverb dials above sustain, staccato and performance switches, with a close, mid and far mic mix",
     "credit": "Fracture Sounds"
+  },
+  "the-usual-suspects-jade": {
+    "alt": "The Jade editor: tone banks on the left, and the TVF, TVA and LFO panels from the JD-990 laid out across the window",
+    "credit": "The Usual Suspects"
+  },
+  "soundrave-catcan-delay": {
+    "alt": "CatCan Delay in a teal and cream tin: time, regain, mix and output dials above depth, low cut, drift and bloom, with a picture of a cat on the can",
+    "credit": "SoundRave"
   }
 }
