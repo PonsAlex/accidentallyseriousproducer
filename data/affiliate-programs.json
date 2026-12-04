@@ -1131,5 +1131,21 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "ztekno-loops",
+    "name": "Ztekno Loops",
+    "homepage": "https://zteknoloops.com/plugins/ztekno-console.html",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "prod-shane",
+    "name": "prod. Shane",
+    "homepage": "https://prodshane.gumroad.com/l/pocjuj",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]

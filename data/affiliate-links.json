@@ -2275,5 +2275,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-04T00:10:23.462Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-ztekno-loops-ztekno-console",
+    "productId": "ztekno-loops-ztekno-console",
+    "programId": "ztekno-loops",
+    "destinationUrl": "https://zteknoloops.com/plugins/ztekno-console.html",
+    "fallbackUrl": "https://zteknoloops.com/plugins/ztekno-console.html",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-04T12:46:20.338Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-prod-shane-shane-forgets",
+    "productId": "prod-shane-shane-forgets",
+    "programId": "prod-shane",
+    "destinationUrl": "https://prodshane.gumroad.com/l/pocjuj",
+    "fallbackUrl": "https://prodshane.gumroad.com/l/pocjuj",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-04T12:46:20.514Z",
+    "allowFallback": true
   }
 ]

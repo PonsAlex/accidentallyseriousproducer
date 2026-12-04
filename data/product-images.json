@@ -98,5 +98,13 @@
   "soundrave-catcan-delay": {
     "alt": "CatCan Delay: a tin of cat food beside the dials for time, regeneration, tone, mix, input, heads, drift and bloom, with the electrostatic memory drum below",
     "credit": "SoundRave"
+  },
+  "ztekno-console": {
+    "alt": "ZTEKNO Console's two windows: the channel strip on the left with its input and output dials, and the bus on the right with drive, mix and output",
+    "credit": "Ztekno Loops"
+  },
+  "prod-shane-forgets": {
+    "alt": "Shane Forgets in a rusted metal case: five blue dials labelled time, recall, fade, rewrite and mix, above default, sync and freeze buttons",
+    "credit": "prod. Shane"
   }
 }

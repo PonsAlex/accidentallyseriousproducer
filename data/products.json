@@ -2328,5 +2328,27 @@
     "status": "active",
     "createdAt": "2026-12-04T00:10:23.462Z",
     "updatedAt": "2026-12-04T00:10:23.462Z"
+  },
+  {
+    "id": "ztekno-loops-ztekno-console",
+    "slug": "ztekno-loops-ztekno-console",
+    "programId": "ztekno-loops",
+    "name": "ZTEKNO Console",
+    "category": "bundle",
+    "description": "ZTEKNO Console",
+    "status": "active",
+    "createdAt": "2026-12-04T12:46:20.338Z",
+    "updatedAt": "2026-12-04T12:46:20.338Z"
+  },
+  {
+    "id": "prod-shane-shane-forgets",
+    "slug": "prod-shane-shane-forgets",
+    "programId": "prod-shane",
+    "name": "Shane Forgets",
+    "category": "plugin",
+    "description": "Shane Forgets",
+    "status": "active",
+    "createdAt": "2026-12-04T12:46:20.514Z",
+    "updatedAt": "2026-12-04T12:46:20.514Z"
   }
 ]
