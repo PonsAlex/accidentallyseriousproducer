@@ -92,11 +92,11 @@
     "credit": "Fracture Sounds"
   },
   "the-usual-suspects-jade": {
-    "alt": "The Jade editor: tone banks on the left, and the TVF, TVA and LFO panels from the JD-990 laid out across the window",
+    "alt": "Jade's MAIN panel: the green JD-990 display showing patch U001, tone slots A to D on the right, and the row of function keys beneath",
     "credit": "The Usual Suspects"
   },
   "soundrave-catcan-delay": {
-    "alt": "CatCan Delay in a teal and cream tin: time, regain, mix and output dials above depth, low cut, drift and bloom, with a picture of a cat on the can",
+    "alt": "CatCan Delay: a tin of cat food beside the dials for time, regeneration, tone, mix, input, heads, drift and bloom, with the electrostatic memory drum below",
     "credit": "SoundRave"
   }
 }
