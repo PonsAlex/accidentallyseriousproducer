@@ -2361,5 +2361,27 @@
     "status": "active",
     "createdAt": "2026-12-04T22:42:12.733Z",
     "updatedAt": "2026-12-04T22:42:12.733Z"
+  },
+  {
+    "id": "13x-audio-meltdown",
+    "slug": "13x-audio-meltdown",
+    "programId": "13x-audio",
+    "name": "MELTDOWN",
+    "category": "plugin",
+    "description": "MELTDOWN",
+    "status": "active",
+    "createdAt": "2026-12-06T22:25:59.096Z",
+    "updatedAt": "2026-12-06T22:25:59.096Z"
+  },
+  {
+    "id": "feddsp-loadngo",
+    "slug": "feddsp-loadngo",
+    "programId": "feddsp",
+    "name": "loadNgo",
+    "category": "plugin",
+    "description": "loadNgo",
+    "status": "active",
+    "createdAt": "2026-12-06T22:25:59.257Z",
+    "updatedAt": "2026-12-06T22:25:59.257Z"
   }
 ]
