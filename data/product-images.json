@@ -110,5 +110,13 @@
   "jst-freqsniper": {
     "alt": "FreqSniper: the spectrum in magenta with three notches placed on the harshest peaks, mode set to dynamic and the FQ, gain and Q dials below",
     "credit": "JST"
+  },
+  "13x-audio-meltdown": {
+    "alt": "MELTDOWN: a brushed metal panel with a temperature dial at melting point, DRIVE on the left, and source selection from tube through tape and iron to fried",
+    "credit": "13x Audio"
+  },
+  "feddsp-loadngo": {
+    "alt": "loadNgo in pink: two cabinet slots named Amber and Cinder above a ten-band EQ running from HPF through 60 Hz to 8 kHz",
+    "credit": "fedDSP"
   }
 }

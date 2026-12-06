@@ -671,7 +671,7 @@
   {
     "id": "13x-audio",
     "name": "13x Audio",
-    "homepage": "https://13x.audio/products/moi",
+    "homepage": "https://13x.audio/meltdown",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1152,6 +1152,14 @@
     "id": "jst",
     "name": "JST",
     "homepage": "https://www.nailthemix.com/free-freqsniper-plugin",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "feddsp",
+    "name": "fedDSP",
+    "homepage": "https://feddsp.com/products/loadngo/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

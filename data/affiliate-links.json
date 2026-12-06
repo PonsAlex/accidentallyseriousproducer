@@ -2308,5 +2308,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-04T22:42:12.733Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-13x-audio-meltdown",
+    "productId": "13x-audio-meltdown",
+    "programId": "13x-audio",
+    "destinationUrl": "https://13x.audio/meltdown",
+    "fallbackUrl": "https://13x.audio/meltdown",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-06T22:25:59.096Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-feddsp-loadngo",
+    "productId": "feddsp-loadngo",
+    "programId": "feddsp",
+    "destinationUrl": "https://feddsp.com/products/loadngo/",
+    "fallbackUrl": "https://feddsp.com/products/loadngo/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-06T22:25:59.257Z",
+    "allowFallback": true
   }
 ]
