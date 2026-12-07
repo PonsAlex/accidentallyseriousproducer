@@ -2383,5 +2383,38 @@
     "status": "active",
     "createdAt": "2026-12-06T22:25:59.257Z",
     "updatedAt": "2026-12-06T22:25:59.257Z"
+  },
+  {
+    "id": "alfa-plugins-riseverb",
+    "slug": "alfa-plugins-riseverb",
+    "programId": "alfa-plugins",
+    "name": "RiseVerb",
+    "category": "plugin",
+    "description": "RiseVerb",
+    "status": "active",
+    "createdAt": "2026-12-07T21:47:55.092Z",
+    "updatedAt": "2026-12-07T21:47:55.092Z"
+  },
+  {
+    "id": "kv331-audio-synthmaster-2",
+    "slug": "kv331-audio-synthmaster-2",
+    "programId": "kv331-audio",
+    "name": "SynthMaster 2",
+    "category": "plugin",
+    "description": "SynthMaster 2",
+    "status": "active",
+    "createdAt": "2026-12-07T21:47:55.260Z",
+    "updatedAt": "2026-12-07T21:47:55.260Z"
+  },
+  {
+    "id": "push-and-groove-ix-bus-core",
+    "slug": "push-and-groove-ix-bus-core",
+    "programId": "push-and-groove",
+    "name": "IX-BUS CORE",
+    "category": "plugin",
+    "description": "IX-BUS CORE",
+    "status": "active",
+    "createdAt": "2026-12-07T21:47:55.415Z",
+    "updatedAt": "2026-12-07T21:47:55.415Z"
   }
 ]
