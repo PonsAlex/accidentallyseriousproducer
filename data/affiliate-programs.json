@@ -1031,7 +1031,7 @@
   {
     "id": "push-and-groove",
     "name": "Push and Groove",
-    "homepage": "https://pushandgroove.com/beadscape-core/",
+    "homepage": "https://pushandgroove.com/ixbus-core/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1160,6 +1160,22 @@
     "id": "feddsp",
     "name": "fedDSP",
     "homepage": "https://feddsp.com/products/loadngo/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "alfa-plugins",
+    "name": "ALFA Plugins",
+    "homepage": "https://plugin.alfamusic.co.il/riseverb",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "kv331-audio",
+    "name": "KV331 Audio",
+    "homepage": "https://www.synthmaster.com/synthmaster.aspx",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
