@@ -2330,5 +2330,38 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-06T22:25:59.257Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-alfa-plugins-riseverb",
+    "productId": "alfa-plugins-riseverb",
+    "programId": "alfa-plugins",
+    "destinationUrl": "https://plugin.alfamusic.co.il/riseverb",
+    "fallbackUrl": "https://plugin.alfamusic.co.il/riseverb",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-07T21:47:55.092Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-kv331-audio-synthmaster-2",
+    "productId": "kv331-audio-synthmaster-2",
+    "programId": "kv331-audio",
+    "destinationUrl": "https://www.synthmaster.com/synthmaster.aspx",
+    "fallbackUrl": "https://www.synthmaster.com/synthmaster.aspx",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-07T21:50:47.692Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-push-and-groove-ix-bus-core",
+    "productId": "push-and-groove-ix-bus-core",
+    "programId": "push-and-groove",
+    "destinationUrl": "https://pushandgroove.com/ixbus-core/",
+    "fallbackUrl": "https://pushandgroove.com/ixbus-core/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-07T21:47:55.415Z",
+    "allowFallback": true
   }
 ]

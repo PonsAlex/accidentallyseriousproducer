@@ -118,5 +118,17 @@
   "feddsp-loadngo": {
     "alt": "loadNgo in pink: two cabinet slots named Amber and Cinder above a ten-band EQ running from HPF through 60 Hz to 8 kHz",
     "credit": "fedDSP"
+  },
+  "alfa-plugins-riseverb": {
+    "alt": "RiseVerb: a pale panel with a waveform strip, Space 1 and Space 2 tabs above it, bar-length buttons from half a bar to four bars, and play, stop, record and copy buttons",
+    "credit": "ALFA Plugins"
+  },
+  "kv331-synthmaster-2": {
+    "alt": "SynthMaster 2: two filter panels and an ADSR envelope over a multiband oscillator display, with the matrix panel on the right routing sources to targets",
+    "credit": "KV331 Audio"
+  },
+  "push-and-groove-ixbus-core": {
+    "alt": "IX-BUS CORE: three large dials for LOWIX, GROOVIX and GLUIX, each with its own mode buttons, and a master meter with auto level match on the right",
+    "credit": "Push and Groove"
   }
 }
