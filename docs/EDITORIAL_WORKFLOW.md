@@ -1,0 +1,123 @@
+# ASP Editorial Workflow
+
+This document describes the **current operating workflow** for Accidentally Serious Producer. It supersedes older descriptions of automated editorial pipelines as the day-to-day process. Existing scripts and contracts remain available for technical reference.
+
+## 1. Operating model
+
+ASP is a small, human-led editorial operation. The editor performs research and curation; GPT is the primary editorial assistant; DSH is optional; the editor approves the final content and controls publication.
+
+The process should reduce the time between a useful discovery and a trustworthy publication. It should not create extra administration merely to keep tools or automations busy.
+
+## 2. Research handoff
+
+The editor may submit a discovery as a short message containing any useful combination of:
+
+- source URL(s), preferably the official product, developer or vendor page;
+- screenshot(s) showing information that may be missing from page text, such as prices, deadlines, coupon terms, bundles or eligibility;
+- the editor's notes about why the item is interesting;
+- the editor's initial verdict or intended treatment;
+- any known limitations, doubts or details that need checking.
+
+A complete dossier is not required to begin. If an important fact is missing, GPT should identify the gap and ask for the smallest useful clarification rather than guessing.
+
+### Suggested handoff note
+
+```text
+Item:
+Source link(s):
+Screenshots:
+My notes:
+My verdict / intended treatment:
+What I want produced (Deal, Freebie, article, tutorial, Audit candidate):
+Questions or uncertainties:
+```
+
+## 3. GPT: primary editorial assistant
+
+GPT owns the first editorial pass:
+
+1. identify the item, vendor, product and type of opportunity;
+2. inspect the supplied sources and screenshots;
+3. distinguish confirmed facts from assumptions, promotional language and missing information;
+4. verify time-sensitive facts against the official source where possible;
+5. flag inconsistencies in price, currency, dates, coupon, eligibility, licensing or destination;
+6. organize the item into the appropriate ASP format;
+7. draft concise English copy consistent with the site's tone and standards;
+8. report unresolved questions and any source that could not be checked.
+
+GPT may recommend a structure, headline, context or provisional classification. It must preserve the editor's verdict and must not silently replace it. If the editor has not supplied a verdict and one is required, ask or clearly mark any suggestion as provisional.
+
+## 4. DSH: optional second pass
+
+DeepSeek Harness (DSH) is not a required stage and should not receive every item by default.
+
+Use it selectively when:
+- GPT has reached a usage limit;
+- a task benefits from a second independent opinion;
+- a specific technical or editorial question warrants another pass;
+- the editor explicitly asks for a comparison.
+
+Avoid sending the same full task to multiple agents without a clear reason. The editor should not have to reconcile competing drafts routinely. GPT remains the default first pass unless the editor changes this policy.
+
+## 5. Human review and revision
+
+The editor checks the proposed content and may:
+- approve it;
+- request a factual correction;
+- request a different angle, length or tone;
+- provide missing evidence;
+- reject or defer the item.
+
+GPT applies the requested corrections and returns a revised draft. The editor's approval is explicit; silence or a generated checklist is not approval.
+
+## 6. Preview and publication
+
+For repository changes, the approved content is implemented on a focused branch and made available for preview where the repository's deployment integration supports it.
+
+The editor:
+1. opens the preview;
+2. checks the actual rendered page, images, links, layout and disclosure;
+3. requests corrections or approves;
+4. reviews the pull request diff;
+5. performs the manual merge.
+
+No assistant or automation may merge to `main` or publish autonomously. A passing test suite does not replace visual review or editorial approval.
+
+For a content draft that is only being prepared in chat, do not create or modify repository files unless the editor asks for implementation.
+
+## 7. Content streams
+
+### Freebies
+
+Verify whether the item is genuinely free and identify any conditions: account registration, newsletter signup, code, minimum purchase, trial period, subscription, limited license or regional restriction. Do not label a paid-with-purchase bundle or a trial as unconditionally free.
+
+### Deals and affiliate promotions
+
+Use the supplier's own materials as the factual source for product details and offer terms. Preserve the supplied price, currency, discount basis, dates, coupon and eligibility rules accurately. ASP may add concise context, but must not invent product specifications, scarcity, savings or endorsements.
+
+Verify the destination URL and affiliate relationship. Keep the required disclosure visible near eligible links. If a screenshot contains a material fact that is not available in text, cite it in the editorial notes and ask the editor to reconfirm it if the image is ambiguous.
+
+### Tutorials and practical articles
+
+Prefer a focused problem and a reproducible outcome. Distinguish steps personally tested by the editor from steps summarized from official documentation. Do not claim that a workflow was tested if it was not.
+
+### Plugin Audit
+
+Follow the monthly process in [Plugin Audit](PLUGIN-AUDIT.md). The monthly feature is scheduled for the last Sunday of the month. The schedule is a planning target, not permission to invent tests or conclusions.
+
+## 8. Records and privacy
+
+Only sanitized, publication-ready facts belong in public repository files. Never commit credentials, private email bodies, personal data, payment information, private candidate records or unredacted correspondence.
+
+Keep the current data contracts and validation scripts intact. If a proposed workflow conflicts with an existing contract, stop and explain the conflict rather than bypassing validation.
+
+## 9. Continuous improvement
+
+A process change is worth adopting when it demonstrably:
+- saves the editor time;
+- improves factual accuracy or editorial quality;
+- reduces recurring correction work;
+- improves reader usefulness; or
+- supports sustainable revenue without compromising editorial independence.
+
+Do not add an automation just because it is technically possible.
