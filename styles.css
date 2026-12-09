@@ -2819,9 +2819,15 @@ asp-partner-banner {
   margin: 2rem 0;
   padding: 1.2rem;
   border: 1px solid var(--line, #d8d4cc);
-  background: var(--paper, #f7f4ee);
+  color: #f4f1ea;
+  background: #24172b;
+  border-color: #594268;
 }
-.partner-gift-reminder h2 { margin-top: 0.2rem; }
+.partner-gift-reminder h2 { margin-top: 0.2rem; color: #fff; }
+.partner-gift-reminder p { color: #e8deec; }
+.partner-gift-reminder .eyebrow { color: #ffb858; }
+.partner-gift-reminder strong { color: #fff; }
+.partner-end-year-banner { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
 .partner-gift-reminder .partner-banner { margin: 0; }
 .partner-gift-reminder .partner-sprite { width: 100%; }
 .offer-figure .partner-sprite { aspect-ratio: 1 / 1; }
