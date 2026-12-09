@@ -2418,5 +2418,38 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-09T09:46:37.171Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-dsk-music-genesix",
+    "productId": "dsk-music-genesix",
+    "programId": "dsk-music",
+    "destinationUrl": "https://www.dskmusic.com/genesix/",
+    "fallbackUrl": "https://www.dskmusic.com/genesix/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-09T23:31:34.699Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-tonegrid-tonegrid",
+    "productId": "tonegrid-tonegrid",
+    "programId": "tonegrid",
+    "destinationUrl": "https://www.tonegrid.net/",
+    "fallbackUrl": "https://www.tonegrid.net/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-09T23:31:34.830Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-dawjunkie-dss-130se",
+    "productId": "dawjunkie-dss-130se",
+    "programId": "dawjunkie",
+    "destinationUrl": "https://dawjunkie.com/op/free-dss130se/",
+    "fallbackUrl": "https://dawjunkie.com/op/free-dss130se/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-09T23:31:34.996Z",
+    "allowFallback": true
   }
 ]

@@ -2471,5 +2471,38 @@
     "status": "active",
     "createdAt": "2026-12-09T09:46:37.171Z",
     "updatedAt": "2026-12-09T09:46:37.171Z"
+  },
+  {
+    "id": "dsk-music-genesix",
+    "slug": "dsk-music-genesix",
+    "programId": "dsk-music",
+    "name": "Genesix",
+    "category": "plugin",
+    "description": "Genesix",
+    "status": "active",
+    "createdAt": "2026-12-09T23:31:34.699Z",
+    "updatedAt": "2026-12-09T23:31:34.699Z"
+  },
+  {
+    "id": "tonegrid-tonegrid",
+    "slug": "tonegrid-tonegrid",
+    "programId": "tonegrid",
+    "name": "ToneGrid",
+    "category": "plugin",
+    "description": "ToneGrid",
+    "status": "active",
+    "createdAt": "2026-12-09T23:31:34.830Z",
+    "updatedAt": "2026-12-09T23:31:34.830Z"
+  },
+  {
+    "id": "dawjunkie-dss-130se",
+    "slug": "dawjunkie-dss-130se",
+    "programId": "dawjunkie",
+    "name": "DSS-130SE",
+    "category": "plugin",
+    "description": "DSS-130SE",
+    "status": "active",
+    "createdAt": "2026-12-09T23:31:34.996Z",
+    "updatedAt": "2026-12-09T23:31:34.996Z"
   }
 ]

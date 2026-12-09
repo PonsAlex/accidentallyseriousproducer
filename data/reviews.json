@@ -1874,6 +1874,30 @@
       "updatedAt": "2026-12-09"
     },
     {
+      "recordId": "dawjunkie-dss-130se",
+      "blockId": "product-review-dawjunkie-dss-130se",
+      "publishedAt": "2026-12-09",
+      "verdict": "Digital Furniture",
+      "status": "Free",
+      "productName": "DAWJunkie - DSS-130SE",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-dawjunkie-dss-130se",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "recordId": "dsk-music-genesix",
+      "blockId": "product-review-dsk-music-genesix",
+      "publishedAt": "2026-12-09",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "DSK Music - Genesix",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-dsk-music-genesix",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "recordId": "krystal-dynamics-krystalshaper",
       "blockId": "product-review-krystal-dynamics-krystalshaper",
       "publishedAt": "2026-12-09",
@@ -1919,6 +1943,18 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-riverflux-audio-relic-0-5-1",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "recordId": "tonegrid-tonegrid",
+      "blockId": "product-review-tonegrid-tonegrid",
+      "publishedAt": "2026-12-09",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "ToneGrid - ToneGrid",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-tonegrid-tonegrid",
       "updatedAt": "2026-12-09"
     }
   ]
