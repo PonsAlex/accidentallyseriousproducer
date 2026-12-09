@@ -71,7 +71,7 @@
   {
     "id": "dawjunkie",
     "name": "DAWJunkie",
-    "homepage": "https://dawjunkie.com",
+    "homepage": "https://dawjunkie.com/op/free-dss130se/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1208,6 +1208,22 @@
     "id": "nbg",
     "name": "NBG",
     "homepage": "https://nbgplugin.gumroad.com/l/echo-era-6080",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "dsk-music",
+    "name": "DSK Music",
+    "homepage": "https://www.dskmusic.com/genesix/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "tonegrid",
+    "name": "ToneGrid",
+    "homepage": "https://www.tonegrid.net/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

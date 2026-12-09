@@ -150,5 +150,17 @@
   "riverflux-relic-0-5-1": {
     "alt": "The Relic cover: twenty studio units as plugin panels on the right, with the words 20 classic studio units, yours free, and the line NEW faces for the RF-750 and RF-738",
     "credit": "RiverFlux Audio"
+  },
+  "dsk-music-genesix": {
+    "alt": "Genesix: a large GENERATE button above the derived patch details, with the oscillator, filter and envelope panels on the left, the macro dials on the right and a keyboard across the bottom",
+    "credit": "DSK Music"
+  },
+  "tonegrid-tonegrid": {
+    "alt": "ToneGrid: an amplifier and cabinet on a stage with a pedalboard of seven pedals beneath, and the amp gain, true space, volume and FX rack controls under it",
+    "credit": "ToneGrid"
+  },
+  "dawjunkie-dss-130se": {
+    "alt": "DSS-130SE: volume, compress and crunch controls on the left, ADSR and filter sliders in the middle, and piano, xylophone, violin and clarinet voice buttons on the right",
+    "credit": "DAWJunkie"
   }
 }
