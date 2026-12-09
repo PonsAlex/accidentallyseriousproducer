@@ -2416,5 +2416,49 @@
     "status": "active",
     "createdAt": "2026-12-07T21:47:55.415Z",
     "updatedAt": "2026-12-07T21:47:55.415Z"
+  },
+  {
+    "id": "analog-obsession-dbridge",
+    "slug": "analog-obsession-dbridge",
+    "programId": "analog-obsession",
+    "name": "DBridge",
+    "category": "plugin",
+    "description": "DBridge",
+    "status": "active",
+    "createdAt": "2026-12-09T09:43:24.368Z",
+    "updatedAt": "2026-12-09T09:43:24.368Z"
+  },
+  {
+    "id": "lloyd-stellar-thrift-store-fm",
+    "slug": "lloyd-stellar-thrift-store-fm",
+    "programId": "lloyd-stellar",
+    "name": "Thrift Store FM",
+    "category": "plugin",
+    "description": "Thrift Store FM",
+    "status": "active",
+    "createdAt": "2026-12-09T09:43:24.498Z",
+    "updatedAt": "2026-12-09T09:43:24.498Z"
+  },
+  {
+    "id": "krystal-dynamics-krystalshaper",
+    "slug": "krystal-dynamics-krystalshaper",
+    "programId": "krystal-dynamics",
+    "name": "KrystalShaper",
+    "category": "plugin",
+    "description": "KrystalShaper",
+    "status": "active",
+    "createdAt": "2026-12-09T09:43:24.631Z",
+    "updatedAt": "2026-12-09T09:43:24.631Z"
+  },
+  {
+    "id": "nbg-echo-era-60-80",
+    "slug": "nbg-echo-era-60-80",
+    "programId": "nbg",
+    "name": "Echo Era 60/80",
+    "category": "plugin",
+    "description": "Echo Era 60/80",
+    "status": "active",
+    "createdAt": "2026-12-09T09:43:24.756Z",
+    "updatedAt": "2026-12-09T09:43:24.756Z"
   }
 ]

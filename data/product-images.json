@@ -130,5 +130,21 @@
   "push-and-groove-ixbus-core": {
     "alt": "IX-BUS CORE: three large dials for LOWIX, GROOVIX and GLUIX, each with its own mode buttons, and a master meter with auto level match on the right",
     "credit": "Push and Groove"
+  },
+  "analog-obsession-dbridge": {
+    "alt": "DBridge in a battered blue-grey case: stepped ratio, threshold, attack and recovery knobs above gain, mix and a red power button, with a VU meter on the right",
+    "credit": "Analog Obsession"
+  },
+  "lloyd-stellar-thrift-store-fm": {
+    "alt": "Thrift Store FM: a preset list on the left, the two-operator FM panel on the right, and a piano keyboard beneath them",
+    "credit": "Lloyd Stellar"
+  },
+  "krystal-dynamics-krystalshaper": {
+    "alt": "KrystalShaper: the waveform display with transient, sustain and output curves drawn over it, and a row of dials for transient, hold, pump, release and sustain beneath",
+    "credit": "Krystal Dynamics"
+  },
+  "nbg-echo-era-60-80": {
+    "alt": "Echo Era 60/80: two VU meters either side of a tape carriage diagram with four playback heads, and loop guard and wear sliders below",
+    "credit": "NBG"
   }
 }

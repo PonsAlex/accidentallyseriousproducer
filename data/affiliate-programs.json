@@ -1179,5 +1179,37 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "analog-obsession",
+    "name": "Analog Obsession",
+    "homepage": "https://www.patreon.com/analogobsession/posts/dbridge-177135976",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "lloyd-stellar",
+    "name": "Lloyd Stellar",
+    "homepage": "https://lloydstellar.nl/thrift-store-fm.html",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "krystal-dynamics",
+    "name": "Krystal Dynamics",
+    "homepage": "https://krystal-dynamics.itch.io/krystalshaper",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "nbg",
+    "name": "NBG",
+    "homepage": "https://nbgplugin.gumroad.com/l/echo-era-6080",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]
