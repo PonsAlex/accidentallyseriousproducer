@@ -2751,3 +2751,86 @@ asp-partner-banner {
   border: 0;
   margin: 0 auto;
 }
+
+
+/* Partner feature cards and supplied campaign artwork */
+.partner-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1.25rem;
+}
+.partner-feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+.partner-feature-card .button { margin-top: auto; }
+.partner-sprite {
+  display: block;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-color: #f6f4ef;
+}
+.pb-sprite {
+  aspect-ratio: 2.05 / 1;
+  background-image: url("/assets/partner-deals/plugin-boutique-december-2026.webp");
+  background-size: 400% 200%;
+}
+.pb-sprite--gifts { background-position: 0 0; }
+.pb-sprite--excite { background-position: 33.333% 0; }
+.pb-sprite--acon { background-position: 66.666% 0; }
+.pb-sprite--sonnox { background-position: 100% 0; }
+.pb-sprite--melda { background-position: 0 100%; }
+.pb-sprite--native { background-position: 33.333% 100%; }
+.pb-sprite--audio-blast { background-position: 66.666% 100%; }
+.pb-sprite--three-body { background-position: 100% 100%; }
+.wa-sprite {
+  aspect-ratio: 1 / 1;
+  background-image: url("/assets/partner-deals/wa-production-december-2026.webp");
+  background-size: 500% 200%;
+}
+.wa-sprite--cyber { background-position: 0 0; }
+.wa-sprite--ultimate-synths { background-position: 25% 0; }
+.wa-sprite--black-friday { background-position: 50% 0; }
+.wa-sprite--instacomposer { background-position: 75% 0; }
+.wa-sprite--instachord { background-position: 100% 0; }
+.wa-sprite--kshmr { background-position: 0 100%; }
+.wa-sprite--mixboss { background-position: 25% 100%; }
+.wa-sprite--kickshaper { background-position: 50% 100%; }
+.wa-sprite--bassshaper { background-position: 75% 100%; }
+.wa-sprite--mastering { background-position: 100% 100%; }
+.partner-banner {
+  margin: 1.5rem 0;
+}
+.partner-banner .partner-sprite { width: 100%; }
+.partner-banner figcaption,
+.offer-figure figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.partner-gift-reminder {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 1.4rem;
+  margin: 2rem 0;
+  padding: 1.2rem;
+  border: 1px solid var(--line, #d8d4cc);
+  color: #f4f1ea;
+  background: #24172b;
+  border-color: #594268;
+}
+.partner-gift-reminder h2 { margin-top: 0.2rem; color: #fff; }
+.partner-gift-reminder p { color: #e8deec; }
+.partner-gift-reminder .eyebrow { color: #ffb858; }
+.partner-gift-reminder strong { color: #fff; }
+.partner-end-year-banner { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+.partner-gift-reminder .partner-banner { margin: 0; }
+.partner-gift-reminder .partner-sprite { width: 100%; }
+.offer-figure .partner-sprite { aspect-ratio: 1 / 1; }
+@media (max-width: 680px) {
+  .partner-gift-reminder { grid-template-columns: 1fr; }
+}
