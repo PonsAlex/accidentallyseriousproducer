@@ -182,5 +182,9 @@
   "ashborne-audio-crown-clip": {
     "alt": "CROWN CLIP: the Crown Scope waveform over loudness readings, with the soft clipper on the left and the limiter on the right, both on brushed metal panels",
     "credit": "Ashborne Audio"
+  },
+  "glitchedtones-ultimate-producer-bundle": {
+    "alt": "The Ultimate Producer Bundle cover: a blinking hardware sequencer out of focus behind the title, subtitled Serum presets, Cthulhu presets, loops, oneshots and MIDI",
+    "credit": "Glitchedtones"
   }
 }

@@ -2515,5 +2515,16 @@
     "status": "active",
     "createdAt": "2026-12-10T19:57:03.976Z",
     "updatedAt": "2026-12-10T19:57:03.976Z"
+  },
+  {
+    "id": "glitchedtones-ultimate-producer-bundle",
+    "slug": "glitchedtones-ultimate-producer-bundle",
+    "programId": "glitchedtones",
+    "name": "Ultimate Producer Bundle",
+    "category": "sample-pack",
+    "description": "Ultimate Producer Bundle",
+    "status": "active",
+    "createdAt": "2026-12-10T22:00:49.164Z",
+    "updatedAt": "2026-12-10T22:00:49.164Z"
   }
 ]

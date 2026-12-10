@@ -2462,5 +2462,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-10T19:57:03.976Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-glitchedtones-ultimate-producer-bundle",
+    "productId": "glitchedtones-ultimate-producer-bundle",
+    "programId": "glitchedtones",
+    "destinationUrl": "https://glitchedtones.com/products/ultimate-producer-bundle",
+    "fallbackUrl": "https://glitchedtones.com/products/ultimate-producer-bundle",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-10T22:00:49.164Z",
+    "allowFallback": true
   }
 ]
