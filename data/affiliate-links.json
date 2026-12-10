@@ -2451,5 +2451,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-09T23:31:34.996Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-ashborne-audio-crown-clip",
+    "productId": "ashborne-audio-crown-clip",
+    "programId": "ashborne-audio",
+    "destinationUrl": "https://ashborneaudio.com/crown-clip",
+    "fallbackUrl": "https://ashborneaudio.com/crown-clip",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-10T19:57:03.976Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-glitchedtones-ultimate-producer-bundle",
+    "productId": "glitchedtones-ultimate-producer-bundle",
+    "programId": "glitchedtones",
+    "destinationUrl": "https://glitchedtones.com/products/ultimate-producer-bundle",
+    "fallbackUrl": "https://glitchedtones.com/products/ultimate-producer-bundle",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-10T22:00:49.164Z",
+    "allowFallback": true
   }
 ]

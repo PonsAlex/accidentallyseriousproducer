@@ -162,5 +162,29 @@
   "dawjunkie-dss-130se": {
     "alt": "DSS-130SE: volume, compress and crunch controls on the left, ADSR and filter sliders in the middle, and piano, xylophone, violin and clarinet voice buttons on the right",
     "credit": "DAWJunkie"
+  },
+  "fangtooth-dorchestra": {
+    "alt": "D'Orchestra: eight numbered sections across a worn panel — ring mod, two XY pads, strings with filter and mic positions, delay, envelopes, modulation and effects — above a keyboard",
+    "credit": "Fangtooth Instruments"
+  },
+  "ocean-swift-jingle-jazmine": {
+    "alt": "Jingle Jazmine inside the Devocean Player: a snow globe in the centre between a Strike panel and a Ring panel, with the library list on the left and a keyboard below",
+    "credit": "Ocean Swift"
+  },
+  "fisound-charm": {
+    "alt": "charm: four faders for high-pass cutoff and resonance and low-pass cutoff and resonance, a large filter curve display, and a sweep slider across the bottom",
+    "credit": "fisound"
+  },
+  "function-loops-free-drum-bundle": {
+    "alt": "Five Function Loops pack covers fanned out in a row — Ultimate Pop Drums, Psytrance Drums, WOW Drumkit, Ibiza Tech Percussion and Beatmaker Drum Shots",
+    "credit": "Function Loops"
+  },
+  "ashborne-audio-crown-clip": {
+    "alt": "CROWN CLIP: the Crown Scope waveform over loudness readings, with the soft clipper on the left and the limiter on the right, both on brushed metal panels",
+    "credit": "Ashborne Audio"
+  },
+  "glitchedtones-ultimate-producer-bundle": {
+    "alt": "The Ultimate Producer Bundle cover: a blinking hardware sequencer out of focus behind the title, subtitled Serum presets, Cthulhu presets, loops, oneshots and MIDI",
+    "credit": "Glitchedtones"
   }
 }
