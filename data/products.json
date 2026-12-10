@@ -2504,5 +2504,16 @@
     "status": "active",
     "createdAt": "2026-12-09T23:31:34.996Z",
     "updatedAt": "2026-12-09T23:31:34.996Z"
+  },
+  {
+    "id": "ashborne-audio-crown-clip",
+    "slug": "ashborne-audio-crown-clip",
+    "programId": "ashborne-audio",
+    "name": "CROWN CLIP",
+    "category": "plugin",
+    "description": "CROWN CLIP",
+    "status": "active",
+    "createdAt": "2026-12-10T19:57:03.976Z",
+    "updatedAt": "2026-12-10T19:57:03.976Z"
   }
 ]
