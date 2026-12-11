@@ -2594,5 +2594,82 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-11T00:20:53.862-03:00",
     "allowFallback": true
+  },
+  {
+    "id": "link-fangtooth-instruments-d-orchestra-strings",
+    "productId": "fangtooth-instruments-d-orchestra-strings",
+    "programId": "fangtooth-instruments",
+    "destinationUrl": "https://www.fangtoothinstruments.com/dorchestra",
+    "fallbackUrl": "https://www.fangtoothinstruments.com/dorchestra",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:17:04.754Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-ocean-swift-jingle-jazmine",
+    "productId": "ocean-swift-jingle-jazmine",
+    "programId": "ocean-swift",
+    "destinationUrl": "https://oceanswift.net/product/jingle-jazmine/",
+    "fallbackUrl": "https://oceanswift.net/product/jingle-jazmine/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:17:04.915Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-fisound-charm",
+    "productId": "fisound-charm",
+    "programId": "fisound",
+    "destinationUrl": "https://fisound.com/pages/charm",
+    "fallbackUrl": "https://fisound.com/pages/charm",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:17:05.085Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-function-loops-free-drum-percussion-bundle",
+    "productId": "function-loops-free-drum-percussion-bundle",
+    "programId": "function-loops",
+    "destinationUrl": "https://www.functionloops.com/free-drum-percussion-bundle.html",
+    "fallbackUrl": "https://www.functionloops.com/free-drum-percussion-bundle.html",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:17:05.295Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-the-crow-hill-company-bell-drifts",
+    "productId": "the-crow-hill-company-bell-drifts",
+    "programId": "the-crow-hill-company",
+    "destinationUrl": "https://thecrowhillcompany.com/bell-drifts/",
+    "fallbackUrl": "https://thecrowhillcompany.com/bell-drifts/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:17:05.605Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-dystopian-waves-dbot",
+    "productId": "dystopian-waves-dbot-midi-humanizer",
+    "programId": "dystopian-waves",
+    "destinationUrl": "https://dystopianwaves.gumroad.com/l/pdbot",
+    "fallbackUrl": "https://dystopianwaves.gumroad.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:30:00.000Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-nolvra-gloam",
+    "productId": "nolvra-gloam",
+    "programId": "nolvra",
+    "destinationUrl": "https://nolvra.com/products/gloam",
+    "fallbackUrl": "https://nolvra.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T13:30:00.000Z",
+    "allowFallback": true
   }
 ]

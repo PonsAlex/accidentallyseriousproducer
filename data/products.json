@@ -2658,5 +2658,72 @@
     "status": "active",
     "createdAt": "2026-12-10T23:42:39-03:00",
     "updatedAt": "2026-12-10T23:42:39-03:00"
+  },
+  {
+    "id": "fangtooth-instruments-d-orchestra-strings",
+    "slug": "fangtooth-instruments-d-orchestra-strings",
+    "programId": "fangtooth-instruments",
+    "name": "D'Orchestra Strings",
+    "category": "plugin",
+    "description": "D'Orchestra Strings",
+    "status": "active",
+    "createdAt": "2026-12-11T13:17:04.754Z",
+    "updatedAt": "2026-12-11T13:17:04.754Z"
+  },
+  {
+    "id": "ocean-swift-jingle-jazmine",
+    "slug": "ocean-swift-jingle-jazmine",
+    "programId": "ocean-swift",
+    "name": "Jingle Jazmine",
+    "category": "other",
+    "description": "Jingle Jazmine",
+    "status": "active",
+    "createdAt": "2026-12-11T13:17:04.915Z",
+    "updatedAt": "2026-12-11T13:17:04.915Z"
+  },
+  {
+    "id": "fisound-charm",
+    "slug": "fisound-charm",
+    "programId": "fisound",
+    "name": "charm",
+    "category": "plugin",
+    "description": "charm",
+    "status": "active",
+    "createdAt": "2026-12-11T13:17:05.085Z",
+    "updatedAt": "2026-12-11T13:17:05.085Z"
+  },
+  {
+    "id": "function-loops-free-drum-percussion-bundle",
+    "slug": "function-loops-free-drum-percussion-bundle",
+    "programId": "function-loops",
+    "name": "Free Drum & Percussion Bundle",
+    "category": "sample-pack",
+    "description": "Free Drum & Percussion Bundle",
+    "status": "active",
+    "createdAt": "2026-12-11T13:17:05.295Z",
+    "updatedAt": "2026-12-11T13:17:05.295Z"
+  },
+  {
+    "id": "the-crow-hill-company-bell-drifts",
+    "slug": "the-crow-hill-company-bell-drifts",
+    "programId": "the-crow-hill-company",
+    "name": "BELL DRIFTS",
+    "category": "other",
+    "description": "BELL DRIFTS",
+    "status": "active",
+    "createdAt": "2026-12-11T13:17:05.605Z",
+    "updatedAt": "2026-12-11T13:17:05.605Z"
+  },
+  {
+    "id": "nolvra-gloam",
+    "slug": "nolvra-gloam",
+    "programId": "nolvra",
+    "name": "GLOAM",
+    "category": "plugin",
+    "description": "NOLVRA GLOAM resonance suppressor",
+    "developer": "NOLVRA",
+    "status": "active",
+    "createdAt": "2026-12-11T13:30:00.000Z",
+    "updatedAt": "2026-12-11T13:30:00.000Z"
   }
 ]
