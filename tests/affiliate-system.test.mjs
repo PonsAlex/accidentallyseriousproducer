@@ -215,6 +215,19 @@ test("permite oferta ativa sem preço confirmado", () => {
   assert.doesNotMatch(html, /offer-pricing/);
 });
 
+test("exibe datas oficiais de calendário sem sugerir um horário exato", () => {
+  const html = render({
+    datePrecision: "calendar-day",
+    endsAt: "2026-07-31T23:59:59-03:00"
+  });
+
+  assert.match(
+    html,
+    /Deal valid until <time datetime="2026-07-31">31\/07\/2026<\/time>\./
+  );
+  assert.doesNotMatch(html, /23:59|UTC−03:00/);
+});
+
 test("não publica oferta aguardando revisão e sinaliza no modo de desenvolvimento", () => {
   const reviewPromotion = {
     ...promotion,
@@ -334,7 +347,109 @@ test("validação rejeita registro publicado com placeholder ativo", () => {
   );
 });
 
-test("cadastra W.A. Production sem publicar produtos, links ou promoções", async () => {
+test("publica apenas campanhas do Plugin Boutique com datas e condições verificadas", async () => {
+  const [
+    affiliatePrograms,
+    products,
+    affiliateLinks,
+    promotions
+  ] = await Promise.all(
+    [
+      "affiliate-programs",
+      "products",
+      "affiliate-links",
+      "promotions"
+    ].map(async (name) =>
+      JSON.parse(
+        await readFile(
+          new URL(`../data/${name}.json`, import.meta.url),
+          "utf8"
+        )
+      )
+    )
+  );
+  const data = { affiliatePrograms, products, affiliateLinks, promotions };
+  const campaignIds = [
+    "promo-pb-excite-vision-4x-advent-2026",
+    "promo-pb-audio-blast-holiday-2026",
+    "promo-pb-three-body-unmask-2026",
+    "promo-pb-sonnox-holiday-2026",
+    "promo-pb-native-instruments-session-cyber-2026",
+    "promo-pb-meldaproduction-holiday-2026",
+    "promo-pb-acon-holiday-2026"
+  ];
+  const campaigns = promotions.filter((entry) =>
+    campaignIds.includes(entry.id)
+  );
+  const currentDate = new Date("2026-12-11T00:20:53.862-03:00");
+  const sourceUrls = new Map([
+    ["promo-pb-excite-vision-4x-advent-2026", "https://www.pluginboutique.com/deals/24997"],
+    ["promo-pb-audio-blast-holiday-2026", "https://www.pluginboutique.com/deals/24952"],
+    ["promo-pb-three-body-unmask-2026", "https://www.pluginboutique.com/deals/24992"],
+    ["promo-pb-sonnox-holiday-2026", "https://www.pluginboutique.com/deals/24490"],
+    ["promo-pb-native-instruments-session-cyber-2026", "https://www.pluginboutique.com/deals/24701"],
+    ["promo-pb-meldaproduction-holiday-2026", "https://www.pluginboutique.com/deals/24752"],
+    ["promo-pb-acon-holiday-2026", "https://www.pluginboutique.com/deals/24951?_gl=1*89ebt2*_up*MQ..*_ga*NTc3NjQ5NTAxLjE3OTY5NTkwNTM.*_ga_33HHXGVSQ*czE3OTY5NTkwNTMkbzEkZzAkdDE3OTY5NTkwNTMkajYwJGwwJGg1MTI2NjM0ODg"]
+  ]);
+
+  assert.deepEqual(campaigns.map((entry) => entry.id), campaignIds);
+  const contexts = campaigns.map((entry) =>
+    buildAffiliateContext(entry, data, currentDate)
+  );
+
+  for (const context of contexts) {
+    const verifiedAt =
+      context.promotion.id === "promo-pb-acon-holiday-2026"
+        ? "2026-12-11T00:20:53.862-03:00"
+        : "2026-12-11T00:04:48-03:00";
+    assert.equal(context.state, PROMOTION_STATES.ACTIVE, context.promotion.id);
+    assert.equal(context.promotion.publicationStatus, "published");
+    assert.equal(context.promotion.requiresReview, false);
+    assert.equal(context.promotion.datePrecision, "calendar-day");
+    assert.equal(context.promotion.dateConfidence, "high");
+    assert.deepEqual(context.promotion.source, {
+      type: "official-campaign-page",
+      reference: sourceUrls.get(context.promotion.id),
+      verifiedAt
+    });
+    assert.equal(context.affiliateLink.programId, "plugin-boutique");
+    assert.equal(context.affiliateLink.status, "active");
+    assert.equal(context.affiliateLink.requiresReview, false);
+    assert.equal(
+      context.affiliateLink.lastVerifiedAt,
+      verifiedAt
+    );
+    assert.match(
+      context.affiliateLink.destinationUrl,
+      /^https:\/\/www\.pluginboutique\.com\/deals\/\d+\?a_aid=5241029371df1$/
+    );
+  }
+
+  const unmask = campaigns.find(
+    (entry) => entry.id === "promo-pb-three-body-unmask-2026"
+  );
+  const acon = campaigns.find(
+    (entry) => entry.id === "promo-pb-acon-holiday-2026"
+  );
+  assert.equal(acon.startsAt, "2026-12-08T00:00:00-03:00");
+  assert.equal(acon.endsAt, "2027-01-04T23:59:59-03:00");
+  assert.match(acon.headline, /up to 70%/);
+  assert.equal(unmask.promoPrice, 69);
+  assert.equal(unmask.regularPrice, 79);
+  assert.equal(unmask.currency, "USD");
+  assert.equal(unmask.discountPercent, 12);
+
+  for (const campaign of campaigns.filter((entry) => entry !== unmask)) {
+    assert.equal(campaign.promoPrice, null);
+    assert.equal(campaign.regularPrice, null);
+    assert.equal(campaign.currency, null);
+    assert.equal(campaign.discountPercent, null);
+  }
+
+  assert.equal(shouldShowAffiliateDisclosure(contexts), true);
+});
+
+test("cadastra programa W.A. Production e links afiliados de ofertas verificadas", async () => {
   const [
     programs,
     products,
@@ -419,6 +534,154 @@ test("cadastra W.A. Production sem publicar produtos, links ou promoções", asy
     promotions.map((entry) => entry.id).filter((id) => expired.includes(id)),
     []
   );
+});
+
+test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atuais", async () => {
+  const [
+    affiliatePrograms,
+    products,
+    affiliateLinks,
+    promotions
+  ] = await Promise.all(
+    [
+      "affiliate-programs",
+      "products",
+      "affiliate-links",
+      "promotions"
+    ].map(async (name) =>
+      JSON.parse(
+        await readFile(
+          new URL(`../data/${name}.json`, import.meta.url),
+          "utf8"
+        )
+      )
+    )
+  );
+  const data = { affiliatePrograms, products, affiliateLinks, promotions };
+  const expected = new Map([
+    ["promo-wa-production-cyber-2026-bundle", {
+      productId: "wa-production-w-a-production-cyber-2026-bundle",
+      linkId: "link-wa-production-w-a-production-cyber-2026-bundle",
+      path: "bundles/view/w-a-production-cyber-2026-bundle",
+      sourcePath: "bundles/view/w-a-production-cyber-2026-bundle",
+      promoPrice: 19.9,
+      regularPrice: 488.4,
+      discountPercent: 96
+    }],
+    ["promo-wa-production-black-friday-2026-bundle", {
+      productId: "wa-production-w-a-production-black-friday-2026-bundle",
+      linkId: "link-wa-production-w-a-production-black-friday-2026-bundle",
+      path: "bundles/view/w-a-production-black-friday-2026-bundle",
+      sourcePath: "bundles/view/w-a-production-black-friday-2026-bundle",
+      promoPrice: 29.9,
+      regularPrice: 1636,
+      discountPercent: 99
+    }],
+    ["promo-wa-production-instacomposer-4", {
+      productId: "wa-production-instacomposer-4",
+      linkId: "link-wa-production-instacomposer-4",
+      path: "plugins/view/instacomposer-4",
+      sourcePath: "plugins/view/instacomposer-4",
+      promoPrice: 29.9,
+      regularPrice: 129,
+      discountPercent: 77
+    }],
+    ["promo-wa-production-instachord-2-and-expansions", {
+      productId: "wa-production-instachord-2-and-expansions",
+      linkId: "link-wa-production-instachord-2-and-expansions",
+      path: "bundles/view/instachord-2-and-expansions",
+      sourcePath: "bundles/view/instachord-2-and-expansions",
+      promoPrice: 29.9,
+      regularPrice: 690,
+      discountPercent: 96
+    }],
+    ["promo-wa-production-kshmr-essentials", {
+      productId: "wa-production-kshmr-essentials",
+      linkId: "link-wa-production-kshmr-essentials",
+      path: "plugins/view/kshmr-essentials",
+      sourcePath: "plugins/view/kshmr-essentials",
+      promoPrice: 11.99,
+      regularPrice: 39.9,
+      discountPercent: 70
+    }],
+    ["promo-wa-production-mixboss", {
+      productId: "wa-production-mixboss",
+      linkId: "link-wa-production-mixboss",
+      path: "plugins/view/mixboss",
+      sourcePath: "plugins/view/mixboss",
+      promoPrice: 12.9,
+      regularPrice: 59.9,
+      discountPercent: 79
+    }],
+    ["promo-wa-production-kickshaper", {
+      productId: "wa-production-kickshaper",
+      linkId: "link-wa-production-kickshaper",
+      path: "plugins/view/kickshaper",
+      sourcePath: "plugins/view/kickshaper",
+      promoPrice: 9.9,
+      regularPrice: 39.9,
+      discountPercent: 76
+    }],
+    ["promo-wa-production-bassshaper", {
+      productId: "wa-production-bassshaper",
+      linkId: "link-wa-production-bassshaper",
+      path: "plugins/view/bassshaper",
+      sourcePath: "plugins/view/bassshaper",
+      promoPrice: 9.9,
+      regularPrice: 39.9,
+      discountPercent: 76
+    }]
+  ]);
+  const campaigns = promotions.filter((entry) => expected.has(entry.id));
+  const contexts = campaigns.map((entry) =>
+    buildAffiliateContext(
+      entry,
+      data,
+      new Date("2026-12-11T00:04:48-03:00")
+    )
+  );
+
+  assert.deepEqual(
+    campaigns.map((entry) => entry.id),
+    [...expected.keys()]
+  );
+  assert.equal(contexts.length, 8);
+
+  for (const context of contexts) {
+    const facts = expected.get(context.promotion.id);
+    const sourceUrl = `https://www.waproduction.com/${facts.sourcePath}`;
+
+    assert.equal(context.state, PROMOTION_STATES.ACTIVE);
+    assert.equal(context.promotion.productId, facts.productId);
+    assert.equal(context.promotion.affiliateLinkId, facts.linkId);
+    assert.equal(context.promotion.startsAt, null);
+    assert.equal(context.promotion.endsAt, "2027-01-01T01:34:27-03:00");
+    assert.equal(context.promotion.promoPrice, facts.promoPrice);
+    assert.equal(context.promotion.regularPrice, facts.regularPrice);
+    assert.equal(context.promotion.currency, "USD");
+    assert.equal(context.promotion.discountPercent, facts.discountPercent);
+    assert.deepEqual(context.promotion.source, {
+      type: "vendor-countdown",
+      reference: sourceUrl,
+      observedAt: "2026-12-09T16:34:27-03:00",
+      countdownText: "Sale ends in 22 days and 9 hours!",
+      calculation: "observedAt + P22DT9H",
+      verifiedAt: "2026-12-11T00:04:48-03:00"
+    });
+    assert.equal(context.affiliateLink.programId, "wa-production");
+    assert.equal(context.affiliateLink.status, "active");
+    assert.equal(context.affiliateLink.requiresReview, false);
+    assert.equal(
+      context.affiliateLink.lastVerifiedAt,
+      "2026-12-11T00:04:48-03:00"
+    );
+    assert.equal(
+      context.affiliateLink.destinationUrl,
+      `${sourceUrl}#tl5yyfu43dtnu`
+    );
+  }
+
+  assert.equal(shouldShowAffiliateDisclosure(contexts), true);
 });
 
 const partnerData = {

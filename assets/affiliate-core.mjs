@@ -215,13 +215,17 @@ export function isPromotionPublic(promotion) {
   );
 }
 
-export function formatIsoDatePt(value) {
+export function formatIsoDatePt(value, { dateOnly = false } = {}) {
   const match = ISO_WITH_TIMEZONE_PATTERN.exec(value ?? "");
   if (!match || !isIsoDateTimeWithTimezone(value)) {
     return null;
   }
 
   const [, year, month, day, hour, minute, , , offset] = match;
+  if (dateOnly) {
+    return `${day}/${month}/${year}`;
+  }
+
   const zone =
     offset === "Z"
       ? "UTC"
@@ -386,21 +390,30 @@ function renderOfferAction({ state, link, product }) {
 }
 
 function renderStateMessage({ state, promotion }) {
-  const startsAt = formatIsoDatePt(promotion.startsAt);
-  const endsAt = formatIsoDatePt(promotion.endsAt);
+  const dateOnly = promotion.datePrecision === "calendar-day";
+  const startsAt = formatIsoDatePt(promotion.startsAt, { dateOnly });
+  const endsAt = formatIsoDatePt(promotion.endsAt, { dateOnly });
+  const startsAtValue =
+    dateOnly && typeof promotion.startsAt === "string"
+      ? promotion.startsAt.slice(0, 10)
+      : promotion.startsAt;
+  const endsAtValue =
+    dateOnly && typeof promotion.endsAt === "string"
+      ? promotion.endsAt.slice(0, 10)
+      : promotion.endsAt;
 
   switch (state) {
     case PROMOTION_STATES.ACTIVE:
       return endsAt
-        ? `<p class="offer-date">Deal valid until <time datetime="${escapeHtml(promotion.endsAt)}">${escapeHtml(endsAt)}</time>.</p>`
+        ? `<p class="offer-date">Deal valid until <time datetime="${escapeHtml(endsAtValue)}">${escapeHtml(endsAt)}</time>.</p>`
         : "";
     case PROMOTION_STATES.EXPIRED:
       return endsAt
-        ? `<p class="offer-date">Deal ended on <time datetime="${escapeHtml(promotion.endsAt)}">${escapeHtml(endsAt)}</time>.</p>`
+        ? `<p class="offer-date">Deal ended on <time datetime="${escapeHtml(endsAtValue)}">${escapeHtml(endsAt)}</time>.</p>`
         : "";
     case PROMOTION_STATES.UPCOMING:
       return startsAt
-        ? `<p class="offer-date">Available from <time datetime="${escapeHtml(promotion.startsAt)}">${escapeHtml(startsAt)}</time>.</p>`
+        ? `<p class="offer-date">Available from <time datetime="${escapeHtml(startsAtValue)}">${escapeHtml(startsAt)}</time>.</p>`
         : "";
     case PROMOTION_STATES.REVIEW_REQUIRED:
       return '<p class="offer-date">This deal is awaiting human review and has not been published.</p>';

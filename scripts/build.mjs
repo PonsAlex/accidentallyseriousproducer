@@ -17,6 +17,7 @@ import {
 import { assertPublicCandidateBoundary } from "./public-boundary.mjs";
 import { applyExpiry } from "./expire-offers.mjs";
 import { buildDiscovery } from "./discovery.mjs";
+import { validatePublicSite } from "./public-site-quality.mjs";
 
 const rootDirectory = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -194,6 +195,14 @@ async function main() {
         `O arquivo, o feed e o sitemap atualizam sozinhos; o index.html não.`
     );
   }
+
+  const siteQualityErrors = await validatePublicSite(outputDirectory);
+  if (siteQualityErrors.length > 0) {
+    throw new Error(
+      `Public site quality checks failed:\n${siteQualityErrors.join("\n")}`
+    );
+  }
+  console.log("Qualidade pública: navegação interna e verificações semânticas aprovadas.");
 
   console.log(
     `Build de produção concluído em ${path.relative(rootDirectory, outputDirectory)}.`
