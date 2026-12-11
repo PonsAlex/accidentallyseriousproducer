@@ -2834,3 +2834,5 @@ asp-partner-banner {
 @media (max-width: 680px) {
   .partner-gift-reminder { grid-template-columns: 1fr; }
 }
+
+.offer-figure img.partner-product-art { aspect-ratio: 1 / 1; object-fit: contain; background: #0d0d0f; }
