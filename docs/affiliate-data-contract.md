@@ -219,6 +219,21 @@ may also be resolved to its highest-priority public promotion with:
 The central records control price, validity, coupon, destination, visual state
 and button text everywhere the component is used.
 
+For an official source that publishes calendar dates without cut-off times,
+records may set `datePrecision` to `calendar-day`. Store the start at midnight
+and the end at 23:59:59 on the published end date using ASP's `-03:00` calendar
+boundary. The renderer displays these dates without a clock time; it does not
+claim the source supplied one. Do not apply this convention when an official
+source publishes a specific time or timezone.
+
+Promotions may also carry sanitized `source` metadata with a `type`, official
+`reference` URL, `observedAt` timestamp, `countdownText`, calculation note and
+`verifiedAt` timestamp for the latest official-page check. For a countdown,
+calculate `endsAt` from the recorded observation timestamp and duration, and
+keep both inputs in `source`; do not overwrite that original observation when
+rechecking the current product page. Do not copy private documents, account
+identifiers or unrelated source content into public records.
+
 Records withheld for review can be inspected with `?affiliateDebug=1` only
 when the site is running on `localhost`, `127.0.0.1` or the IPv6 loopback.
 There is no production admin bypass in this static implementation.

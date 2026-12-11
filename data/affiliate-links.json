@@ -667,7 +667,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "lastVerifiedAt": "2026-12-11T09:29:18.114-03:00",
     "allowFallback": true
   },
   {
@@ -1448,7 +1448,7 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
     "allowFallback": true
   },
   {
@@ -1862,11 +1862,11 @@
     "id": "link-wa-production-instachord-2-and-expansions",
     "productId": "wa-production-instachord-2-and-expansions",
     "programId": "wa-production",
-    "destinationUrl": "https://www.waproduction.com/plugins/view/instachord-2-and-expansions#tl5yyfu43dtnu",
+    "destinationUrl": "https://www.waproduction.com/bundles/view/instachord-2-and-expansions#tl5yyfu43dtnu",
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "lastVerifiedAt": "2026-12-11T09:29:18.114-03:00",
     "allowFallback": true
   },
   {
@@ -1932,7 +1932,51 @@
     "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-11-30T21:00:00.000Z",
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-w-a-production-cyber-2026-bundle",
+    "productId": "wa-production-w-a-production-cyber-2026-bundle",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/bundles/view/w-a-production-cyber-2026-bundle#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T09:29:18.114-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-kshmr-essentials",
+    "productId": "wa-production-kshmr-essentials",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/kshmr-essentials#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-kickshaper",
+    "productId": "wa-production-kickshaper",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/kickshaper#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T09:29:18.114-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-wa-production-bassshaper",
+    "productId": "wa-production-bassshaper",
+    "programId": "wa-production",
+    "destinationUrl": "https://www.waproduction.com/plugins/view/bassshaper#tl5yyfu43dtnu",
+    "fallbackUrl": "https://www.waproduction.com/special-offer#tl5yyfu43dtnu",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T09:29:18.114-03:00",
     "allowFallback": true
   },
   {
@@ -2472,6 +2516,83 @@
     "status": "active",
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-10T22:00:49.164Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-excite-vision-4x-advent-2026",
+    "productId": "pb-excite-vision-4x-advent-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24997?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24997",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-audio-blast-holiday-2026",
+    "productId": "pb-audio-blast-holiday-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24952?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24952",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-three-body-unmask-2026",
+    "productId": "pb-three-body-unmask-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24992?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24992",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-sonnox-holiday-2026",
+    "productId": "pb-sonnox-holiday-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24490?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24490",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-native-instruments-session-cyber-2026",
+    "productId": "pb-native-instruments-session-cyber-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24701?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24701",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-meldaproduction-holiday-2026",
+    "productId": "pb-meldaproduction-holiday-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24752?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24752",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:04:48-03:00",
+    "allowFallback": true
+  },
+  {
+    "id": "link-pb-acon-holiday-2026",
+    "productId": "pb-acon-holiday-2026",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/deals/24951?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/deals/24951",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-11T00:20:53.862-03:00",
     "allowFallback": true
   }
 ]
