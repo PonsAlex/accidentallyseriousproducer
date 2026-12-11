@@ -628,10 +628,10 @@
       "observedAt": "2026-12-09T16:34:27-03:00",
       "countdownText": "Sale ends in 22 days and 9 hours!",
       "calculation": "observedAt + P22DT9H",
-      "verifiedAt": "2026-12-11T00:04:48-03:00"
+      "verifiedAt": "2026-12-11T09:29:18.114-03:00"
     },
     "createdAt": "2026-12-10T23:42:39-03:00",
-    "updatedAt": "2026-12-11T00:04:48-03:00"
+    "updatedAt": "2026-12-11T09:29:18.114-03:00"
   },
   {
     "id": "promo-wa-production-black-friday-2026-bundle",
@@ -706,10 +706,10 @@
       "observedAt": "2026-12-09T16:34:27-03:00",
       "countdownText": "Sale ends in 22 days and 9 hours!",
       "calculation": "observedAt + P22DT9H",
-      "verifiedAt": "2026-12-11T00:04:48-03:00"
+      "verifiedAt": "2026-12-11T09:29:18.114-03:00"
     },
     "createdAt": "2026-12-10T23:42:39-03:00",
-    "updatedAt": "2026-12-11T00:04:48-03:00"
+    "updatedAt": "2026-12-11T09:29:18.114-03:00"
   },
   {
     "id": "promo-wa-production-kshmr-essentials",
@@ -758,10 +758,10 @@
       "observedAt": "2026-12-09T16:34:27-03:00",
       "countdownText": "Sale ends in 22 days and 9 hours!",
       "calculation": "observedAt + P22DT9H",
-      "verifiedAt": "2026-12-11T00:04:48-03:00"
+      "verifiedAt": "2026-12-11T09:29:18.114-03:00"
     },
     "createdAt": "2026-12-10T23:42:39-03:00",
-    "updatedAt": "2026-12-11T00:04:48-03:00"
+    "updatedAt": "2026-12-11T09:29:18.114-03:00"
   },
   {
     "id": "promo-wa-production-kickshaper",
@@ -784,10 +784,10 @@
       "observedAt": "2026-12-09T16:34:27-03:00",
       "countdownText": "Sale ends in 22 days and 9 hours!",
       "calculation": "observedAt + P22DT9H",
-      "verifiedAt": "2026-12-11T00:04:48-03:00"
+      "verifiedAt": "2026-12-11T09:29:18.114-03:00"
     },
     "createdAt": "2026-12-10T23:42:39-03:00",
-    "updatedAt": "2026-12-11T00:04:48-03:00"
+    "updatedAt": "2026-12-11T09:29:18.114-03:00"
   },
   {
     "id": "promo-wa-production-bassshaper",
@@ -810,9 +810,9 @@
       "observedAt": "2026-12-09T16:34:27-03:00",
       "countdownText": "Sale ends in 22 days and 9 hours!",
       "calculation": "observedAt + P22DT9H",
-      "verifiedAt": "2026-12-11T00:04:48-03:00"
+      "verifiedAt": "2026-12-11T09:29:18.114-03:00"
     },
     "createdAt": "2026-12-10T23:42:39-03:00",
-    "updatedAt": "2026-12-11T00:04:48-03:00"
+    "updatedAt": "2026-12-11T09:29:18.114-03:00"
   }
 ]

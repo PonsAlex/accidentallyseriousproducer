@@ -561,6 +561,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
   const expected = new Map([
     ["promo-wa-production-cyber-2026-bundle", {
       productId: "wa-production-w-a-production-cyber-2026-bundle",
+      officialName: "W. A. Production Cyber 2026 Bundle",
       linkId: "link-wa-production-w-a-production-cyber-2026-bundle",
       path: "bundles/view/w-a-production-cyber-2026-bundle",
       sourcePath: "bundles/view/w-a-production-cyber-2026-bundle",
@@ -570,6 +571,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-black-friday-2026-bundle", {
       productId: "wa-production-w-a-production-black-friday-2026-bundle",
+      officialName: "W. A. Production Black Friday 2026 Bundle",
       linkId: "link-wa-production-w-a-production-black-friday-2026-bundle",
       path: "bundles/view/w-a-production-black-friday-2026-bundle",
       sourcePath: "bundles/view/w-a-production-black-friday-2026-bundle",
@@ -579,6 +581,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-instacomposer-4", {
       productId: "wa-production-instacomposer-4",
+      officialName: "InstaComposer 4",
       linkId: "link-wa-production-instacomposer-4",
       path: "plugins/view/instacomposer-4",
       sourcePath: "plugins/view/instacomposer-4",
@@ -588,6 +591,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-instachord-2-and-expansions", {
       productId: "wa-production-instachord-2-and-expansions",
+      officialName: "InstaChord 2 & Expansions",
       linkId: "link-wa-production-instachord-2-and-expansions",
       path: "bundles/view/instachord-2-and-expansions",
       sourcePath: "bundles/view/instachord-2-and-expansions",
@@ -597,6 +601,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-kshmr-essentials", {
       productId: "wa-production-kshmr-essentials",
+      officialName: "KSHMR Essentials",
       linkId: "link-wa-production-kshmr-essentials",
       path: "plugins/view/kshmr-essentials",
       sourcePath: "plugins/view/kshmr-essentials",
@@ -606,6 +611,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-mixboss", {
       productId: "wa-production-mixboss",
+      officialName: "MixBoss",
       linkId: "link-wa-production-mixboss",
       path: "plugins/view/mixboss",
       sourcePath: "plugins/view/mixboss",
@@ -615,6 +621,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-kickshaper", {
       productId: "wa-production-kickshaper",
+      officialName: "KickShaper",
       linkId: "link-wa-production-kickshaper",
       path: "plugins/view/kickshaper",
       sourcePath: "plugins/view/kickshaper",
@@ -624,6 +631,7 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }],
     ["promo-wa-production-bassshaper", {
       productId: "wa-production-bassshaper",
+      officialName: "BassShaper",
       linkId: "link-wa-production-bassshaper",
       path: "plugins/view/bassshaper",
       sourcePath: "plugins/view/bassshaper",
@@ -633,6 +641,16 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     }]
   ]);
   const campaigns = promotions.filter((entry) => expected.has(entry.id));
+  const waProductIds = new Set(
+    products
+      .filter((entry) => entry.programId === "wa-production")
+      .map((entry) => entry.id)
+  );
+  const publishedWaPromotions = promotions.filter(
+    (entry) =>
+      waProductIds.has(entry.productId) &&
+      entry.publicationStatus === "published"
+  );
   const contexts = campaigns.map((entry) =>
     buildAffiliateContext(
       entry,
@@ -646,13 +664,37 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
     [...expected.keys()]
   );
   assert.equal(contexts.length, 8);
+  assert.equal(publishedWaPromotions.length, 8);
+  assert.equal(
+    new Set(publishedWaPromotions.map((entry) => entry.productId)).size,
+    8,
+    "each published W.A. product must appear only once in Deals"
+  );
+  assert.equal(
+    promotions.some(
+      (entry) => entry.productId === "wa-production-ultimate-synths-bundle"
+    ),
+    false,
+    "Ultimate Synths stays out of Deals until its validity is confirmed"
+  );
 
   for (const context of contexts) {
     const facts = expected.get(context.promotion.id);
     const sourceUrl = `https://www.waproduction.com/${facts.sourcePath}`;
+    const recentlyVerified = [
+      "promo-wa-production-cyber-2026-bundle",
+      "promo-wa-production-instachord-2-and-expansions",
+      "promo-wa-production-mixboss",
+      "promo-wa-production-kickshaper",
+      "promo-wa-production-bassshaper"
+    ].includes(context.promotion.id);
+    const verifiedAt = recentlyVerified
+      ? "2026-12-11T09:29:18.114-03:00"
+      : "2026-12-11T00:04:48-03:00";
 
     assert.equal(context.state, PROMOTION_STATES.ACTIVE);
     assert.equal(context.promotion.productId, facts.productId);
+    assert.equal(context.product.name, facts.officialName);
     assert.equal(context.promotion.affiliateLinkId, facts.linkId);
     assert.equal(context.promotion.startsAt, null);
     assert.equal(context.promotion.endsAt, "2027-01-01T01:34:27-03:00");
@@ -666,14 +708,14 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
       observedAt: "2026-12-09T16:34:27-03:00",
       countdownText: "Sale ends in 22 days and 9 hours!",
       calculation: "observedAt + P22DT9H",
-      verifiedAt: "2026-12-11T00:04:48-03:00"
+      verifiedAt
     });
     assert.equal(context.affiliateLink.programId, "wa-production");
     assert.equal(context.affiliateLink.status, "active");
     assert.equal(context.affiliateLink.requiresReview, false);
     assert.equal(
       context.affiliateLink.lastVerifiedAt,
-      "2026-12-11T00:04:48-03:00"
+      verifiedAt
     );
     assert.equal(
       context.affiliateLink.destinationUrl,
@@ -682,6 +724,36 @@ test("publica oito ofertas W.A. com countdown rastreável e preços oficiais atu
   }
 
   assert.equal(shouldShowAffiliateDisclosure(contexts), true);
+});
+
+test("a matéria W.A. mostra preços oficiais em USD e títulos sem duplicatas", async () => {
+  const article = await readFile(
+    new URL("../articles/wa-production-deals-december-2026.html", import.meta.url),
+    "utf8"
+  );
+  const sections = [
+    ...article.matchAll(
+      /<section class="product-review">([\s\S]*?)<\/section>/g
+    )
+  ].map(([, html]) => ({
+    heading: /<h2>([\s\S]*?)<\/h2>/.exec(html)?.[1]?.trim(),
+    price: /Price shown: <strong>\$([0-9]+\.[0-9]{2})<\/strong>/.exec(html)?.[1]
+  }));
+  const expectedPrices = new Map([
+    ["1. W. A. Production Cyber 2026 Bundle", "19.90"],
+    ["2. Ultimate Synths Bundle", "36.00"],
+    ["5. InstaChord 2 &amp; Expansions", "29.90"],
+    ["7. MixBoss", "12.90"],
+    ["8. KickShaper", "9.90"],
+    ["9. BassShaper", "9.90"]
+  ]);
+
+  assert.match(article, /Prices below are shown in USD\b/);
+  for (const [heading, price] of expectedPrices) {
+    const matchingSections = sections.filter((section) => section.heading === heading);
+    assert.equal(matchingSections.length, 1, `${heading} should appear once`);
+    assert.equal(matchingSections[0].price, price, `${heading} official USD price`);
+  }
 });
 
 const partnerData = {
