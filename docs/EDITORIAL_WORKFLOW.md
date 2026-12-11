@@ -83,6 +83,22 @@ The editor:
 
 No assistant or automation may merge to `main` or publish autonomously. A passing test suite does not replace visual review or editorial approval.
 
+### Item verification before publication
+
+A passing build says the page rendered, not that the page is correct. Before a post goes up, **every item in it is checked one by one** — not a sample of it. The editor reviews by sampling, so a broken item that nobody sampled is a broken item that stays broken.
+
+For each item:
+
+1. **The link resolves.** The button goes where the card says it goes, and it lands on the product, not on a holding page. `tests/published-links.test.mjs` fails the build when a `/go/` identifier has no active link or programme behind it, but a link can exist and still point at the wrong page.
+2. **The price is the vendor's, today.** Free means free at checkout, and the currency is the one the vendor charges.
+3. **The deadline is the vendor's, or there is none.** A date read off a counter belongs to that product, not to the campaign around it. When the page does not say, the card says the offer has no stated end — it does not get an invented one.
+4. **The picture is the vendor's own.** Saved whole and uncropped, with alt text that describes what the image actually shows.
+5. **The verdict is the editor's.** No assistant sets a Verdict or a Status.
+6. **The item is in the right month, in the right place.** Newest first; a time-sensitive item goes to the top.
+7. **The counts agree.** Sections, figures and resolving links match the number of items the post claims to contain; a figure count below the section count means a missing or misnamed image file.
+
+Two of those seven are checked by the test suite. The other five are the reason a person reads the post before it is merged.
+
 For a content draft that is only being prepared in chat, do not create or modify repository files unless the editor asks for implementation.
 
 ## 7. Content streams

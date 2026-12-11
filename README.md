@@ -184,6 +184,8 @@ For repository changes:
 
 The editor retains final control over editorial decisions, preview approval, merge and publication.
 
+**Every item in a post is verified before it is published, not a sample of it** — link, price, deadline, picture, verdict, position and counts. The checklist is in [the editorial workflow](docs/EDITORIAL_WORKFLOW.md#item-verification-before-publication); the link check is also enforced by `tests/published-links.test.mjs`.
+
 ## Legal note
 
 The privacy and affiliate disclosure pages are practical project documents, not legal advice. Review them before enabling new data collection, advertising products or reader-facing services.
