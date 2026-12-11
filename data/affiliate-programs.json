@@ -159,7 +159,7 @@
   {
     "id": "the-crow-hill-company",
     "name": "The Crow Hill Company",
-    "homepage": "https://thecrowhillcompany.com/tools/gum-free/",
+    "homepage": "https://thecrowhillcompany.com/bell-drifts/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1224,6 +1224,46 @@
     "id": "tonegrid",
     "name": "ToneGrid",
     "homepage": "https://www.tonegrid.net/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "fangtooth-instruments",
+    "name": "Fangtooth Instruments",
+    "homepage": "https://www.fangtoothinstruments.com/dorchestra",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "ocean-swift",
+    "name": "Ocean Swift",
+    "homepage": "https://oceanswift.net/product/jingle-jazmine/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "fisound",
+    "name": "fisound",
+    "homepage": "https://fisound.com/pages/charm",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "function-loops",
+    "name": "Function Loops",
+    "homepage": "https://www.functionloops.com/free-drum-percussion-bundle.html",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "nolvra",
+    "name": "NOLVRA",
+    "homepage": "https://nolvra.com/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
