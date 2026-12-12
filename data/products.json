@@ -2725,5 +2725,38 @@
     "status": "active",
     "createdAt": "2026-12-11T13:30:00.000Z",
     "updatedAt": "2026-12-11T13:30:00.000Z"
+  },
+  {
+    "id": "idle-foundry-highstead-ca-74",
+    "slug": "idle-foundry-highstead-ca-74",
+    "programId": "idle-foundry",
+    "name": "HIGHSTEAD CA-74",
+    "category": "plugin",
+    "description": "HIGHSTEAD CA-74",
+    "status": "active",
+    "createdAt": "2026-12-12T21:17:11.001Z",
+    "updatedAt": "2026-12-12T21:17:11.001Z"
+  },
+  {
+    "id": "ashborne-audio-solitaire-free",
+    "slug": "ashborne-audio-solitaire-free",
+    "programId": "ashborne-audio",
+    "name": "SOLITAIRE FREE",
+    "category": "plugin",
+    "description": "SOLITAIRE FREE",
+    "status": "active",
+    "createdAt": "2026-12-12T21:17:11.136Z",
+    "updatedAt": "2026-12-12T21:17:11.136Z"
+  },
+  {
+    "id": "jas-i-khorlo",
+    "slug": "jas-i-khorlo",
+    "programId": "jas-i",
+    "name": "KHORLO",
+    "category": "plugin",
+    "description": "KHORLO",
+    "status": "active",
+    "createdAt": "2026-12-12T21:17:11.284Z",
+    "updatedAt": "2026-12-12T21:17:11.284Z"
   }
 ]

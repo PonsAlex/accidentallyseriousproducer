@@ -679,7 +679,7 @@
   {
     "id": "ashborne-audio",
     "name": "Ashborne Audio",
-    "homepage": "https://ashborneaudio.com/crown-clip",
+    "homepage": "https://ashborneaudio.com/solitaire-free",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1264,6 +1264,22 @@
     "id": "nolvra",
     "name": "NOLVRA",
     "homepage": "https://nolvra.com/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "idle-foundry",
+    "name": "Idle Foundry",
+    "homepage": "https://www.idlefoundry.com/highstead",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "jas-i",
+    "name": "JAS-I",
+    "homepage": "https://jas-i.com/khorlo/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
