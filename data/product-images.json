@@ -186,5 +186,17 @@
   "glitchedtones-ultimate-producer-bundle": {
     "alt": "The Ultimate Producer Bundle cover: a blinking hardware sequencer out of focus behind the title, subtitled Serum presets, Cthulhu presets, loops, oneshots and MIDI",
     "credit": "Glitchedtones"
+  },
+  "idle-foundry-highstead": {
+    "alt": "HIGHSTEAD CA-74: two VCO sections with sync and pulse width, a VCF with resonance and notch, two envelopes and an LFO across a cream panel, with a strip beneath for voices, stereo and output",
+    "credit": "Idle Foundry"
+  },
+  "ashborne-audio-solitaire-free": {
+    "alt": "Solitaire Effects: six effect cards dealt across the table — Vintage Lens, Tape Echo, Prism Reverb, Phone Line and three BBD and ping-pong echoes — with DEAL A CARD beside them and a sample deck below",
+    "credit": "Ashborne Audio"
+  },
+  "jas-i-khorlo": {
+    "alt": "Khorlo: a translucent cylinder of strings in the centre with glowing pluckers around it, the four plucker panels on the left and four string panels on the right, and modulators across the bottom",
+    "credit": "JAS-I"
   }
 }

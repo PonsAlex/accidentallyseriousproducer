@@ -2671,5 +2671,38 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-11T13:30:00.000Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-idle-foundry-highstead-ca-74",
+    "productId": "idle-foundry-highstead-ca-74",
+    "programId": "idle-foundry",
+    "destinationUrl": "https://www.idlefoundry.com/highstead",
+    "fallbackUrl": "https://www.idlefoundry.com/highstead",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-12T21:17:11.001Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-ashborne-audio-solitaire-free",
+    "productId": "ashborne-audio-solitaire-free",
+    "programId": "ashborne-audio",
+    "destinationUrl": "https://ashborneaudio.com/solitaire-free",
+    "fallbackUrl": "https://ashborneaudio.com/solitaire-free",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-12T21:17:11.136Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-jas-i-khorlo",
+    "productId": "jas-i-khorlo",
+    "programId": "jas-i",
+    "destinationUrl": "https://jas-i.com/khorlo/",
+    "fallbackUrl": "https://jas-i.com/khorlo/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-12T21:17:11.284Z",
+    "allowFallback": true
   }
 ]
