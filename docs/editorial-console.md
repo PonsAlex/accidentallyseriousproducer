@@ -1,7 +1,11 @@
 # ASP Editorial Console
 
-The phase 2 console is available at `/console/` (also `/console.html`). It
-starts from components already used by the public site: the home hero and featured article cards,
+> **Legacy:** the Console is not part of the active editorial workflow. This
+> document is retained as a historical reference, not current implementation
+> guidance.
+
+The former phase 2 console at `/console/` (also `/console.html`) was based on
+components already used by the public site: the home hero and featured article cards,
 article product reviews, the ASP Lab project card, and the existing
 `<affiliate-offer>` component backed by the reviewed promotion catalog.
 
@@ -69,7 +73,7 @@ hand-authored approximation. Blocks can be selected, reordered by drag and drop,
 moved between page sections, and deactivated/reactivated without deleting their
 content or metadata. Their positions and enabled state are persisted. Any
 subsequent edit, deactivation, or move invalidates an outstanding ready signal,
-so the editor must confirm `/advance` again after making more changes.
+so the editor must confirm the stage change again after making more changes.
 
 Use **+ Add Block** to create a blank `hero`, `article`, `product-review`,
 `deal` or `project` draft in its compatible section. The new ID is unique, and
@@ -81,10 +85,9 @@ public promotion; the Console does not make up offer facts.
 
 Editorial fields are separated from reader-facing content. Verdict and Status
 remain independent human-assigned taxonomies; neither one authorizes advancement.
-Advancement is available only through the explicit **Confirm & /advance** action,
-which asks for confirmation and records source stage, destination stage, and
-request timestamp on the same content-block ID. It does not invoke GitHub,
-JEV, AI Gateway, or publication.
+Stage changes require the editor's explicit confirmation and record the source
+stage, destination stage, and request timestamp on the same content-block ID.
+They do not invoke external integrations or publication.
 
 Editorial state is stored in the current browser's local storage. Use
 **Export state** to keep a JSON copy or transfer state, and **Import state** to
@@ -95,13 +98,13 @@ retaining existing content and editorial metadata.
 
 The console is a local editorial workspace, not an authenticated or shared
 server-side CMS. It does not write the public content files, change promotion
-records, publish, create GitHub issues, or invoke the GitHub `/advance` action.
+records, publish, or create GitHub issues.
 Deal offer facts continue to come from the existing reviewed product and
 promotion data. Draft or review-required offers are excluded from initial
 content blocks.
 
 The versioned block state retains evidence, sources, editorial selection,
-verdict, status, validation, publication state, and future `/advance` readiness
+verdict, status, validation, publication state, and stage-confirmation readiness
 fields. The Console exports this state inside the ASP Console Export v1
 envelope and accepts legacy state files at the human-confirmation boundary.
 This does not add JEV, AI Gateway, or publication automation.
@@ -423,7 +426,7 @@ The existing Console page has no JEV integration or repository-writing behavior,
 and holds no credential. Two separate, human-invoked commands cover the Jev
 hand-off: `npm run jev:fill` maps an already-validated editorial record into the
 correct content block, and `npm run jev:review` adds `metadata.jev` advisories to
-an exported state. Neither is bound to `/advance`, neither writes repository code,
+an exported state. Neither changes editorial stages or writes repository code,
 and both are documented in
 [the Jev integration contract](jev-integration.md).
 ChatGPT/Codex direct account authentication remains distinct from optional

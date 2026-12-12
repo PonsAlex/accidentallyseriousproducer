@@ -1,5 +1,9 @@
 # CONSOLE.MD --- Padrão ASP Editorial Console
 
+> **Legado:** o Console não faz parte do fluxo editorial ativo. Este documento
+> é mantido apenas como referência histórica e não deve ser tratado como
+> orientação atual de implementação.
+
 **Versão:** 1.0\
 **Data:** 2026-10-02\
 **Projeto:** Accidentally Serious Producer (ASP)
@@ -31,18 +35,16 @@ PREVIEW / HUMAN REVIEW
 PUBLICATION GATE
 ```
 
-O Console é a interface visual principal do trabalho editorial. O GitHub
-Project permanece como histórico, auditoria e acompanhamento secundário; não é a fonte
-primária do estado editorial local.
+O Console é a interface visual principal do trabalho editorial.
 
 ### Regra central
 
 ``` text
-ANTES DE /advance
+ANTES DA MUDANÇA DE ESTÁGIO
 → humano edita, verifica, seleciona e decide.
 
-DEPOIS DE /advance
-→ o estado está explicitamente preparado para futura automação.
+APÓS A MUDANÇA DE ESTÁGIO
+→ a decisão humana fica registrada no estado local.
 ```
 
 Verdict, Status, checklists e validações **não autorizam avanço
@@ -71,9 +73,7 @@ ASP
     ├── preview real
     ├── persistência local
     ├── import/export
-    └── /advance
-          ↓
-      FUTURA AUTOMAÇÃO
+    └── decisão editorial humana
 ```
 
 O princípio é **mudança mínima e verificável**.
@@ -283,14 +283,14 @@ A decisão de avanço pertence ao humano.
 
 ------------------------------------------------------------------------
 
-## 9. /advance
+## 9. Confirmação de mudança de estágio
 
-`/advance` é uma ação explícita.
+Confirmar uma mudança de estágio é uma ação explícita.
 
 Sem confirmação:
 
 ``` text
-/advance → bloqueado
+mudança de estágio → bloqueada
 ```
 
 Com confirmação humana explícita:
@@ -298,7 +298,7 @@ Com confirmação humana explícita:
 ``` text
 RADAR
   ↓
-/advance
+mudança de estágio confirmada
   ↓
 PREPARAÇÃO
 ```
@@ -313,12 +313,11 @@ selected
 ready
 ```
 
-`/advance` não deve publicar automaticamente nem disparar JEV/AI Gateway
-na Fase 2.
+Uma mudança de estágio não publica nem dispara integrações automaticamente.
 
 ------------------------------------------------------------------------
 
-## 10. Alterações após /advance
+## 10. Alterações após confirmação da mudança de estágio
 
 Uma aprovação vale para o estado aprovado.
 
@@ -360,7 +359,6 @@ Isso significa que o Console atual:
 -   não altera automaticamente o HTML público;
 -   não publica;
 -   não faz deploy;
--   não altera automaticamente o GitHub Project;
 -   não chama JEV;
 -   não chama AI Gateway.
 
@@ -563,7 +561,7 @@ visualizar
 editar estado editorial
 exportar
 importar
-confirmar /advance
+confirmar a mudança de estágio
 ```
 
 O botão **+ Add Block** permite criar somente `hero`, `article`,
@@ -581,7 +579,7 @@ Exemplo:
 Editorial stage: RADAR
 Advance readiness: not confirmed
 
-[ Confirm & /advance → PREPARAÇÃO ]
+[ Confirm stage change → PREPARAÇÃO ]
 
 [ Deactivate component ]
 ```
@@ -828,8 +826,6 @@ Não:
 -   usar Verdict/Status como autorização;
 -   publicar diretamente;
 -   disparar automação futura na Fase 2;
--   tratar o GitHub Kanban como substituto do Console.
-
 ------------------------------------------------------------------------
 
 ## 24. Testes de aceite
@@ -849,8 +845,8 @@ Uma implementação deve verificar:
 [ ] componentes podem ser ativados/desativados
 [ ] Verdict permanece separado do avanço
 [ ] Status permanece separado do avanço
-[ ] /advance exige confirmação humana
-[ ] /advance registra a transição
+[ ] confirmação da mudança de estágio exige confirmação humana
+[ ] confirmação da mudança de estágio registra a transição
 [ ] alteração posterior invalida readiness
 [ ] + Add Block cria um único draft válido e persistido
 [ ] Cancel no formulário de criação não altera o estado
@@ -877,7 +873,7 @@ ASP CONSOLE
   ↓
 HUMAN REVIEW
   ↓
-/advance
+confirmação da mudança de estágio
   ↓
 JEV
   ↓
@@ -915,14 +911,14 @@ Ela pode:
 
 A autoridade editorial permanece humana.
 
-### `/advance` é a fronteira.
+### A confirmação humana é a fronteira.
 
 ``` text
 ANTES
 human-in-the-loop
 
 DEPOIS
-automation-ready
+decisão registrada
 ```
 
 ------------------------------------------------------------------------
@@ -940,16 +936,15 @@ Se você é uma IA trabalhando no ASP:
 6. Não invente evidências.
 7. Não trate validação como aprovação.
 8. Não avance automaticamente.
-9. /advance exige confirmação humana explícita.
+9. confirmação da mudança de estágio exige confirmação humana explícita.
 10. Alterações posteriores podem invalidar readiness.
 11. Use persistência local no Console atual.
 12. Preserve schema e faça migrations.
 13. Teste bootstrap, componentes, persistência, import/export,
-    organização e /advance.
+    organização e confirmação da mudança de estágio.
 14. Prefira mudanças pequenas e verificáveis.
 15. Não introduza CMS, DB, React, Next ou automação sem necessidade.
-16. GitHub Project = histórico/auditoria.
-17. Console = interface editorial visual.
+16. Console = interface editorial visual.
 ```
 
 ## Frase curta para agentes
@@ -957,8 +952,8 @@ Se você é uma IA trabalhando no ASP:
 > **Produza para o ASP como ContentBlocks que reutilizam componentes
 > reais do site, mantenha conteúdo separado de metadados editoriais,
 > preserve evidências/Verdict/Status, nunca infira aprovação, mantenha o
-> humano como autoridade antes de `/advance` e trate o estado após
-> `/advance` como pronto para futura automação --- sem criar CMS, banco,
+> humano como autoridade antes de `confirmação da mudança de estágio` e trate o estado após
+> a confirmação humana registrada localmente --- sem criar CMS, banco,
 > framework ou publicação automática desnecessários.**
 
 
@@ -994,22 +989,16 @@ PUBLICATION GATE
 
 O **Editorial Console** → a interface visual principal para o trabalho editorial.
 
-O GitHub Project → secund→rio e serve para:
-
-* hist→rico;
-* auditoria;
-* acompanhamento;
-* sincronização;
-* registro do processo.
+.
 
 ### REGRA CENTRAL
 
 ```text
-ANTES DE /advance
+ANTES DA CONFIRMAÇÃO DE MUDANÇA DE ESTÁGIO
 ? o humano edita, verifica, seleciona e decide.
 
-DEPOIS DE /advance
-? o estado est→ explicitamente preparado para futura automação.
+APÓS A CONFIRMAÇÃO DE MUDANÇA DE ESTÁGIO
+? o estado est→ registrado no estado local.
 ```
 
 Nunca confunda:
@@ -1226,18 +1215,18 @@ Mesmo que:
 * Status esteja definido;
 * preview esteja correto.
 
-A decis→o final antes de `/advance` pertence ao humano.
+A decis→o final antes de `confirmação da mudança de estágio` pertence ao humano.
 
 ---
 
-# 9. REGRA DE /advance
+# 9. REGRA DE CONFIRMAÇÃO DE ESTÁGIO
 
-`/advance` exige confirmação humana explícita.
+`confirmação da mudança de estágio` exige confirmação humana explícita.
 
 Sem confirmação:
 
 ```text
-/advance ? BLOQUEADO
+confirmação da mudança de estágio ? BLOQUEADO
 ```
 
 Com confirmação:
@@ -1245,7 +1234,7 @@ Com confirmação:
 ```text
 RADAR
   ?
-/advance
+confirmação da mudança de estágio
   ?
 PREPARAÇÃO
 ```
@@ -1260,13 +1249,13 @@ selected
 ready
 ```
 
-Não transforme `/advance` em publicação autom→tica.
+Não transforme `confirmação da mudança de estágio` em publicação autom→tica.
 
-Não dispare JEV ou AI Gateway na implementação atual apenas porque `/advance` existe.
+Não dispare JEV ou AI Gateway na implementação atual apenas porque `confirmação da mudança de estágio` existe.
 
 ---
 
-# 10. INVALIDAÇÃO AP→S /advance
+# 10. INVALIDAÇÃO AP→S confirmação da mudança de estágio
 
 A aprovação corresponde ao estado aprovado.
 
@@ -1289,7 +1278,7 @@ advance.selected = false
 
 O hist→rico de `requestedAt` pode permanecer.
 
-Nunca trate `/advance` como autorização permanente.
+Nunca trate `confirmação da mudança de estágio` como autorização permanente.
 
 ---
 
@@ -1514,7 +1503,7 @@ visualizar
 editar estado editorial
 exportar
 importar
-confirmar /advance
+confirmar a mudança de estágio
 ```
 
 A interface deve deixar explícito:
@@ -1527,7 +1516,7 @@ Advance readiness: not confirmed
 E apresentar ação explícita:
 
 ```text
-Confirm & /advance ? PREPARAÇÃO
+Confirm stage change ? PREPARAÇÃO
 ```
 
 O objetivo → deixar evidente:
@@ -1769,7 +1758,6 @@ Não:
 * use Status como autorização;
 * publique diretamente;
 * dispare automação futura na Fase 2;
-* trate GitHub Kanban como substituto do Console.
 
 ---
 
@@ -1790,8 +1778,8 @@ Verifique:
 [ ] componentes podem ser ativados/desativados
 [ ] Verdict permanece separado do avan→o
 [ ] Status permanece separado do avan→o
-[ ] /advance exige confirmação humana
-[ ] /advance registra transição
+[ ] confirmação da mudança de estágio exige confirmação humana
+[ ] confirmação da mudança de estágio registra transição
 [ ] alteração posterior invalida readiness
 [ ] estado inv→lido → rejeitado
 [ ] links perigosos s→o rejeitados
@@ -1804,31 +1792,12 @@ Verifique:
 
 ---
 
-# 25. AUTOMAÇÃO FUTURA
+# 25. LIMITES DA AUTOMAÇÃO
 
 A dire→→o planejada →:
 
-```text
-RADAR
-  ?
-ASP CONSOLE
-  ?
-HUMAN REVIEW
-  ?
-/advance
-  ?
-JEV
-  ?
-Vercel AI Gateway
-  ?
-VALIDATION
-  ?
-PUBLICATION
-```
-
-Essa automação → futura.
-
-Não implemente essa cadeia dentro da Fase 2 sem instru→→o explícita.
+Mudanças de estágio são decisões humanas locais; elas não iniciam uma cadeia
+automática de validação, integração ou publicação.
 
 ---
 
@@ -1859,15 +1828,7 @@ validar dados
 
 Mas a autoridade editorial permanece humana.
 
-`/advance` → a fronteira:
-
-```text
-ANTES
-human-in-the-loop
-
-DEPOIS
-automation-ready
-```
+O Console registra decisões humanas, mas não aprova nem publica conteúdo.
 
 ---
 
@@ -1885,7 +1846,7 @@ Preserve Verdict, Status, fontes e evidências.
 Não invente fatos.
 Não trate validação como aprovação.
 Não avance automaticamente.
-Exija confirmação humana para /advance.
+Exija confirmação humana para mudanças de estágio.
 Invalide readiness ap→s mudan→as.
 Preserve schema e hist→rico.
 Fa→a mudan→as pequenas.
@@ -1895,7 +1856,7 @@ Não introduza infraestrutura desnecessária.
 
 ## RESUMO EM UMA FRASE
 
-> **Produza para o ASP como ContentBlocks que reutilizam componentes reais do site, mantenha conte→do separado de metadados editoriais, preserve evidências/Verdict/Status, nunca infira aprovação, mantenha o humano como autoridade antes de `/advance` e trate o estado ap→s `/advance` como pronto para futura automação → sem criar CMS, banco, framework ou publicação autom→tica desnecessários.**
+> **Produza para o ASP como ContentBlocks que reutilizam componentes reais do site, mantenha conte→do separado de metadados editoriais, preserve evidências/Verdict/Status, nunca infira aprovação, mantenha as decisões editoriais sob autoridade humana → sem criar CMS, banco, framework ou publicação autom→tica desnecessários.**
 
 # ASP → EDITORIAL CONSOLE | PROMPT MESTRE
 
@@ -1905,9 +1866,9 @@ Voc→ trabalha no projeto **Accidentally Serious Producer (ASP)**. Produza cont
 
 `RADAR ? PREPARAÇÃO ? SELE→→O EDITORIAL ? BRANCH EDITORIAL ? PREVIEW / HUMAN REVIEW ? PUBLICATION GATE`
 
-O Console → a interface editorial visual principal. GitHub Project = hist→rico/auditoria/acompanhamento/sincronização.
+O Console é a interface editorial visual principal.
 
-**REGRA CENTRAL:** antes de `/advance`, o humano edita, verifica, seleciona e decide. Depois de `/advance`, o estado est→ explicitamente preparado para futura automação. `validação ? aprovação`; `Verdict ? aprovação`; `Status ? aprovação`; `stage ? aprovação`.
+**REGRA CENTRAL:** o humano edita, verifica, seleciona e decide. A confirmação de uma mudança de estágio fica registrada no estado local. `validação ? aprovação`; `Verdict ? aprovação`; `Status ? aprovação`; `stage ? aprovação`.
 
 ## ARQUITETURA
 
@@ -1947,15 +1908,15 @@ Não invente sin→nimos ou categorias sem mudan→a explícita da especificaç�
 ## STAGES
 
 `RADAR ? PREPARAÇÃO ? SELE→→O EDITORIAL ? BRANCH EDITORIAL ? PREVIEW / HUMAN REVIEW ? PUBLICATION GATE`.
-Nunca avance automaticamente porque preço, fonte, checks, Verdict, Status ou preview parecem corretos. A decis→o antes de `/advance` → humana.
+Nunca avance automaticamente porque preço, fonte, checks, Verdict, Status ou preview parecem corretos. A decis→o antes de `confirmação da mudança de estágio` → humana.
 
-## /ADVANCE
+## confirmação da mudança de estágio
 
-`/advance` exige confirmação humana explícita. Sem confirmação: bloqueado. Com confirmação: transiciona o stage. Registre, quando aplic→vel, `fromStage`, `toStage`, `requestedAt`, `selected`, `ready`. `/advance` n→o significa publicação e n→o deve disparar JEV/AI Gateway na Fase 2.
+`confirmação da mudança de estágio` exige confirmação humana explícita. Sem confirmação: bloqueado. Com confirmação: transiciona o stage. Registre, quando aplic→vel, `fromStage`, `toStage`, `requestedAt`, `selected`, `ready`. `confirmação da mudança de estágio` n→o significa publicação e n→o deve disparar JEV/AI Gateway na Fase 2.
 
 ## INVALIDAÇÃO
 
-A aprovação corresponde ao estado aprovado. Se houver edi→→o, movimento, reordenação, desativação ou alteração editorial ap→s `/advance`, invalide:
+A aprovação corresponde ao estado aprovado. Se houver edi→→o, movimento, reordenação, desativação ou alteração editorial ap→s `confirmação da mudança de estágio`, invalide:
 `advance.ready = false`
 `advance.selected = false`
 O hist→rico de `requestedAt` pode permanecer.
@@ -1990,7 +1951,7 @@ Nunca deixe o Console preso silenciosamente em `Loading editorial content→`. M
 
 ## INTERFACE
 
-O editor deve poder: selecionar, editar, mover, reordenar, ativar/desativar, visualizar, criar via `+ Add Block`, editar estado editorial, exportar, importar e confirmar `/advance`. Exiba claramente `Editorial stage` e `Advance readiness`. `stage ? approval`.
+O editor deve poder: selecionar, editar, mover, reordenar, ativar/desativar, visualizar, criar via `+ Add Block`, editar estado editorial, exportar, importar e confirmar `confirmação da mudança de estágio`. Exiba claramente `Editorial stage` e `Advance readiness`. `stage ? approval`.
 
 ## PREVIEW
 
@@ -2066,7 +2027,7 @@ Não invente fonte, preço, data, condi→→o, evidência ou fato.
 
 ## N→O FAZER
 
-Não criar CMS, banco, React/Next sem necessidade, componentes falsos, fontes/preços/datas inventados, publicação autom→tica, avan→o autom→tico ou automação futura prematura. Não apagar metadados/hist→rico. Não usar Verdict/Status como autorização. Não tratar GitHub Kanban como substituto do Console.
+Não criar CMS, banco, React/Next sem necessidade, componentes falsos, fontes/preços/datas inventados, publicação autom→tica, avan→o autom→tico ou automação futura prematura. Não apagar metadados/hist→rico. Não usar Verdict/Status como autorização.
 
 ## TESTE DE ACEITE
 
@@ -2083,8 +2044,8 @@ Verifique:
 [ ] activate/deactivate funcionam
 [ ] Verdict n→o avan→a sozinho
 [ ] Status n→o avan→a sozinho
-[ ] /advance exige confirmação humana
-[ ] /advance registra transição
+[ ] confirmação da mudança de estágio exige confirmação humana
+[ ] confirmação da mudança de estágio registra transição
 [ ] alteração posterior invalida readiness
 [ ] estado inv→lido → rejeitado
 [ ] links perigosos s→o rejeitados
@@ -2092,21 +2053,19 @@ Verifique:
 [ ] testes/lint/build/validação passam
 ```
 
-## AUTOMAÇÃO FUTURA
+## LIMITES DA AUTOMAÇÃO
 
-Arquitetura planejada:
-`RADAR ? ASP CONSOLE ? HUMAN REVIEW ? /advance ? JEV ? Vercel AI Gateway ? VALIDATION ? PUBLICATION`.
-Não implementar essa cadeia na Fase 2 sem instru→→o explícita.
+O Console não inicia automaticamente validação, integrações ou publicação após
+uma decisão editorial.
 
 ## REGRA DE OURO
 
 O Console organiza, apresenta, permite editar e registra o estado editorial. A IA pode pesquisar, sintetizar, encontrar evidências, preparar conte→do, sugerir estrutura, detectar inconsist→ncias e validar dados. A autoridade editorial permanece humana.
 
-`ANTES DE /advance = human-in-the-loop`
-`DEPOIS DE /advance = automation-ready`
+`DECISÕES EDITORIAIS = HUMANAS`
 
 ## INSTRU→→O FINAL
 
-Leia o estado atual e `CONSOLE.MD` quando dispon→vel. Use componentes reais. Modele como ContentBlock. Separe conte→do de metadados. Preserve Verdict, Status, fontes e evidências. Não invente fatos. Não trate validação como aprovação. Não avance automaticamente. Exija confirmação humana para `/advance`. Invalide readiness ap→s mudan→as. Preserve schema e hist→rico. Fa→a mudan→as pequenas. Teste tudo. Não introduza infraestrutura desnecessária.
+Leia o estado atual e `CONSOLE.MD` quando dispon→vel. Use componentes reais. Modele como ContentBlock. Separe conte→do de metadados. Preserve Verdict, Status, fontes e evidências. Não invente fatos. Não trate validação como aprovação. Não avance automaticamente. Exija confirmação humana para `confirmação da mudança de estágio`. Invalide readiness ap→s mudan→as. Preserve schema e hist→rico. Fa→a mudan→as pequenas. Teste tudo. Não introduza infraestrutura desnecessária.
 
-**RESUMO:** Produza para o ASP como ContentBlocks que reutilizam componentes reais do site, mantenha conte→do separado de metadados editoriais, preserve evidências/Verdict/Status, nunca infira aprovação, mantenha o humano como autoridade antes de `/advance` e trate o estado ap→s `/advance` como pronto para futura automação → sem criar CMS, banco, framework ou publicação autom→tica desnecessários.
+**RESUMO:** Produza para o ASP como ContentBlocks que reutilizam componentes reais do site, mantenha conte→do separado de metadados editoriais, preserve evidências/Verdict/Status, nunca infira aprovação, mantenha as decisões editoriais sob autoridade humana → sem criar CMS, banco, framework ou publicação autom→tica desnecessários.

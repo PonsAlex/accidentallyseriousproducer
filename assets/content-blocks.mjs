@@ -420,7 +420,7 @@ export function advanceEditorialBlock(block, { confirmed = false, requestedAt = 
     throw new Error("This content block has no recognized next editorial stage.");
   }
   if (!Number.isFinite(Date.parse(requestedAt))) {
-    throw new TypeError("The /advance request timestamp must be valid.");
+    throw new TypeError("The stage transition timestamp must be valid.");
   }
 
   const fromStage = EDITORIAL_STAGE_ORDER[stageIndex];

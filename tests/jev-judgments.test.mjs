@@ -325,7 +325,7 @@ test("applyJevSuggestions adds only metadata.jev and never touches editorial aut
   assert.deepEqual(mergedReview.metadata.publication, state.blocks[0].metadata.publication);
   assert.deepEqual(mergedReview.content, state.blocks[0].content);
 
-  // A changed block invalidates an outstanding /advance confirmation.
+  // A changed block invalidates an outstanding stage confirmation.
   assert.equal(mergedReview.metadata.advance.selected, false);
   assert.equal(mergedReview.metadata.advance.ready, false);
   assert.equal(mergedReview.metadata.advance.requestedAt, "2026-10-14T12:00:00.000Z");

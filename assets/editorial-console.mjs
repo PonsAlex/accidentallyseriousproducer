@@ -65,7 +65,7 @@ function requestAdvance(id) {
     statusMessage("Publication Gate is terminal; this item cannot advance further.", true);
     return;
   }
-  if (!window.confirm(`Confirm editorial changes and authorize /advance for "${getBlockTitle(block)}"?\n\n${block.metadata.editorialStage} → ${nextStage}\n\nThis records an explicit local signal only; it does not publish or call external automation.`)) {
+  if (!window.confirm(`Confirm editorial changes for "${getBlockTitle(block)}"?\n\n${block.metadata.editorialStage} → ${nextStage}\n\nThis records an explicit local stage transition only; it does not publish or call external automation.`)) {
     return;
   }
   try {
@@ -73,7 +73,7 @@ function requestAdvance(id) {
       confirmed: true,
       requestedAt: new Date().toISOString()
     });
-    saveState(`/advance explicitly confirmed: ${result.fromStage} → ${result.toStage}. No automation or publication was triggered.`, true);
+    saveState(`Editorial stage transition confirmed: ${result.fromStage} → ${result.toStage}. No automation or publication was triggered.`, true);
   } catch (error) {
     statusMessage(`Could not advance editorial item: ${error.message}`, true);
   }
@@ -319,12 +319,12 @@ function renderBlockEditor(block) {
   const processSummary = createElement(
     "p",
     "console-process-note",
-    `Editorial stage: ${block.metadata.editorialStage}. Advance readiness: ${block.metadata.advance.ready ? "confirmed" : "not confirmed"}. Stage changes only through explicit /advance confirmation.`
+    `Editorial stage: ${block.metadata.editorialStage}. Advance readiness: ${block.metadata.advance.ready ? "confirmed" : "not confirmed"}. Stage changes require explicit human confirmation.`
   );
   processSummary.dataset.advanceSummary = "";
   advance.append(processSummary);
   if (nextStage) {
-    const advanceButton = createElement("button", "button button-primary", `Confirm & /advance → ${nextStage}`);
+    const advanceButton = createElement("button", "button button-primary", `Confirm stage change → ${nextStage}`);
     advanceButton.type = "button";
     advanceButton.dataset.advanceBlock = block.id;
     advance.append(advanceButton);
@@ -433,7 +433,7 @@ function handleEditorChange(event) {
   }
   invalidateEditorialAdvance(block);
   const summary = editor.querySelector("[data-advance-summary]");
-  if (summary) summary.textContent = `Editorial stage: ${block.metadata.editorialStage}. Advance readiness: not confirmed. Stage changes only through explicit /advance confirmation.`;
+  if (summary) summary.textContent = `Editorial stage: ${block.metadata.editorialStage}. Advance readiness: not confirmed. Stage changes require explicit human confirmation.`;
   updateBlockField(block, field, value);
   saveState();
 }

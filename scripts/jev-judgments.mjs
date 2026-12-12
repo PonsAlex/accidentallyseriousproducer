@@ -12,7 +12,7 @@ import { PRODUCT_CATEGORIES } from "./affiliate-validation.mjs";
  * Jev produces typed judgments about material the editor already supplied. It
  * classifies and detects missing evidence; it never assigns the editorial
  * Verdict, the editorial Status, the selection, the evidence confirmations or
- * the publication/advance gates. `metadata.jev` is a separate advisory record so
+ * the publication and stage-confirmation gates. `metadata.jev` is a separate advisory record so
  * a reader of the export can always tell a machine suggestion from a human
  * decision.
  */
@@ -474,7 +474,7 @@ export function assertEditorialAuthorityPreserved(before, after) {
 /**
  * Merge advisory results into a copy of the editorial state. Applies only
  * `metadata.jev`; every editorial-authority field is asserted unchanged, and an
- * outstanding /advance confirmation is invalidated because the block changed.
+ * outstanding stage confirmation is invalidated because the block changed.
  */
 export function applyJevSuggestions(state, report, { updatedAt = new Date().toISOString() } = {}) {
   validateEditorialState(state);
