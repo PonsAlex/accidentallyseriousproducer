@@ -171,6 +171,36 @@ The current editorial operating model is documented separately from the technica
 - [Plugin Audit](docs/PLUGIN-AUDIT.md) — monthly feature, evaluation criteria and testing boundaries.
 - [Agent Guidelines](docs/AGENT-GUIDELINES.md) — responsibilities and limits for GPT, DSH and future assistants.
 
+## Agent quality workflow
+
+This contract applies equally to GitHub Copilot, GPT/Codex and DeepSeek Harness. It does not change their documented roles or give any agent editorial or publication authority.
+
+### Editorial freshness (Atualidade editorial)
+
+Before a post is ready for review, check every item against its current official source. Confirm the product and destination, price and currency, offer dates and terms, and whether the offer is still available. Keep items in the right order and make the page's title, deck, item sections, figures and resolving links agree. The full item-by-item checklist is in [Editorial Workflow](docs/EDITORIAL_WORKFLOW.md#item-verification-before-publication); a passing build is not a substitute for that review.
+
+### Offer data (Dados de ofertas)
+
+Use the existing public data model: product facts in `data/products.json`, approved destinations in `data/affiliate-links.json`, and offer terms and publication state in `data/promotions.json`. Preserve the data contract and run `npm run validate:data`. The example under `data/inbox/` is a fixture, not an inbox: private or unreviewed candidates, credentials, email bodies and personal information must stay outside the repository, including untracked and ignored worktree files. A checkout or worktree is a staging area, not private storage or a publication channel.
+
+### Quality coverage (Cobertura de qualidade)
+
+Run all repository checks from the root before handing off a change:
+
+```bash
+npm run lint
+npm test
+npm run validate:data
+npm run build
+git diff --check
+```
+
+The test suite includes published `/go/` link checks. The build checks the public candidate boundary, affiliate data and generated public-site quality. Report failures or checks not run; passing automation does not verify each offer or approve publication.
+
+### Checkout hygiene (Higiene do checkout)
+
+Check `git status --short --branch` before and after the change. Work on a focused branch, preserve pre-existing and unrelated changes, and edit source files rather than generated `dist/` output. Keep private candidate material outside the repository; do not use ignored files to bypass the public-data boundary. A branch or worktree is not a live publication: the editor must inspect the rendered preview and diff, approve the result, and perform the manual merge. No agent or automation publishes or merges on the editor's behalf.
+
 ## Change and publication policy
 
 For repository changes:
