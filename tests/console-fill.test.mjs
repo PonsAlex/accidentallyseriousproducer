@@ -291,7 +291,7 @@ test("the fill copies validated values verbatim and carries the human Verdict an
     selection: true
   });
 
-  // A filled block cannot keep an earlier /advance confirmation.
+  // A filled block cannot keep an earlier stage confirmation.
   assert.equal(block.metadata.advance.ready, false);
   assert.equal(block.metadata.advance.selected, false);
 

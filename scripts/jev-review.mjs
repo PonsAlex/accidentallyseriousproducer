@@ -17,7 +17,7 @@ import {
  * Human-invoked Jev review for an exported ASP Editorial Console state.
  *
  * This command is deliberately manual and offline from the site: it is not bound
- * to /advance, it writes no public content, and it never publishes. It produces
+ * to editorial stage changes, it writes no public content, and it never publishes. It produces
  * an advisory report; the editor decides what, if anything, to keep.
  */
 
@@ -191,7 +191,7 @@ async function main() {
     const outStatePath = path.resolve(rootDirectory, options.outState);
     await writeFile(outStatePath, `${JSON.stringify(envelope, null, 2)}\n`, "utf8");
     console.log(
-      `Merged ${applied} advisor${applied === 1 ? "y" : "ies"} into ${path.relative(rootDirectory, outStatePath)}. Editorial Verdict, Status, evidence and gates are untouched; /advance readiness was invalidated.`
+      `Merged ${applied} advisor${applied === 1 ? "y" : "ies"} into ${path.relative(rootDirectory, outStatePath)}. Editorial Verdict, Status, evidence and gates are untouched; stage confirmation readiness was invalidated.`
     );
   } else {
     console.log(

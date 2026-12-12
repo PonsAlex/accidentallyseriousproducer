@@ -16,13 +16,13 @@ RADAR
   ↓
 validated editorial record  →  npm run jev:fill   →  filled Console export
   ↓
-ASP CONSOLE (editor edits and reviews)
+HUMAN EDITORIAL REVIEW
   ↓
 Export state  →  npm run jev:review  →  advisory report + metadata.jev
   ↓
 HUMAN REVIEW (accepts, corrects or discards every advisory)
   ↓
-Confirm & /advance        ← the only advancement trigger, still human
+Human-confirmed stage transition
   ↓
 Branch / tests / Draft PR / Preview
   ↓
@@ -36,9 +36,9 @@ There are two distinct passes, with different authority:
 | **Fill** | `npm run jev:fill` | Administrative placement: put already-validated data into the correct Console fields. | `content.*`, `metadata.sources`, `metadata.evidence`, and the Verdict/Status/selection **carried from the validated record**. |
 | **Review** | `npm run jev:review` | Audit an existing state and report what is missing or inconsistent. | Only `metadata.jev` advisories. No editorial field. |
 
-Neither is wired to `/advance`. Posting `/advance` does not call Jev, and running
-Jev does not advance, approve, publish or merge anything. The editor runs each
-command on purpose, reads the result, and decides.
+Neither command changes an editorial stage. Running Jev does not advance,
+approve, publish or merge anything. The editor runs each command on purpose,
+reads the result, and decides.
 
 This mirrors the target workflow in
 [the editorial console contract](editorial-console.md): Jev maps supplied
@@ -66,7 +66,7 @@ Jev's own opinion is always confined to `metadata.jev`.
 | `metadata.evidence` | Copied | Only the booleans the validated record explicitly supplies. |
 | `metadata.validation` | **No** | Validation flags are not set by either pass. |
 | `metadata.publication` | **No** | Jev never publishes or approves. |
-| `metadata.editorialStage` | **No** | Only `editorial.editorialStage` from a validated record; otherwise stage changes only through confirmed `/advance`. |
+| `metadata.editorialStage` | **No** | Only `editorial.editorialStage` from a validated record; otherwise the editor changes stages with explicit human confirmation. |
 | `block.content` | Copied | Every reader-facing value is copied verbatim from `draftCopy`. Nothing is generated. |
 | `block.status` | Reset to `draft` | A filled or updated block is new content awaiting review; it may never keep a previous `published` status. |
 | `block.section`, `position` | Derived | `section` follows the type/section rule in code; `position` is explicit or defaults to the end of the section. |
@@ -333,6 +333,6 @@ re-validates it, and the advisory record appears under each block's metadata.
 - The Console UI does not yet render `metadata.jev`. The record is preserved
   through export, import and round-trip; showing it in the editor is a separate,
   smaller change.
-- No automatic `/advance`, publication, merge or repository write is performed.
+- No automatic stage transition, publication, merge or repository write is performed.
   `metadata.advance.ready` and `metadata.validation.previewApproved` remain state
   fields, not substitutes for human approval of a pull request.

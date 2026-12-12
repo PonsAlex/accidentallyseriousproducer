@@ -11,7 +11,7 @@ NotebookLM                     →  evidence package    (facts + sources + gaps 
 Editor human                   →  editorial record    (Verdict/Status assigned)
         ↓  npm run jev:fill
 ASP Console                    →  content blocks
-        ↓  Export state → npm run jev:review → human review → Confirm & /advance
+        ↓  Export state → npm run jev:review → human review → confirm stage transition
 Publication
 
 Odysseus (email)               →  private candidate   (facts, no copy, private storage)
