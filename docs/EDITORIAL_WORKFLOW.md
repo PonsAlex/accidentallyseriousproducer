@@ -99,6 +99,19 @@ For each item:
 
 Two of those seven are checked by the test suite. The other five are the reason a person reads the post before it is merged.
 
+### Project files we distribute
+
+A `.flp` is not a document. In December 2026 Image-Line disclosed a code-execution flaw in the bitmap parser used by FL Studio 2.7 through 2026.1: **opening** a crafted project or ZIP was enough to run code on the machine that opened it. The fix arrived in 2026.2, and older installers are no longer distributed.
+
+That changes what ASP may hand to a reader:
+
+1. **Never open a project file from a vendor during review.** The card describes what the vendor says about it. Nothing about a review requires executing the file, and executing it makes our own process the attack vector.
+2. **Never distribute a project built on an unpatched version.** The Classic House template is paused for this reason: it was produced before 2026.2 and now carries a risk we cannot ask a reader to take.
+3. **A project returns to distribution only when** it is rebuilt on FL Studio 2026.2 or later, saved with a checksum, and published with the minimum version stated next to the download.
+4. **The page never contradicts the button.** If the download is paused, the note beside it says so — a disabled button above a line describing the ZIP as available is the same failure as a dead `/go/` link.
+
+See [Image-Line's advisory](https://support.image-line.com/action/knowledgebase?ans=1020).
+
 For a content draft that is only being prepared in chat, do not create or modify repository files unless the editor asks for implementation.
 
 ## 7. Content streams
