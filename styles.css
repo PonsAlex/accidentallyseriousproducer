@@ -2836,3 +2836,19 @@ asp-partner-banner {
 }
 
 .offer-figure img.partner-product-art { aspect-ratio: 1 / 1; object-fit: contain; background: #0d0d0f; }
+
+.security-notice {
+  margin: 1.5rem 0;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid #7d633c;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+}
+.security-notice h3 {
+  margin-bottom: 0.65rem;
+  color: var(--accent-strong);
+  font-size: 1.1rem;
+}
+.security-notice p:last-child { margin-bottom: 0; }
+.download-paused { opacity: 0.62; cursor: not-allowed; }
