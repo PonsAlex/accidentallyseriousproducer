@@ -631,10 +631,25 @@
         the clips already in place. The patterns are empty, because the music is yours.
       </p>
 
+      <aside class="security-notice" aria-labelledby="template-security-title">
+        <h3 id="template-security-title">Temporary download pause</h3>
+        <p>
+          Image-Line has disclosed a code-execution vulnerability affecting FL Studio versions
+          2.7–2026.1 when a malicious third-party project file (<code>.flp</code> or
+          <code>.zip</code>) uses the affected bitmap parser. The issue is fixed in FL Studio
+          2026.2 and later. As a precaution, we have temporarily paused this download while we
+          review the package. Update FL Studio before opening third-party projects, and only
+          open files from sources you trust.
+        </p>
+        <p>
+          <a href="https://support.image-line.com/action/knowledgebase?ans=1020"
+             target="_blank" rel="noopener noreferrer">Read Image-Line’s security alert</a>
+        </p>
+      </aside>
       <p>
-        <a class="button button-primary" href="/downloads/classic-house-template.zip">
-          Download the template (16 MB)
-        </a>
+        <button class="button button-primary download-paused" type="button" disabled>
+          Download temporarily unavailable
+        </button>
       </p>
       <p class="section-note">
         ZIP · FL Studio 2026 project, the visual deck, the playbook as PDF and a README · free, no sign-up
