@@ -2758,5 +2758,49 @@
     "status": "active",
     "createdAt": "2026-12-12T21:17:11.284Z",
     "updatedAt": "2026-12-12T21:17:11.284Z"
+  },
+  {
+    "id": "elevator-program-audiocoach",
+    "slug": "elevator-program-audiocoach",
+    "programId": "elevator-program",
+    "name": "AudioCoach",
+    "category": "subscription",
+    "description": "AudioCoach",
+    "status": "active",
+    "createdAt": "2026-12-14T17:33:29.308Z",
+    "updatedAt": "2026-12-14T17:33:29.308Z"
+  },
+  {
+    "id": "lloyd-stellar-syd-drums",
+    "slug": "lloyd-stellar-syd-drums",
+    "programId": "lloyd-stellar",
+    "name": "syd drums",
+    "category": "plugin",
+    "description": "syd drums",
+    "status": "active",
+    "createdAt": "2026-12-14T17:33:29.483Z",
+    "updatedAt": "2026-12-14T17:33:29.483Z"
+  },
+  {
+    "id": "lemus-em-drums-12",
+    "slug": "lemus-em-drums-12",
+    "programId": "lemus",
+    "name": "em-drums-12",
+    "category": "plugin",
+    "description": "em-drums-12",
+    "status": "active",
+    "createdAt": "2026-12-14T17:33:29.638Z",
+    "updatedAt": "2026-12-14T17:33:29.638Z"
+  },
+  {
+    "id": "soundrave-sleighzilla",
+    "slug": "soundrave-sleighzilla",
+    "programId": "soundrave",
+    "name": "SLEIGHZILLA",
+    "category": "plugin",
+    "description": "SLEIGHZILLA",
+    "status": "active",
+    "createdAt": "2026-12-14T17:33:29.818Z",
+    "updatedAt": "2026-12-14T17:33:29.818Z"
   }
 ]

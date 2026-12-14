@@ -2704,5 +2704,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-12T21:17:11.284Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-elevator-program-audiocoach",
+    "productId": "elevator-program-audiocoach",
+    "programId": "elevator-program",
+    "destinationUrl": "https://audiocoach.ai/",
+    "fallbackUrl": "https://audiocoach.ai/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-14T17:33:29.308Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-lloyd-stellar-syd-drums",
+    "productId": "lloyd-stellar-syd-drums",
+    "programId": "lloyd-stellar",
+    "destinationUrl": "https://lloydstellar.nl/syd-drums.html",
+    "fallbackUrl": "https://lloydstellar.nl/syd-drums.html",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-14T17:33:29.483Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-lemus-em-drums-12",
+    "productId": "lemus-em-drums-12",
+    "programId": "lemus",
+    "destinationUrl": "https://lemusdev.org/em-drums-12",
+    "fallbackUrl": "https://lemusdev.org/em-drums-12",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-14T17:33:29.638Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-soundrave-sleighzilla",
+    "productId": "soundrave-sleighzilla",
+    "programId": "soundrave",
+    "destinationUrl": "https://plugin.soundrave.org/plugins/sleighzilla/",
+    "fallbackUrl": "https://plugin.soundrave.org/plugins/sleighzilla/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-14T17:33:29.818Z",
+    "allowFallback": true
   }
 ]
