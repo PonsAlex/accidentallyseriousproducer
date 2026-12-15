@@ -1323,5 +1323,29 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "novonotes",
+    "name": "NovoNotes",
+    "homepage": "https://novo-notes.com/en/snapclip-pro",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "baby-audio",
+    "name": "Baby Audio",
+    "homepage": "https://babyaud.io/ba-connect",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "inear-display",
+    "name": "Inear Display",
+    "homepage": "https://ineardisplay.gumroad.com/l/brefplugin",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]
