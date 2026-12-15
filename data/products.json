@@ -2846,5 +2846,16 @@
     "status": "active",
     "createdAt": "2026-12-15T01:13:20.965Z",
     "updatedAt": "2026-12-15T01:13:20.965Z"
+  },
+  {
+    "id": "gforce-software-oberheim-ob-ez",
+    "slug": "gforce-software-oberheim-ob-ez",
+    "programId": "gforce-software",
+    "name": "Oberheim OB-EZ",
+    "category": "plugin",
+    "description": "Oberheim OB-EZ",
+    "status": "active",
+    "createdAt": "2026-12-15T12:39:28.637Z",
+    "updatedAt": "2026-12-15T12:39:28.637Z"
   }
 ]
