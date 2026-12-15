@@ -2757,7 +2757,7 @@
     "fallbackUrl": "https://phantomexposure.gumroad.com/l/Enfilade",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-12-15T01:06:48.136Z",
+    "lastVerifiedAt": "2026-12-15T01:13:20.398Z",
     "allowFallback": true
   },
   {
@@ -2768,7 +2768,7 @@
     "fallbackUrl": "https://audiotools.se/downloads/vorlan/",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-12-15T01:06:48.275Z",
+    "lastVerifiedAt": "2026-12-15T01:13:20.570Z",
     "allowFallback": true
   },
   {
@@ -2779,7 +2779,7 @@
     "fallbackUrl": "https://www.beatlabaudio.com/plugins/sbk-surge",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-12-15T01:06:48.418Z",
+    "lastVerifiedAt": "2026-12-15T01:13:20.778Z",
     "allowFallback": true
   },
   {
@@ -2790,7 +2790,7 @@
     "fallbackUrl": "https://sampledicer.pro/",
     "status": "active",
     "requiresReview": false,
-    "lastVerifiedAt": "2026-12-15T01:06:48.554Z",
+    "lastVerifiedAt": "2026-12-15T01:13:20.965Z",
     "allowFallback": true
   }
 ]

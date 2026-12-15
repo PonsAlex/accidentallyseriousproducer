@@ -2811,8 +2811,8 @@
     "category": "plugin",
     "description": "Enfilade",
     "status": "active",
-    "createdAt": "2026-12-15T01:06:48.136Z",
-    "updatedAt": "2026-12-15T01:06:48.136Z"
+    "createdAt": "2026-12-15T01:13:20.398Z",
+    "updatedAt": "2026-12-15T01:13:20.398Z"
   },
   {
     "id": "adhd-audio-tools-vorlan",
@@ -2822,8 +2822,8 @@
     "category": "plugin",
     "description": "VORLAN",
     "status": "active",
-    "createdAt": "2026-12-15T01:06:48.275Z",
-    "updatedAt": "2026-12-15T01:06:48.275Z"
+    "createdAt": "2026-12-15T01:13:20.570Z",
+    "updatedAt": "2026-12-15T01:13:20.570Z"
   },
   {
     "id": "beatlab-audio-sbk-surge",
@@ -2833,8 +2833,8 @@
     "category": "plugin",
     "description": "SBK Surge",
     "status": "active",
-    "createdAt": "2026-12-15T01:06:48.418Z",
-    "updatedAt": "2026-12-15T01:06:48.418Z"
+    "createdAt": "2026-12-15T01:13:20.778Z",
+    "updatedAt": "2026-12-15T01:13:20.778Z"
   },
   {
     "id": "sample-dicer-sample-dicer",
@@ -2844,7 +2844,7 @@
     "category": "plugin",
     "description": "Sample Dicer",
     "status": "active",
-    "createdAt": "2026-12-15T01:06:48.554Z",
-    "updatedAt": "2026-12-15T01:06:48.554Z"
+    "createdAt": "2026-12-15T01:13:20.965Z",
+    "updatedAt": "2026-12-15T01:13:20.965Z"
   }
 ]
