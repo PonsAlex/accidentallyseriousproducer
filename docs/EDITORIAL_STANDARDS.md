@@ -107,6 +107,16 @@ Verdict and Status are independent.
 
 The editor owns the final Verdict and Status. An assistant may explain a possible fit or raise a concern, but must not silently change an editor-supplied verdict. A commercial offer's urgency is not a product verdict.
 
+### Writing a verdict line
+
+A Verdict line states a position. Say what the thing is and what is worth doing about it — don't narrate a first impression.
+
+- **No hedging as a habit.** "It seems interesting", "looks like a solid tool", "feels like it has potential", "gives the impression of" weaken a judgment the reader came for. A Verdict already means an opinion; adding a hedge inside it makes it a hypothesis.
+- **Say what it is.** "A dangerous name: Surge invites comparison with the open-source synthesizer. What it actually is, is a multi-band loudness tool" is a position. "Could be a loudness tool" is not.
+- **Honest uncertainty is different from hedging.** "The page would not load for us, and the card says so" states a fact about our knowledge. That is allowed; "it seems like a good reverb" is not.
+- **The name of the product is not the sentence.** The line should still read if the heading above it were removed.
+- **The reason for a Nah or a Stash is the verdict**, not a modifier: "free until 25 December, then $1" is a Status fact, not a verdict; "it would need to be extraordinary to escape the seasonal shelf" is a verdict.
+
 ## 8. Links, images and metadata
 
 - Prefer the official product or offer destination.
