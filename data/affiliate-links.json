@@ -2748,5 +2748,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-14T17:33:29.818Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-phantom-exposure-enfilade",
+    "productId": "phantom-exposure-enfilade",
+    "programId": "phantom-exposure",
+    "destinationUrl": "https://phantomexposure.gumroad.com/l/Enfilade",
+    "fallbackUrl": "https://phantomexposure.gumroad.com/l/Enfilade",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T01:13:20.398Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-adhd-audio-tools-vorlan",
+    "productId": "adhd-audio-tools-vorlan",
+    "programId": "adhd-audio-tools",
+    "destinationUrl": "https://audiotools.se/downloads/vorlan/",
+    "fallbackUrl": "https://audiotools.se/downloads/vorlan/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T01:13:20.570Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-beatlab-audio-sbk-surge",
+    "productId": "beatlab-audio-sbk-surge",
+    "programId": "beatlab-audio",
+    "destinationUrl": "https://www.beatlabaudio.com/plugins/sbk-surge",
+    "fallbackUrl": "https://www.beatlabaudio.com/plugins/sbk-surge",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T01:13:20.778Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-sample-dicer-sample-dicer",
+    "productId": "sample-dicer-sample-dicer",
+    "programId": "sample-dicer",
+    "destinationUrl": "https://sampledicer.pro/",
+    "fallbackUrl": "https://sampledicer.pro/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T01:13:20.965Z",
+    "allowFallback": true
   }
 ]

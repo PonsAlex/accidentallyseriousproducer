@@ -1291,5 +1291,37 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "phantom-exposure",
+    "name": "Phantom Exposure",
+    "homepage": "https://phantomexposure.gumroad.com/l/Enfilade",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "adhd-audio-tools",
+    "name": "AdHd Audio Tools",
+    "homepage": "https://audiotools.se/downloads/vorlan/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "beatlab-audio",
+    "name": "BeatLab Audio",
+    "homepage": "https://www.beatlabaudio.com/plugins/sbk-surge",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "sample-dicer",
+    "name": "Sample Dicer",
+    "homepage": "https://sampledicer.pro/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]
