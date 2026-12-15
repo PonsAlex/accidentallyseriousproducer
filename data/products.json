@@ -2802,5 +2802,49 @@
     "status": "active",
     "createdAt": "2026-12-14T17:33:29.818Z",
     "updatedAt": "2026-12-14T17:33:29.818Z"
+  },
+  {
+    "id": "phantom-exposure-enfilade",
+    "slug": "phantom-exposure-enfilade",
+    "programId": "phantom-exposure",
+    "name": "Enfilade",
+    "category": "plugin",
+    "description": "Enfilade",
+    "status": "active",
+    "createdAt": "2026-12-15T01:06:48.136Z",
+    "updatedAt": "2026-12-15T01:06:48.136Z"
+  },
+  {
+    "id": "adhd-audio-tools-vorlan",
+    "slug": "adhd-audio-tools-vorlan",
+    "programId": "adhd-audio-tools",
+    "name": "VORLAN",
+    "category": "plugin",
+    "description": "VORLAN",
+    "status": "active",
+    "createdAt": "2026-12-15T01:06:48.275Z",
+    "updatedAt": "2026-12-15T01:06:48.275Z"
+  },
+  {
+    "id": "beatlab-audio-sbk-surge",
+    "slug": "beatlab-audio-sbk-surge",
+    "programId": "beatlab-audio",
+    "name": "SBK Surge",
+    "category": "plugin",
+    "description": "SBK Surge",
+    "status": "active",
+    "createdAt": "2026-12-15T01:06:48.418Z",
+    "updatedAt": "2026-12-15T01:06:48.418Z"
+  },
+  {
+    "id": "sample-dicer-sample-dicer",
+    "slug": "sample-dicer-sample-dicer",
+    "programId": "sample-dicer",
+    "name": "Sample Dicer",
+    "category": "plugin",
+    "description": "Sample Dicer",
+    "status": "active",
+    "createdAt": "2026-12-15T01:06:48.554Z",
+    "updatedAt": "2026-12-15T01:06:48.554Z"
   }
 ]

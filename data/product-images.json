@@ -198,5 +198,37 @@
   "jas-i-khorlo": {
     "alt": "Khorlo: a translucent cylinder of strings in the centre with glowing pluckers around it, the four plucker panels on the left and four string panels on the right, and modulators across the bottom",
     "credit": "JAS-I"
+  },
+  "phantom-exposure-enfilade": {
+    "alt": "Enfilade: a cross-section of five rooms — plaster room, FDN hall, stone cathedral, shimmer chapel and bloom chamber — with the listener on a spiral stair and a tail timeline below",
+    "credit": "Phantom Exposure"
+  },
+  "adhd-audio-tools-vorlan": {
+    "alt": "VORLAN: two oscillators on either side of a noise section, with the oscillator interaction and phase modulation below",
+    "credit": "AdHd Audio Tools"
+  },
+  "beatlab-audio-sbk-surge": {
+    "alt": "SBK Surge: three frequency bands across the display with draggable crossovers, and low, mid and high squash dials with upward amounts beneath",
+    "credit": "BeatLab Audio"
+  },
+  "sample-dicer": {
+    "alt": "Sample Dicer: four one-shot slots with their waveforms, volume, pitch, start, shift and fade controls, and the random amount sliders beneath",
+    "credit": "Sample Dicer"
+  },
+  "audiocoach-ai": {
+    "alt": "The AudioCoach hero image: a dark sphere resting on a black surface that ripples outward in concentric rings",
+    "credit": "AudioCoach.ai"
+  },
+  "lloyd-stellar-syd-drums": {
+    "alt": "syd drums on a red panel: a tone section with pitch, bend and decay on the left, a noise section with filter shapes on the right, and distortion, EQ and echo strips below",
+    "credit": "Lloyd Stellar"
+  },
+  "lemus-em-drums-12": {
+    "alt": "The SP-12 front panel: setup and cassette menus, a performance fader section in the middle, and eight pads along the bottom with the master controls on the right",
+    "credit": "Lemus"
+  },
+  "soundrave-sleighzilla": {
+    "alt": "SLEIGHZILLA on a dark green panel: bell size, bells, decay, reverb and stereo width across the top, a sleigh bell illustration on the right, and force, shake rate and shell controls below",
+    "credit": "Soundrave"
   }
 }

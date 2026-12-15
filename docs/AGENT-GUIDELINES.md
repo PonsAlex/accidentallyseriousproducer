@@ -81,6 +81,18 @@ When asked to work on the repository:
 
 Use a focused branch and a pull request for changes that need repository review. Never force-push, merge to `main`, change publication data or deploy without explicit authorization.
 
+### Synchronise before you write, not after
+
+`git switch main` followed by `git reset --hard origin/main` discards every catalogue write made since the branch was created — products, links, programmes and the image map. The article still renders, because its `/go/` identifiers are text and its figures are files, so the damage surfaces only when a reader clicks a button: *Offer unavailable*.
+
+Three times in one week this happened, and twice it went out. The order is the rule:
+
+1. `git fetch` and `git reset --hard origin/main` **first**;
+2. create the working branch;
+3. then catalogue, fill, generate and commit.
+
+If a reset is needed after catalogue work, the catalogue files are re-created before anything is generated — and `npm test` decides whether that was done. `tests/published-links.test.mjs` fails when a `/go/` identifier in a published article has no active link behind it; a missing image file is caught by counting sections against figures.
+
 ## 7. Communication style
 
 - Explain technical issues in plain language when speaking with the editor.

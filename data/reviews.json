@@ -2078,6 +2078,18 @@
       "updatedAt": "2026-12-14"
     },
     {
+      "recordId": "adhd-audio-tools-vorlan",
+      "blockId": "product-review-adhd-audio-tools-vorlan",
+      "publishedAt": "2026-12-14",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "AdHd Audio Tools - VORLAN",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-adhd-audio-tools-vorlan",
+      "updatedAt": "2026-12-14"
+    },
+    {
       "recordId": "audiocoach-ai",
       "blockId": "product-review-audiocoach-ai",
       "publishedAt": "2026-12-14",
@@ -2087,6 +2099,18 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-elevator-program-audiocoach",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "recordId": "beatlab-audio-sbk-surge",
+      "blockId": "product-review-beatlab-audio-sbk-surge",
+      "publishedAt": "2026-12-14",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "BeatLab Audio - SBK Surge",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-beatlab-audio-sbk-surge",
       "updatedAt": "2026-12-14"
     },
     {
@@ -2111,6 +2135,30 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-lloyd-stellar-syd-drums",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "recordId": "phantom-exposure-enfilade",
+      "blockId": "product-review-phantom-exposure-enfilade",
+      "publishedAt": "2026-12-14",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Phantom Exposure - Enfilade",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-phantom-exposure-enfilade",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "recordId": "sample-dicer",
+      "blockId": "product-review-sample-dicer",
+      "publishedAt": "2026-12-14",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Sample Dicer - Sample Dicer",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-sample-dicer-sample-dicer",
       "updatedAt": "2026-12-14"
     },
     {
