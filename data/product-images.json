@@ -230,5 +230,9 @@
   "soundrave-sleighzilla": {
     "alt": "SLEIGHZILLA on a dark green panel: bell size, bells, decay, reverb and stereo width across the top, a sleigh bell illustration on the right, and force, shake rate and shell controls below",
     "credit": "Soundrave"
+  },
+  "gforce-software-oberheim-ob-ez": {
+    "alt": "An Oberheim OB-EZ panel on a keyboard photographed among black speaker cabinets, with the delay and reverb modules, keyboard and envelopes sections across it",
+    "credit": "GForce Software"
   }
 }

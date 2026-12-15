@@ -2792,5 +2792,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-15T01:13:20.965Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-gforce-software-oberheim-ob-ez",
+    "productId": "gforce-software-oberheim-ob-ez",
+    "programId": "gforce-software",
+    "destinationUrl": "https://www.gforcesoftware.com/product/ob-ez/",
+    "fallbackUrl": "https://www.gforcesoftware.com/product/ob-ez/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T12:39:28.637Z",
+    "allowFallback": true
   }
 ]
