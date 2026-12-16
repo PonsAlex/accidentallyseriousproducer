@@ -2803,5 +2803,38 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-15T13:54:17.299Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-novonotes-snapclip-standard",
+    "productId": "novonotes-snapclip-standard",
+    "programId": "novonotes",
+    "destinationUrl": "https://novo-notes.com/en/snapclip-pro",
+    "fallbackUrl": "https://novo-notes.com/en/snapclip-pro",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T20:01:20.014Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-baby-audio-ba-connect",
+    "productId": "baby-audio-ba-connect",
+    "programId": "baby-audio",
+    "destinationUrl": "https://babyaud.io/ba-connect",
+    "fallbackUrl": "https://babyaud.io/ba-connect",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T20:01:20.147Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-inear-display-bref",
+    "productId": "inear-display-bref",
+    "programId": "inear-display",
+    "destinationUrl": "https://ineardisplay.gumroad.com/l/brefplugin",
+    "fallbackUrl": "https://ineardisplay.gumroad.com/l/brefplugin",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-15T20:01:20.276Z",
+    "allowFallback": true
   }
 ]

@@ -2857,5 +2857,38 @@
     "status": "active",
     "createdAt": "2026-12-15T13:54:17.299Z",
     "updatedAt": "2026-12-15T13:54:17.299Z"
+  },
+  {
+    "id": "novonotes-snapclip-standard",
+    "slug": "novonotes-snapclip-standard",
+    "programId": "novonotes",
+    "name": "SnapClip Standard",
+    "category": "plugin",
+    "description": "SnapClip Standard",
+    "status": "active",
+    "createdAt": "2026-12-15T20:01:20.014Z",
+    "updatedAt": "2026-12-15T20:01:20.014Z"
+  },
+  {
+    "id": "baby-audio-ba-connect",
+    "slug": "baby-audio-ba-connect",
+    "programId": "baby-audio",
+    "name": "BA-Connect",
+    "category": "plugin",
+    "description": "BA-Connect",
+    "status": "active",
+    "createdAt": "2026-12-15T20:01:20.147Z",
+    "updatedAt": "2026-12-15T20:01:20.147Z"
+  },
+  {
+    "id": "inear-display-bref",
+    "slug": "inear-display-bref",
+    "programId": "inear-display",
+    "name": "Bref",
+    "category": "plugin",
+    "description": "Bref",
+    "status": "active",
+    "createdAt": "2026-12-15T20:01:20.276Z",
+    "updatedAt": "2026-12-15T20:01:20.276Z"
   }
 ]

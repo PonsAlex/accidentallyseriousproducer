@@ -234,5 +234,17 @@
   "gforce-software-oberheim-ob-ez": {
     "alt": "An Oberheim OB-EZ panel on a keyboard photographed among black speaker cabinets, with the delay and reverb modules, keyboard and envelopes sections across it",
     "credit": "GForce Software"
+  },
+  "novonotes-snapclip-standard": {
+    "alt": "SnapClip: input gain dial on the left, a transfer curve and waveform display across the middle, and threshold, saturation, dry/wet and output gain controls beneath",
+    "credit": "NovoNotes"
+  },
+  "baby-audio-ba-connect": {
+    "alt": "BA-Connect: a patch of modules connected by lines on a black canvas — oscillators, filters, a sequencer and effects — with a keyboard along the bottom",
+    "credit": "Baby Audio"
+  },
+  "inear-display-bref": {
+    "alt": "Bref: a dark panel with the BREF logo, parameter buttons, a large morph dial and a waveform display below",
+    "credit": "Inear Display"
   }
 }

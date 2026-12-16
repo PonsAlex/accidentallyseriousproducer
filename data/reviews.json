@@ -2174,6 +2174,18 @@
       "updatedAt": "2026-12-15"
     },
     {
+      "recordId": "baby-audio-ba-connect",
+      "blockId": "product-review-baby-audio-ba-connect",
+      "publishedAt": "2026-12-15",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Baby Audio - BA-Connect",
+      "startsAtDate": null,
+      "endsAtDate": "2027-02-23",
+      "href": "/go/link-baby-audio-ba-connect",
+      "updatedAt": "2026-12-15"
+    },
+    {
       "recordId": "gforce-software-oberheim-ob-ez",
       "blockId": "product-review-gforce-software-oberheim-ob-ez",
       "publishedAt": "2026-12-15",
@@ -2183,6 +2195,30 @@
       "startsAtDate": null,
       "endsAtDate": "2027-01-12",
       "href": "/go/link-gforce-software-oberheim-ob-ez",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "recordId": "inear-display-bref",
+      "blockId": "product-review-inear-display-bref",
+      "publishedAt": "2026-12-15",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Inear Display - Bref",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-inear-display-bref",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "recordId": "novonotes-snapclip-standard",
+      "blockId": "product-review-novonotes-snapclip-standard",
+      "publishedAt": "2026-12-15",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "NovoNotes - SnapClip Standard",
+      "startsAtDate": null,
+      "endsAtDate": "2027-01-03",
+      "href": "/go/link-novonotes-snapclip-standard",
       "updatedAt": "2026-12-15"
     }
   ]
