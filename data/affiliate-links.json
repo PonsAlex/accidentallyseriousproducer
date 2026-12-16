@@ -2847,5 +2847,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-16T00:00:00-03:00",
     "allowFallback": true
+  },
+  {
+    "id": "link-u-he-tyrell-pro",
+    "productId": "u-he-tyrell-pro",
+    "programId": "u-he",
+    "destinationUrl": "https://u-he.com/products/plug-ins/tyrellpro/",
+    "fallbackUrl": "https://u-he.com/products/plug-ins/tyrellpro/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-16T23:22:00.142Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-you-love-her-freebasser",
+    "productId": "you-love-her-freebasser",
+    "programId": "you-love-her",
+    "destinationUrl": "https://ylhcsd.com/products/freebasser",
+    "fallbackUrl": "https://ylhcsd.com/products/freebasser",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-16T23:22:00.275Z",
+    "allowFallback": true
   }
 ]

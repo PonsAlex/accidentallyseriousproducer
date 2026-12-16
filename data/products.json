@@ -2902,5 +2902,27 @@
     "status": "active",
     "createdAt": "2026-12-16T00:00:00-03:00",
     "updatedAt": "2026-12-16T00:00:00-03:00"
+  },
+  {
+    "id": "u-he-tyrell-pro",
+    "slug": "u-he-tyrell-pro",
+    "programId": "u-he",
+    "name": "Tyrell Pro",
+    "category": "plugin",
+    "description": "Tyrell Pro",
+    "status": "active",
+    "createdAt": "2026-12-16T23:22:00.142Z",
+    "updatedAt": "2026-12-16T23:22:00.142Z"
+  },
+  {
+    "id": "you-love-her-freebasser",
+    "slug": "you-love-her-freebasser",
+    "programId": "you-love-her",
+    "name": "FreeBasser",
+    "category": "plugin",
+    "description": "FreeBasser",
+    "status": "active",
+    "createdAt": "2026-12-16T23:22:00.275Z",
+    "updatedAt": "2026-12-16T23:22:00.275Z"
   }
 ]

@@ -246,5 +246,13 @@
   "inear-display-bref": {
     "alt": "Bref: a dark panel with the BREF logo, parameter buttons, a large morph dial and a waveform display below",
     "credit": "Inear Display"
+  },
+  "u-he-tyrell-pro": {
+    "alt": "Tyrell Pro: two oscillators and noise, ring mod, mixer and filter across the top, with envelopes, LFOs, oscillator modulation and a chorus, delay and reverb rack below",
+    "credit": "u-he"
+  },
+  "you-love-her-freebasser": {
+    "alt": "FreeBasser: a bass oscillator with the four big controls above a 16-step pattern grid, with the arpeggiator and synth panels beneath",
+    "credit": "You Love Her"
   }
 }

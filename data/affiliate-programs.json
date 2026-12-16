@@ -95,7 +95,7 @@
   {
     "id": "u-he",
     "name": "u-he",
-    "homepage": "https://u-he.com/products/plug-ins/zebralette3/",
+    "homepage": "https://u-he.com/products/plug-ins/tyrellpro/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1344,6 +1344,14 @@
     "id": "inear-display",
     "name": "Inear Display",
     "homepage": "https://ineardisplay.gumroad.com/l/brefplugin",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "you-love-her",
+    "name": "You Love Her",
+    "homepage": "https://ylhcsd.com/products/freebasser",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
