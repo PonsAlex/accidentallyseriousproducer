@@ -2890,5 +2890,17 @@
     "status": "active",
     "createdAt": "2026-12-15T20:01:20.276Z",
     "updatedAt": "2026-12-15T20:01:20.276Z"
+  },
+  {
+    "id": "pb-excite-dream-fx-rack",
+    "slug": "pb-excite-dream-fx-rack",
+    "programId": "plugin-boutique",
+    "name": "Dream FX Rack",
+    "category": "plugin",
+    "description": "Creative multi-effects rack with modular routing, modulation and third-party plugin hosting.",
+    "developer": "Excite Audio",
+    "status": "active",
+    "createdAt": "2026-12-16T00:00:00-03:00",
+    "updatedAt": "2026-12-16T00:00:00-03:00"
   }
 ]
