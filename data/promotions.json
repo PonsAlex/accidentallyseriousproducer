@@ -814,5 +814,31 @@
     },
     "createdAt": "2026-12-10T23:42:39-03:00",
     "updatedAt": "2026-12-11T09:29:18.114-03:00"
+  },
+  {
+    "id": "promo-pb-dream-fx-rack-2026",
+    "productId": "pb-excite-dream-fx-rack",
+    "affiliateLinkId": "link-pb-excite-dream-fx-rack",
+    "publicationStatus": "published",
+    "requiresReview": false,
+    "headline": "$59 instead of $99 (40% off) through 31 December 2026.",
+    "startsAt": null,
+    "endsAt": "2026-12-31T23:59:59-03:00",
+    "datePrecision": "calendar-day",
+    "promoPrice": 59,
+    "regularPrice": 99,
+    "currency": "USD",
+    "discountPercent": 40,
+    "dateConfidence": "high",
+    "contentConfidence": "high",
+    "placement": "partner-shelf",
+    "placementOrder": 1,
+    "source": {
+      "type": "user-supplied-offer-details",
+      "reference": "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17614-Dream-FX-Rack",
+      "verifiedAt": "2026-12-16T00:00:00-03:00"
+    },
+    "createdAt": "2026-12-16T00:00:00-03:00",
+    "updatedAt": "2026-12-16T00:00:00-03:00"
   }
 ]
