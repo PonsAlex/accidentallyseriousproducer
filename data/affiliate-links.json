@@ -2836,5 +2836,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-15T20:01:20.276Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-pb-excite-dream-fx-rack",
+    "productId": "pb-excite-dream-fx-rack",
+    "programId": "plugin-boutique",
+    "destinationUrl": "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17614-Dream-FX-Rack?a_aid=5241029371df1",
+    "fallbackUrl": "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17614-Dream-FX-Rack",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-16T00:00:00-03:00",
+    "allowFallback": true
   }
 ]
