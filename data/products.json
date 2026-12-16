@@ -2855,8 +2855,8 @@
     "category": "plugin",
     "description": "Oberheim OB-EZ",
     "status": "active",
-    "createdAt": "2026-12-15T13:10:18.681Z",
-    "updatedAt": "2026-12-15T13:10:18.681Z"
+    "createdAt": "2026-12-15T13:54:17.299Z",
+    "updatedAt": "2026-12-15T13:54:17.299Z"
   },
   {
     "id": "novonotes-snapclip-standard",
@@ -2892,6 +2892,18 @@
     "updatedAt": "2026-12-15T20:01:20.276Z"
   },
   {
+    "id": "pb-excite-dream-fx-rack",
+    "slug": "pb-excite-dream-fx-rack",
+    "programId": "plugin-boutique",
+    "name": "Dream FX Rack",
+    "category": "plugin",
+    "description": "Creative multi-effects rack with modular routing, modulation and third-party plugin hosting.",
+    "developer": "Excite Audio",
+    "status": "active",
+    "createdAt": "2026-12-16T00:00:00-03:00",
+    "updatedAt": "2026-12-16T00:00:00-03:00"
+  },
+  {
     "id": "u-he-tyrell-pro",
     "slug": "u-he-tyrell-pro",
     "programId": "u-he",
@@ -2899,8 +2911,8 @@
     "category": "plugin",
     "description": "Tyrell Pro",
     "status": "active",
-    "createdAt": "2026-12-16T23:20:21.984Z",
-    "updatedAt": "2026-12-16T23:20:21.984Z"
+    "createdAt": "2026-12-16T23:22:00.142Z",
+    "updatedAt": "2026-12-16T23:22:00.142Z"
   },
   {
     "id": "you-love-her-freebasser",
@@ -2910,7 +2922,7 @@
     "category": "plugin",
     "description": "FreeBasser",
     "status": "active",
-    "createdAt": "2026-12-16T23:20:22.110Z",
-    "updatedAt": "2026-12-16T23:20:22.110Z"
+    "createdAt": "2026-12-16T23:22:00.275Z",
+    "updatedAt": "2026-12-16T23:22:00.275Z"
   }
 ]
