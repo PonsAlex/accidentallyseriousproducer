@@ -92,6 +92,7 @@ For each item:
 1. **The link resolves.** The button goes where the card says it goes, and it lands on the product, not on a holding page. `tests/published-links.test.mjs` fails the build when a `/go/` identifier has no active link or programme behind it, but a link can exist and still point at the wrong page.
 2. **The price is the vendor's, today.** Free means free at checkout, and the currency is the one the vendor charges.
 3. **The deadline is the vendor's, or there is none.** A date read off a counter belongs to that product, not to the campaign around it. When the page does not say, the card says the offer has no stated end — it does not get an invented one.
+   **And the deadline is rarely only on the product page.** A campaign banner on the store's home page, a slider image, a "Free until" badge baked into the hero artwork — all of them carry dates the product page's text does not. GForce's OB-EZ read "$ 0.00 — One-time purchase" on its product page and "Free until January 12th" on the store banner above it; the permanent-free card came from reading only one of the two. Treat a product page alone as half the evidence: check the home page, the offers/sale page and the hero image, or ask for the print.
 4. **The picture is the vendor's own.** Saved whole and uncropped, with alt text that describes what the image actually shows.
 5. **The verdict is the editor's.** No assistant sets a Verdict or a Status.
 6. **The item is in the right month, in the right place.** Newest first; a time-sensitive item goes to the top.
