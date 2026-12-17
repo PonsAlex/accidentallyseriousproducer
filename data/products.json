@@ -2924,5 +2924,27 @@
     "status": "active",
     "createdAt": "2026-12-16T23:22:00.275Z",
     "updatedAt": "2026-12-16T23:22:00.275Z"
+  },
+  {
+    "id": "moonwave-fx-luxon",
+    "slug": "moonwave-fx-luxon",
+    "programId": "moonwave-fx",
+    "name": "Luxon",
+    "category": "plugin",
+    "description": "Luxon",
+    "status": "active",
+    "createdAt": "2026-12-17T11:52:51.205Z",
+    "updatedAt": "2026-12-17T11:52:51.205Z"
+  },
+  {
+    "id": "moonwave-fx-icewave",
+    "slug": "moonwave-fx-icewave",
+    "programId": "moonwave-fx",
+    "name": "ICEWAVE",
+    "category": "plugin",
+    "description": "ICEWAVE",
+    "status": "active",
+    "createdAt": "2026-12-17T11:52:51.332Z",
+    "updatedAt": "2026-12-17T11:52:51.332Z"
   }
 ]

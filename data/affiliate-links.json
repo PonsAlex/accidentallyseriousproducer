@@ -2869,5 +2869,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-16T23:22:00.275Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-moonwave-fx-luxon",
+    "productId": "moonwave-fx-luxon",
+    "programId": "moonwave-fx",
+    "destinationUrl": "https://vstalarm.com/product/luxon-multi-effect-module-by-moonwave-fx-limited-time-free/",
+    "fallbackUrl": "https://vstalarm.com/product/luxon-multi-effect-module-by-moonwave-fx-limited-time-free/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-17T11:52:51.205Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-moonwave-fx-icewave",
+    "productId": "moonwave-fx-icewave",
+    "programId": "moonwave-fx",
+    "destinationUrl": "https://pluginomat.com/product/icewave-by-moonwave-fx/",
+    "fallbackUrl": "https://pluginomat.com/product/icewave-by-moonwave-fx/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-17T11:52:51.332Z",
+    "allowFallback": true
   }
 ]
