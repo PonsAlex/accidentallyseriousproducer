@@ -2957,5 +2957,27 @@
     "status": "active",
     "createdAt": "2026-12-17T15:29:29.980Z",
     "updatedAt": "2026-12-17T15:29:29.980Z"
+  },
+  {
+    "id": "stokarski-studios-free-audio-plug-ins",
+    "slug": "stokarski-studios-free-audio-plug-ins",
+    "programId": "stokarski-studios",
+    "name": "Free Audio Plug-ins",
+    "category": "bundle",
+    "description": "Free Audio Plug-ins",
+    "status": "active",
+    "createdAt": "2026-12-17T23:39:39.585Z",
+    "updatedAt": "2026-12-17T23:39:39.585Z"
+  },
+  {
+    "id": "slominski-multimedia-gander",
+    "slug": "slominski-multimedia-gander",
+    "programId": "slominski-multimedia",
+    "name": "Gander",
+    "category": "other",
+    "description": "Gander",
+    "status": "active",
+    "createdAt": "2026-12-17T23:39:39.756Z",
+    "updatedAt": "2026-12-17T23:39:39.756Z"
   }
 ]

@@ -2902,5 +2902,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-17T15:29:29.980Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-stokarski-studios-free-audio-plug-ins",
+    "productId": "stokarski-studios-free-audio-plug-ins",
+    "programId": "stokarski-studios",
+    "destinationUrl": "https://www.stokarskistudios.com/",
+    "fallbackUrl": "https://www.stokarskistudios.com/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-17T23:39:39.585Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-slominski-multimedia-gander",
+    "productId": "slominski-multimedia-gander",
+    "programId": "slominski-multimedia",
+    "destinationUrl": "https://slominskimultimedia.itch.io/gander",
+    "fallbackUrl": "https://slominskimultimedia.itch.io/gander",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-17T23:39:39.756Z",
+    "allowFallback": true
   }
 ]
