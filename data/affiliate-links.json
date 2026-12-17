@@ -2891,5 +2891,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-17T11:52:51.332Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-mercurial-tones-blink",
+    "productId": "mercurial-tones-blink",
+    "programId": "mercurial-tones",
+    "destinationUrl": "https://shop.mercurialtones.com/products/blink",
+    "fallbackUrl": "https://shop.mercurialtones.com/products/blink",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-17T15:29:29.980Z",
+    "allowFallback": true
   }
 ]

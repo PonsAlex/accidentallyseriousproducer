@@ -2946,5 +2946,16 @@
     "status": "active",
     "createdAt": "2026-12-17T11:52:51.332Z",
     "updatedAt": "2026-12-17T11:52:51.332Z"
+  },
+  {
+    "id": "mercurial-tones-blink",
+    "slug": "mercurial-tones-blink",
+    "programId": "mercurial-tones",
+    "name": "BLINK",
+    "category": "plugin",
+    "description": "BLINK",
+    "status": "active",
+    "createdAt": "2026-12-17T15:29:29.980Z",
+    "updatedAt": "2026-12-17T15:29:29.980Z"
   }
 ]
