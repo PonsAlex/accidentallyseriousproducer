@@ -254,5 +254,13 @@
   "you-love-her-freebasser": {
     "alt": "FreeBasser: a bass oscillator with the four big controls above a 16-step pattern grid, with the arpeggiator and synth panels beneath",
     "credit": "You Love Her"
+  },
+  "moonwave-fx-luxon": {
+    "alt": "A dark panel tilted in space with nine illuminated dials — filter, shaper, saturator, chorus, delay, reverb, expander, detuner and gain LFO — under the name Luxon and above the Moonwave sign",
+    "credit": "Moonwave FX"
+  },
+  "moonwave-fx-icewave": {
+    "alt": "ICEWAVE on an icy blue panel: five columns for Fracture, Cryotone, Drifts, Icicles and Frost Haze, each with a mix dial and its own pair of controls",
+    "credit": "Moonwave FX"
   }
 }
