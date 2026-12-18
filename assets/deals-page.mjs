@@ -113,11 +113,13 @@ async function renderDealsPage() {
         continue;
       }
 
-      // Everything still on offer goes to the Deal Radar, not to a separate
-      // list. The radar is the page's editorial body: the deal is the verdict,
-      // so the card carries the price and the date instead of an opinion.
+      // The Deal Radar is curated: it shows what the editor wrote about (launches,
+      // good deals), not every live promotion. The rest of the active campaigns
+      // live in the partner feature articles, with their full lists.
       if (context.state === PROMOTION_STATES.ACTIVE) {
-        activeContexts.push(context);
+        if (curated) {
+          activeContexts.push(context);
+        }
         continue;
       }
 
