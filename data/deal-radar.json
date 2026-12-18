@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "promotionId": "promo-pb-dream-fx-rack-2026",
+      "title": "Excite Audio Dream FX Rack: Creative Chaos, Properly Organised",
+      "body": "A closer look at the 25-effect environment, its modulation architecture and the third-party plugin hosting that sets it apart.",
+      "image": {
+        "src": "/assets/dream-fx-rack.png",
+        "alt": "Excite Audio Dream FX Rack interface showing its reverb, filter and delay modules",
+        "credit": "Excite Audio"
+      },
+      "link": {
+        "href": "/articles/excite-audio-dream-fx-rack-review.html",
+        "label": "Read the review"
+      },
+      "addedAt": "2026-12-16"
+    }
+  ]
+}

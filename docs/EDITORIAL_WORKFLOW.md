@@ -127,6 +127,8 @@ Use the supplier's own materials as the factual source for product details and o
 
 Verify the destination URL and affiliate relationship. Keep the required disclosure visible near eligible links. If a screenshot contains a material fact that is not available in text, cite it in the editorial notes and ask the editor to reconfirm it if the image is ambiguous.
 
+**The deals page is a Deal Radar.** Partner cards sit at the top, then the Deal Radar, then the expired list. The Deal Radar cards use the monthly radar's card shape but carry **no Verdict**: a deal is the deal, and the price and the date are the argument. A promotion named in `data/deal-radar.json` gets its editorial title, sentence and picture and moves out of the partner shelf, so it never appears twice on the page; every other active promotion follows as a card of the same shape. When a card is not in `data/deal-radar.json`, its sentence is the supplier's headline — never a description ASP wrote for it.
+
 ### Tutorials and practical articles
 
 Prefer a focused problem and a reproducible outcome. Distinguish steps personally tested by the editor from steps summarized from official documentation. Do not claim that a workflow was tested if it was not.

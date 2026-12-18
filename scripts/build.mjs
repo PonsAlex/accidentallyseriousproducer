@@ -52,7 +52,8 @@ const publicDataFiles = [
   "affiliate-programs.json",
   "affiliate-links.json",
   "products.json",
-  "promotions.json"
+  "promotions.json",
+  "deal-radar.json"
 ];
 
 async function main() {

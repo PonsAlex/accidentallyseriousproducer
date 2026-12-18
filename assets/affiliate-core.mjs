@@ -539,6 +539,103 @@ export function renderAffiliateOffer({
   `.trim();
 }
 
+  /**
+   * The Deal Radar card: the same editorial card the monthly radar uses, minus the
+   * verdict. A deal is the deal — what the reader needs is the price, the date and
+   * one sentence saying what it is, not another opinion. Curated entries (title,
+   * sentence, picture, link) live in data/deal-radar.json, keyed by promotion id.
+   */
+function dealRadarDate(value, dateOnly) {
+    const parsed = parseIsoDateTime(value);
+    if (!parsed) {
+      return null;
+    }
+    try {
+      return new Intl.DateTimeFormat("en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        ...(dateOnly ? {} : { hour: "2-digit", minute: "2-digit" })
+      }).format(parsed);
+    } catch {
+      return null;
+    }
+  }
+
+function offerCardTitle({ promotion, product, program }) {
+    const productName = product?.name ?? "Unidentified product";
+    const developer =
+      typeof product?.developer === "string" && product.developer.trim() !== ""
+        ? product.developer
+        : null;
+    const comparable = (value) => String(value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+    const programme = typeof program?.name === "string" ? program.name : null;
+    const insidePartnerShelf = promotion?.placement === "partner-shelf";
+    const shopIsMaker = developer !== null && comparable(programme) === comparable(developer);
+
+    let title = productName;
+    if (developer !== null && !shopIsMaker) {
+      title =
+        comparable(developer) === comparable(productName)
+          ? developer
+          : `${developer} ${productName}`;
+    } else if (developer !== null && shopIsMaker && !insidePartnerShelf) {
+      title = `${developer}${/[sS]$/.test(developer) ? "'" : "'s"} ${productName}`;
+    }
+    return title;
+  }
+
+export function renderDealRadarCard({
+    promotion,
+    product,
+    affiliateLink,
+    program = null,
+    state,
+    editorial = null
+  }) {
+    if (!promotion || state !== PROMOTION_STATES.ACTIVE) {
+      return "";
+    }
+
+    const title = editorial?.title ?? offerCardTitle({ promotion, product, program });
+    const body = editorial?.body ?? promotion.headline ?? "";
+    const image = editorial?.image ?? null;
+    const pricing = renderActivePricing(promotion);
+    const endsLabel = dealRadarDate(
+      promotion.endsAt,
+      promotion.datePrecision === "calendar-day"
+    );
+    const link = editorial?.link;
+    const readMore =
+      link?.href
+        ? `<a class="text-link" href="${escapeHtml(link.href)}">${escapeHtml(
+            link.label ?? "Read more"
+          )} →</a>`
+        : "";
+
+    return `
+      <section class="product-review deal-radar-card" data-promotion-state="${state}">
+        ${
+          image
+            ? `<figure class="product-figure">
+          <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt ?? title)}" loading="lazy" decoding="async">
+          ${image.credit ? `<figcaption>${escapeHtml(image.credit)}</figcaption>` : ""}
+        </figure>`
+            : ""
+        }
+        <div class="status-badge">Deal</div>
+        <h2>${escapeHtml(title)}</h2>
+        ${body ? `<p>${escapeHtml(body)}</p>` : ""}
+        ${pricing}
+        ${endsLabel ? `<p class="offer-window">Ends ${escapeHtml(endsLabel)}</p>` : ""}
+        ${readMore}
+        <div class="offer-action">
+          ${renderOfferAction({ state, link: affiliateLink, product })}
+        </div>
+      </section>
+    `.trim();
+  }
+
 export function buildAffiliateContext(
   promotion,
   data,
