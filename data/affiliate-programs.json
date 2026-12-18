@@ -671,7 +671,7 @@
   {
     "id": "13x-audio",
     "name": "13x Audio",
-    "homepage": "https://13x.audio/meltdown",
+    "homepage": "https://13x.audio/academy",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -791,7 +791,7 @@
   {
     "id": "mrmoustache",
     "name": "MrMoustache",
-    "homepage": "https://mrmoustache.es/en/mrwarmer",
+    "homepage": "https://mrmoustache.es/en/mrscope",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1368,6 +1368,22 @@
     "id": "slominski-multimedia",
     "name": "Slominski Multimedia",
     "homepage": "https://slominskimultimedia.itch.io/gander",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "bovo",
+    "name": "Bovo",
+    "homepage": "https://bovo.ai/instruments/woodwinds-suite",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "school-of-synthesis",
+    "name": "School of Synthesis",
+    "homepage": "https://online.schoolofsynthesis.com/scaler-3-course-page-",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

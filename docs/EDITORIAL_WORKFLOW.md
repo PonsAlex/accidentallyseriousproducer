@@ -95,7 +95,7 @@ For each item:
    **And the deadline is rarely only on the product page.** A campaign banner on the store's home page, a slider image, a "Free until" badge baked into the hero artwork — all of them carry dates the product page's text does not. GForce's OB-EZ read "$ 0.00 — One-time purchase" on its product page and "Free until January 12th" on the store banner above it; the permanent-free card came from reading only one of the two. Treat a product page alone as half the evidence: check the home page, the offers/sale page and the hero image, or ask for the print.
 4. **The picture is the vendor's own.** Saved whole and uncropped, with alt text that describes what the image actually shows.
 5. **The verdict is the editor's.** No assistant sets a Verdict or a Status.
-6. **The item is in the right month, in the right place.** Newest first; a time-sensitive item goes to the top.
+6. **The item is in the right month, in the right place.** Inside a cut, the editor's priority is the order — highest first, so the item the editor marked "very high" leads the page. Newest first governs the month; priority governs a day's batch. A time-sensitive item goes to the top.
 7. **The counts agree.** Sections, figures and resolving links match the number of items the post claims to contain; a figure count below the section count means a missing or misnamed image file.
 
 Two of those seven are checked by the test suite. The other five are the reason a person reads the post before it is merged.

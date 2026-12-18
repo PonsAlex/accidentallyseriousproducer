@@ -2924,5 +2924,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-17T23:39:39.756Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-mrmoustache-mr-scope",
+    "productId": "mrmoustache-mr-scope",
+    "programId": "mrmoustache",
+    "destinationUrl": "https://mrmoustache.es/en/mrscope",
+    "fallbackUrl": "https://mrmoustache.es/en/mrscope",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-18T18:54:05.833Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-bovo-woodwinds-suite",
+    "productId": "bovo-woodwinds-suite",
+    "programId": "bovo",
+    "destinationUrl": "https://bovo.ai/instruments/woodwinds-suite",
+    "fallbackUrl": "https://bovo.ai/instruments/woodwinds-suite",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-18T18:54:05.970Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-13x-audio-13x-academy",
+    "productId": "13x-audio-13x-academy",
+    "programId": "13x-audio",
+    "destinationUrl": "https://13x.audio/academy",
+    "fallbackUrl": "https://13x.audio/academy",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-18T18:54:06.103Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-school-of-synthesis-scaler-3-official-course",
+    "productId": "school-of-synthesis-scaler-3-official-course",
+    "programId": "school-of-synthesis",
+    "destinationUrl": "https://online.schoolofsynthesis.com/scaler-3-course-page-",
+    "fallbackUrl": "https://online.schoolofsynthesis.com/scaler-3-course-page-",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-18T18:54:06.320Z",
+    "allowFallback": true
   }
 ]

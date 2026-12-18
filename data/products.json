@@ -2979,5 +2979,49 @@
     "status": "active",
     "createdAt": "2026-12-17T23:39:39.756Z",
     "updatedAt": "2026-12-17T23:39:39.756Z"
+  },
+  {
+    "id": "mrmoustache-mr-scope",
+    "slug": "mrmoustache-mr-scope",
+    "programId": "mrmoustache",
+    "name": "Mr.Scope",
+    "category": "other",
+    "description": "Mr.Scope",
+    "status": "active",
+    "createdAt": "2026-12-18T18:54:05.833Z",
+    "updatedAt": "2026-12-18T18:54:05.833Z"
+  },
+  {
+    "id": "bovo-woodwinds-suite",
+    "slug": "bovo-woodwinds-suite",
+    "programId": "bovo",
+    "name": "Woodwinds Suite",
+    "category": "bundle",
+    "description": "Woodwinds Suite",
+    "status": "active",
+    "createdAt": "2026-12-18T18:54:05.970Z",
+    "updatedAt": "2026-12-18T18:54:05.970Z"
+  },
+  {
+    "id": "13x-audio-13x-academy",
+    "slug": "13x-audio-13x-academy",
+    "programId": "13x-audio",
+    "name": "13x Academy",
+    "category": "course",
+    "description": "13x Academy",
+    "status": "active",
+    "createdAt": "2026-12-18T18:54:06.103Z",
+    "updatedAt": "2026-12-18T18:54:06.103Z"
+  },
+  {
+    "id": "school-of-synthesis-scaler-3-official-course",
+    "slug": "school-of-synthesis-scaler-3-official-course",
+    "programId": "school-of-synthesis",
+    "name": "Scaler 3 Official Course",
+    "category": "course",
+    "description": "Scaler 3 Official Course",
+    "status": "active",
+    "createdAt": "2026-12-18T18:54:06.320Z",
+    "updatedAt": "2026-12-18T18:54:06.320Z"
   }
 ]
