@@ -1355,5 +1355,21 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "stokarski-studios",
+    "name": "Stokarski Studios",
+    "homepage": "https://www.stokarskistudios.com/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "slominski-multimedia",
+    "name": "Slominski Multimedia",
+    "homepage": "https://slominskimultimedia.itch.io/gander",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]

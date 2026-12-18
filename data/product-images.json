@@ -266,5 +266,13 @@
   "mercurial-tones-blink": {
     "alt": "Blink: a piano-roll with three colour lanes — vocals in purple, music in yellow, bass in green — with the audio waveform below and a list of parts with MIDI buttons on the right",
     "credit": "Mercurial Tones"
+  },
+  "stokarski-studios-plugins": {
+    "alt": "The Stokarski Studios site header over a mixing console photograph: studio plug-ins, completely free, VST3 and AU for macOS",
+    "credit": "Stokarski Studios"
+  },
+  "slominski-gander": {
+    "alt": "Gander: four synth columns of controls — oscillator type, envelope, MIDI tools, filter and effects — above the GANDER logo",
+    "credit": "Slominski Multimedia"
   }
 }

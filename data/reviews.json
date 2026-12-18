@@ -2280,6 +2280,30 @@
       "endsAtDate": "2027-01-15",
       "href": "/go/link-moonwave-fx-luxon",
       "updatedAt": "2026-12-17"
+    },
+    {
+      "recordId": "slominski-gander",
+      "blockId": "product-review-slominski-gander",
+      "publishedAt": "2026-12-17",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Slominski Multimedia - Gander",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-slominski-multimedia-gander",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "recordId": "stokarski-studios-plugins",
+      "blockId": "product-review-stokarski-studios-plugins",
+      "publishedAt": "2026-12-17",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Stokarski Studios - Free Audio Plug-ins",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-stokarski-studios-free-audio-plug-ins",
+      "updatedAt": "2026-12-17"
     }
   ]
 }
