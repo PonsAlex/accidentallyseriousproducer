@@ -274,5 +274,21 @@
   "slominski-gander": {
     "alt": "Gander: four synth columns of controls — oscillator type, envelope, MIDI tools, filter and effects — above the GANDER logo",
     "credit": "Slominski Multimedia"
+  },
+  "mrmoustache-mrscope": {
+    "alt": "Mr.Scope showing a frequency response view: two measured curves in green and red with phase dashed lines, an A and B slot along the bottom and the MrSpectrum and MrWarmer plugins being compared",
+    "credit": "MrMoustache"
+  },
+  "bovo-woodwinds-suite": {
+    "alt": "Four woodwind instruments side by side on a white background: flute, oboe, clarinet and bassoon",
+    "credit": "Bovo"
+  },
+  "13x-academy": {
+    "alt": "13x Academy's landing text: Learn music production like a game, with a line explaining it is like a language app for mixing, in the browser, free",
+    "credit": "13x Audio"
+  },
+  "school-of-synthesis-scaler-3-course": {
+    "alt": "The Official Scaler 3 Course cover: the Scaler 3 logo on blue with a laptop showing the chord wheel and a tablet showing the arrangement view",
+    "credit": "School of Synthesis"
   }
 }
