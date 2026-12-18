@@ -47,6 +47,27 @@ export function loadAffiliateData({ refresh = false } = {}) {
  * fetch. A missing file means no pictures, not a broken page: the deals shelf must
  * render exactly as it did before images existed.
  */
+/**
+ * The Deal Radar is editorial: a short list of deals with their own title, sentence
+ * and picture, keyed by promotion id. A missing file means no entries, not a broken
+ * page.
+ */
+let dealRadarPromise;
+
+export function loadDealRadar({ refresh = false } = {}) {
+  if (!dealRadarPromise || refresh) {
+    dealRadarPromise = fetch("/data/deal-radar.json", {
+      headers: { Accept: "application/json" },
+      cache: "no-cache",
+      credentials: "same-origin"
+    })
+      .then((response) => (response.ok ? response.json() : { entries: [] }))
+      .then((value) => (Array.isArray(value?.entries) ? value : { entries: [] }))
+      .catch(() => ({ entries: [] }));
+  }
+  return dealRadarPromise;
+}
+
 let imagesPromise;
 
 export function loadProductImages({ refresh = false } = {}) {

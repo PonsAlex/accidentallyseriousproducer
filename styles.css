@@ -1211,6 +1211,30 @@ affiliate-offer {
   border-top: 1px solid var(--line);
 }
 
+/* The Deal Radar uses the monthly radar's card, minus the verdict: the price and
+   the date are the argument. Same hairline, same padding, so the two pages read
+   as one publication. */
+.deal-radar-list {
+  border-top: 1px solid var(--line);
+}
+
+.deal-radar-card {
+  padding-block: clamp(1.6rem, 4vw, 2.6rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.deal-radar-card:last-child {
+  border-bottom: 0;
+}
+
+.deal-radar-card .product-figure {
+  max-width: 720px;
+}
+
+.deal-radar-card .offer-action {
+  margin-top: 1.2rem;
+}
+
 .affiliate-offer {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
