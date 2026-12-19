@@ -2968,5 +2968,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-18T18:54:06.320Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-rast-sound-mad-filter-2",
+    "productId": "rast-sound-mad-filter-2",
+    "programId": "rast-sound",
+    "destinationUrl": "https://rastsound.com/downloads/mad-filter/",
+    "fallbackUrl": "https://rastsound.com/downloads/mad-filter/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-19T14:32:16.165Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-cubic-audio-essentials-fx-collection",
+    "productId": "cubic-audio-essentials-fx-collection",
+    "programId": "cubic-audio",
+    "destinationUrl": "https://cubicaud.io/products/cubic-audio-essentials/",
+    "fallbackUrl": "https://cubicaud.io/products/cubic-audio-essentials/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-19T14:32:16.312Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-ik-multimedia-lo-fi-punch",
+    "productId": "ik-multimedia-lo-fi-punch",
+    "programId": "ik-multimedia",
+    "destinationUrl": "https://ikmultimedia.com/en-us",
+    "fallbackUrl": "https://ikmultimedia.com/en-us",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-19T14:32:16.459Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-soniccouture-hammersmith-free",
+    "productId": "soniccouture-hammersmith-free",
+    "programId": "soniccouture",
+    "destinationUrl": "https://www.soniccouture.com/en/products/p322-hammersmith-free/",
+    "fallbackUrl": "https://www.soniccouture.com/en/products/p322-hammersmith-free/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-19T14:32:16.626Z",
+    "allowFallback": true
   }
 ]
