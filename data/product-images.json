@@ -290,5 +290,21 @@
   "school-of-synthesis-scaler-3-course": {
     "alt": "The Official Scaler 3 Course cover: the Scaler 3 logo on blue with a laptop showing the chord wheel and a tablet showing the arrangement view",
     "credit": "School of Synthesis"
+  },
+  "rast-sound-mad-filter-2": {
+    "alt": "Mad Filter 2: cutoff, resonance, type and drive dials above five modulation modes — Flow, Step, Drift, React and Build — beside a large filter curve display",
+    "credit": "Rast Sound"
+  },
+  "cubic-audio-essentials": {
+    "alt": "Three Cubic Audio Essentials plugins side by side on a dark background: the Celestial Echoes reverb, the Chrono Echo delay and the Prospect EQ, captioned eleven effects one free collection",
+    "credit": "Cubic Audio"
+  },
+  "ik-multimedia-lo-fi-punch": {
+    "alt": "The LO-FI Punch panel: input and output meters, filter, drive, width and compression controls, a row of noise, wow, flutter and pitch switches, and a dry/wet blend",
+    "credit": "IK Multimedia"
+  },
+  "soniccouture-hammersmith-free": {
+    "alt": "Three Kontakt instruments side by side: Velvet Room, Hammersmith Free showing a grand piano in a hall with three microphone channels, and Hammersmith Pro's space panel",
+    "credit": "Soniccouture"
   }
 }

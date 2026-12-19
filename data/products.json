@@ -3023,5 +3023,49 @@
     "status": "active",
     "createdAt": "2026-12-18T18:54:06.320Z",
     "updatedAt": "2026-12-18T18:54:06.320Z"
+  },
+  {
+    "id": "rast-sound-mad-filter-2",
+    "slug": "rast-sound-mad-filter-2",
+    "programId": "rast-sound",
+    "name": "Mad Filter 2",
+    "category": "plugin",
+    "description": "Mad Filter 2",
+    "status": "active",
+    "createdAt": "2026-12-19T14:32:16.165Z",
+    "updatedAt": "2026-12-19T14:32:16.165Z"
+  },
+  {
+    "id": "cubic-audio-essentials-fx-collection",
+    "slug": "cubic-audio-essentials-fx-collection",
+    "programId": "cubic-audio",
+    "name": "Essentials FX Collection",
+    "category": "bundle",
+    "description": "Essentials FX Collection",
+    "status": "active",
+    "createdAt": "2026-12-19T14:32:16.312Z",
+    "updatedAt": "2026-12-19T14:32:16.312Z"
+  },
+  {
+    "id": "ik-multimedia-lo-fi-punch",
+    "slug": "ik-multimedia-lo-fi-punch",
+    "programId": "ik-multimedia",
+    "name": "LO-FI Punch",
+    "category": "plugin",
+    "description": "LO-FI Punch",
+    "status": "active",
+    "createdAt": "2026-12-19T14:32:16.459Z",
+    "updatedAt": "2026-12-19T14:32:16.459Z"
+  },
+  {
+    "id": "soniccouture-hammersmith-free",
+    "slug": "soniccouture-hammersmith-free",
+    "programId": "soniccouture",
+    "name": "Hammersmith Free",
+    "category": "other",
+    "description": "Hammersmith Free",
+    "status": "active",
+    "createdAt": "2026-12-19T14:32:16.626Z",
+    "updatedAt": "2026-12-19T14:32:16.626Z"
   }
 ]

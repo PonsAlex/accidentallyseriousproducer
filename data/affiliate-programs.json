@@ -639,7 +639,7 @@
   {
     "id": "ik-multimedia",
     "name": "IK Multimedia",
-    "homepage": "https://ikmultimedia.com/en-us/blogs/news/tonex-parametric-tone-model-technology-now-available",
+    "homepage": "https://ikmultimedia.com/en-us",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1384,6 +1384,30 @@
     "id": "school-of-synthesis",
     "name": "School of Synthesis",
     "homepage": "https://online.schoolofsynthesis.com/scaler-3-course-page-",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "rast-sound",
+    "name": "Rast Sound",
+    "homepage": "https://rastsound.com/downloads/mad-filter/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "cubic-audio",
+    "name": "Cubic Audio",
+    "homepage": "https://cubicaud.io/products/cubic-audio-essentials/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "soniccouture",
+    "name": "Soniccouture",
+    "homepage": "https://www.soniccouture.com/en/products/p322-hammersmith-free/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
