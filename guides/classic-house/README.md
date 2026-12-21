@@ -1,6 +1,6 @@
 # Classic House — Production Playbook
 
-Design proof for the rebuilt Classic House guide (December 2026). Fourteen A4 pages in
+Production Playbook (final edition, December 2026). Fourteen A4 pages in
 the new `ASP | Production Playbook` identity:
 
 - cover — the Playlist, 28 instrument tracks
@@ -47,15 +47,15 @@ from the template README.
 
 Captures pending: none. `capture-brief.md` holds the original shot list.
 
-## Rebuild the proof
+## Rebuild the playbook
 
-Print `design-proof.html` from Chromium or Edge with A4, margins none and background
+Print `production-playbook.html` from Chromium or Edge with A4, margins none and background
 graphics on — or from the command line:
 
 ```bash
 msedge --headless --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf="guides/classic-house/design-proof.pdf" \
-  "file:///<absolute-path-to>/guides/classic-house/design-proof.html"
+  --print-to-pdf="guides/classic-house/production-playbook.pdf" \
+  "file:///<absolute-path-to>/guides/classic-house/production-playbook.html"
 ```
 
 The HTML is the source: A4 portrait, 210 × 297 mm, dark theme, Inter / IBM Plex Mono
@@ -86,9 +86,9 @@ Checked against `Classic House - 124 BPM#0.flp` saved by **FL Studio 26.2.2**:
 - The cover now says **28 instrument tracks** (the template also has 23 automation rows).
 - 08 explains the clock: the display is **M:S:CS** — minutes, seconds, centiseconds;
   7:13:54 = 7 min 13.54 s ≈ 7:14.
-- Proof marks (running heads, cover note) carry the `proof-mark` class. Set
-  `<html data-edition="final">` to drop them for the final edition; the proof stays
-  `data-edition="proof"`.
+- The edition is final: `<html data-edition="final">` hides the proof marks
+  (running heads, cover note). The proof variant is one attribute away
+  (`data-edition="proof"`).
 
 ## Sync before publishing
 
@@ -117,3 +117,16 @@ Drop 1B**, 18 in Drop 1A and 19 in Drop 2 (automation: 6 / 4 / 4). The old sente
 ("every row is at work" → the block sentence) and its alt text says "most instrument
 rows". The map still puts 100% at Drop 1B and Drop 2: decide whether that scale is
 about more than the number of rows, or whether the map is re-read.
+
+
+## The package (21/12)
+
+`downloads/classic-house-template.zip` — 2,201,327 bytes (2.1 MB), three files at the root; the editor’s `guides/classic-house/Classic House - 124 BPM#0.zip` is the same archive:
+
+- `Classic House - 124 BPM#0.flp` — the revised FL Studio 26.2.2 project (301,182 bytes;
+  identical to the file in MyTemplates).
+- `production-playbook.pdf` — the final edition (14 pages).
+- `README.txt` — source: `guides/classic-house/zip-readme.txt` (NOT the internal `README.md`).
+
+The download is live again on the guide page (`/downloads/classic-house-template.zip`);
+the security note now only states the FL Studio 2026.2+ requirement.
