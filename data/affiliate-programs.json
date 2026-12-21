@@ -271,7 +271,7 @@
   {
     "id": "riverflux-audio",
     "name": "RiverFlux Audio",
-    "homepage": "https://riverfluxaudio.gumroad.com/l/Relic",
+    "homepage": "https://shop.riverfluxaudio.com/l/magnetic-matter",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -671,7 +671,7 @@
   {
     "id": "13x-audio",
     "name": "13x Audio",
-    "homepage": "https://13x.audio/academy",
+    "homepage": "https://13x.audio/products/heatwave-mb",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1408,6 +1408,14 @@
     "id": "soniccouture",
     "name": "Soniccouture",
     "homepage": "https://www.soniccouture.com/en/products/p322-hammersmith-free/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "bleass",
+    "name": "BLEASS",
+    "homepage": "https://www.bleass.com/spectral-gate/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

@@ -310,5 +310,17 @@
   "waves-curves-equator": {
     "alt": "The Curves Equator interface: a cyan suppression curve cutting several notches out of a grey spectrum above an orange tilt line, with Shape and Tilt dials, a large central control, and a crossover dial at the right edge",
     "credit": "Waves Audio"
+  },
+  "bleass-spectral-gate": {
+    "alt": "The BLEASS Spectral Gate window: a cyan spectrum histogram inside the frequency display with Threshold at −70 dB in Manual mode, Tilt Slope and Sharpness 100% dials, Attack 1.0 s and Release 400 ms, Global and Mid Side buttons, Energy Compensation and Delta buttons, and Source set to Main.",
+    "credit": "BLEASS"
+  },
+  "13x-audio-heatwave-mb": {
+    "alt": "The HEATWAVE MB interface: four coloured bands over the spectrum — Tape −0.5 dB, Tube +1.2 dB, Transistor −0.1 dB and Soft Clip 0 dB — with the selected band 210–620 Hz above a gain reduction meter showing 2.1 dB of gain lift, compression threshold −22 dB, ratio 4:1, drive +7 dB Tube, tone 12% and mix 70%.",
+    "credit": "13x Audio"
+  },
+  "riverflux-audio-magnetic-matter": {
+    "alt": "RiverFlux Audio's Magnetic Matter artwork: the interface over a dark background with a glowing gold magnetic field in the centre, prints 1× 2× 4× 8×, mix 75%, and knobs Field, Structure, Coercivity, Coupling, Capacity and Remanence — 'Saturation that remembers. Yours free. Free version 0.4.0'.",
+    "credit": "RiverFlux Audio"
   }
 }

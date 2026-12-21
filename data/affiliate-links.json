@@ -3023,5 +3023,38 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-21T15:44:30.628Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-bleass-spectral-gate",
+    "productId": "bleass-spectral-gate",
+    "programId": "bleass",
+    "destinationUrl": "https://www.bleass.com/spectral-gate/",
+    "fallbackUrl": "https://www.bleass.com/spectral-gate/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-21T21:53:45.718Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-13x-audio-heatwave-mb",
+    "productId": "13x-audio-heatwave-mb",
+    "programId": "13x-audio",
+    "destinationUrl": "https://13x.audio/products/heatwave-mb",
+    "fallbackUrl": "https://13x.audio/products/heatwave-mb",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-21T21:53:45.875Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-riverflux-audio-magnetic-matter",
+    "productId": "riverflux-audio-magnetic-matter",
+    "programId": "riverflux-audio",
+    "destinationUrl": "https://shop.riverfluxaudio.com/l/magnetic-matter",
+    "fallbackUrl": "https://shop.riverfluxaudio.com/l/magnetic-matter",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-21T21:53:46.050Z",
+    "allowFallback": true
   }
 ]
