@@ -118,7 +118,6 @@ Drop 1B**, 18 in Drop 1A and 19 in Drop 2 (automation: 6 / 4 / 4). The old sente
 rows". The map still puts 100% at Drop 1B and Drop 2: decide whether that scale is
 about more than the number of rows, or whether the map is re-read.
 
-
 ## The package (21/12)
 
 `downloads/classic-house-template.zip` — 2,201,327 bytes (2.1 MB), three files at the root; the editor’s `guides/classic-house/Classic House - 124 BPM#0.zip` is the same archive:
@@ -130,3 +129,11 @@ about more than the number of rows, or whether the map is re-read.
 
 The download is live again on the guide page (`/downloads/classic-house-template.zip`);
 the security note now only states the FL Studio 2026.2+ requirement.
+
+## Workflow block — draft (21/12)
+
+- `drafts/07-production-workflow.md` — the five stages: Arrange → Groove → Automate
+  → Balance → Validate, with an exit condition per stage; the named states table
+  (`INTRO VARIATION` 17–32 … `OUTRO` 209–224) read from the FLP; 23 automation rows.
+
+Next: 08 Final Validation (draft).
