@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-edition="proof">
 <head>
 <meta charset="utf-8">
 <title>ASP | Production Playbook — Classic House 124 BPM (design proof)</title>
@@ -125,16 +125,16 @@
     font-family: var(--mono); font-size: 7pt; letter-spacing: 0.24em; color: var(--muted); text-transform: uppercase;
   }
   .cover-top .ed { font-family: var(--mono); font-size: 6.6pt; letter-spacing: 0.16em; color: var(--dim); text-transform: uppercase; }
-  .cover-mid { margin-top: 34mm; }
+  .cover-mid { margin-top: 9mm; }
   .cover-kicker {
     font-family: var(--mono); font-size: 7.6pt; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent);
     margin: 0 0 5mm;
   }
-  .cover h1 { font-size: 58pt; line-height: 0.97; margin: 0; letter-spacing: -0.035em; }
+  .cover h1 { font-size: 50pt; line-height: 0.97; margin: 0; letter-spacing: -0.035em; }
   .cover h1 .thin { font-weight: 300; color: #b9b5ad; }
   .cover .sub { margin: 6mm 0 0; font-size: 11.5pt; line-height: 1.5; color: #cfcbc3; max-width: 128mm; }
   .cover .sub b { color: var(--ink); }
-  .cover .rule { height: 0.5pt; background: var(--line-strong); margin: 9mm 0 6mm; }
+  .cover .rule { height: 0.5pt; background: var(--line-strong); margin: 5mm 0 4mm; }
   .cover .meta {
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 5mm;
     font-family: var(--mono); font-size: 7pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim);
@@ -151,6 +151,123 @@
     font-family: var(--mono); font-size: 6.4pt; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
     border: 0.5pt dashed rgba(255,122,0,.55); border-radius: 20px; padding: 1.4mm 3.2mm;
   }
+
+
+  .cover-figure { margin: auto 0 0; }
+  .cover-figure img {
+    display: block; width: 100%; height: auto;
+    border: 0.4pt solid var(--line); border-radius: 2.4mm;
+  }
+  .cover-figure figcaption {
+    margin-top: 2mm;
+    font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .plate { margin: 3mm 0 0; }
+  .plate img {
+    display: block; width: 160mm; height: auto; margin: 0 auto;
+    border: 0.4pt solid var(--line); border-radius: 1.6mm;
+  }
+  .plate figcaption {
+    margin-top: 2.4mm; font-size: 8pt; line-height: 1.45; color: var(--muted);
+    max-width: 160mm; margin-left: auto; margin-right: auto;
+  }
+  .plate-kicker {
+    margin: 7mm 0 2mm; font-family: var(--mono); font-size: 7pt; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--accent);
+  }
+
+
+  .rack-row { display: flex; gap: 8mm; margin-top: 5mm; align-items: flex-start; }
+  .rack-fig { margin: 0; width: 78mm; flex: none; }
+  .rack-fig img {
+    display: block; width: 100%; height: auto;
+    border: 0.4pt solid var(--line); border-radius: 2mm;
+  }
+  .rack-fig figcaption {
+    margin-top: 1.8mm;
+    font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .rack-side { flex: 1; padding-top: 1mm; }
+  .rack-side h2 { font-size: 15pt; letter-spacing: -0.015em; margin: 0 0 3mm; }
+  .rack-side p { font-size: 9.4pt; line-height: 1.55; color: #cfcbc3; margin: 0 0 3mm; }
+  .rack-side p b { color: var(--ink); }
+  .rack-key { margin: 4mm 0 0; padding: 0; list-style: none; border-top: 0.4pt solid var(--line); }
+  .rack-key li { display: flex; gap: 2.5mm; align-items: baseline; padding: 1.6mm 0; border-bottom: 0.4pt solid var(--line); font-size: 8.4pt; color: #e3dfd7; }
+  .rack-key li i { display: inline-block; width: 2.6mm; height: 2.6mm; border-radius: 1px; font-style: normal; flex: none; }
+
+
+  .inset-fig { margin: 4mm 0 0; width: 60mm; }
+  .inset-fig img {
+    display: block; width: 100%; height: auto;
+    border: 0.4pt solid var(--line); border-radius: 2mm;
+  }
+  .inset-fig figcaption {
+    margin-top: 1.5mm; font-family: var(--mono); font-size: 6pt; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .pp-fig { margin: 0; width: 70mm; flex: none; }
+  .pp-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 2mm; }
+  .pp-fig figcaption {
+    margin-top: 1.8mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .mixer-fig { margin: 4mm 0 0; }
+  .mixer-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .mixer-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .zoom-fig { margin: 4mm 0 0; width: 96mm; }
+  .zoom-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .zoom-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+
+
+  .auto-fig { margin: 6mm 0 0; }
+  .auto-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .auto-fig figcaption {
+    margin-top: 1.8mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .auto-read { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 6mm; }
+  .auto-read div { border-top: 0.6pt solid var(--line-strong); padding-top: 2.4mm; }
+  .auto-read span {
+    display: block; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 1.6mm;
+  }
+  .auto-read b { font-size: 12.5pt; letter-spacing: -0.015em; font-weight: 700; }
+
+
+  .trans-fig { margin: 5mm 0 0; }
+  .trans-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .trans-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; margin-top: 5mm; }
+  .check-item {
+    display: flex; gap: 2.5mm; align-items: baseline;
+    padding: 1.9mm 0; border-bottom: 0.4pt solid var(--line);
+    font-size: 8.5pt; line-height: 1.4; color: #e3dfd7;
+  }
+  .check-item i { display: inline-block; width: 2.7mm; height: 2.7mm; border: 0.7pt solid var(--accent); flex: none; }
+  .check-item b { color: var(--ink); }
+
+
+  .sec-fig { margin: 4mm 0 0; }
+  .sec-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .sec-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+
+
+  /* proof marks are dropped in the final edition: set data-edition="final" on <html> */
+  html[data-edition="final"] .proof-mark { display: none; }
 
   /* ---------- placeholder figure ---------- */
   .ph {
@@ -265,18 +382,17 @@
     <div class="meta">
       <div><b>224</b> bars</div>
       <div><b>124</b> BPM</div>
-      <div><b>28</b> tracks</div>
+      <div><b>28</b> instrument tracks</div>
       <div><b>10</b> sections</div>
     </div>
 
-    <div class="ph hero">
-      <span class="ph-tag">Placeholder · not a capture</span>
-      <span class="ph-title">Hero — Playlist, 224 bars</span>
-      <span class="ph-note">Full-width FL Studio Playlist with the ten colour markers, next to the title block.</span>
-    </div>
+    <figure class="cover-figure">
+      <img src="captures/playlist-instruments.png" alt="FL Studio Playlist of the Classic House template: 28 instrument tracks from Kick 4OTF to Vocal Sample, ten sections across 224 bars">
+      <figcaption>FL Studio 26.2.2 · Playlist, 28 instrument tracks · 224 bars</figcaption>
+    </figure>
 
     <div class="cover-foot">
-      <span>Design proof — placeholder captures only</span>
+      <span class="proof-mark">Design proof · first capture in place · FL Studio 26.2.2</span>
       <span>accidentallyseriousproducer.com</span>
     </div>
   </div>
@@ -286,7 +402,7 @@
 <section class="page">
   <div class="run">
     <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
-    <span>Classic House · 124 BPM · design proof</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
   </div>
 
   <div class="chapter">
@@ -304,12 +420,6 @@
     <div class="stat"><b>124</b><span>BPM · 4/4</span></div>
     <div class="stat"><b>28</b><span>instrument tracks</span></div>
     <div class="stat"><b>23</b><span>automation rows</span></div>
-  </div>
-
-  <div class="ph wide" style="height: 50mm; margin-top: 5mm;">
-    <span class="ph-tag">Placeholder · not a capture</span>
-    <span class="ph-title">Channel Rack — 28 instrument channels + 23 automation</span>
-    <span class="ph-note">One channel per Playlist row, same names, colour-coded by role.</span>
   </div>
 
   <p class="hd" style="margin-top: 5mm;">The twenty-eight instrument tracks</p>
@@ -382,11 +492,107 @@
   </div>
 </section>
 
+
+<!-- ============================== PAGE 3 — CHANNEL RACK, INSTRUMENTS ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">03</span>
+    <span class="label">Understanding the Template</span>
+  </div>
+  <h1>The rack is the track list.</h1>
+  <p class="lede">
+    One channel per Playlist row. The first <b>twenty-eight</b> are the instruments; the automation
+    follows them in the same rack.
+  </p>
+  <div class="rack-row">
+    <figure class="rack-fig">
+      <img src="captures/channel-rack-instruments.png" alt="FL Studio Channel Rack: 28 numbered instrument channels from Kick 4OTF to Vocal Sample, each with an empty step-sequencer pattern">
+      <figcaption>FL Studio 26.2.2 · Channel Rack · channels 1–28</figcaption>
+    </figure>
+    <div class="rack-side">
+      <h2>Numbered 1 to 28.</h2>
+      <p>
+        Colour is the role: <b>orange</b> the drums and percussion, <b>purple</b> the bass, <b>blue</b> the
+        harmony, <b>teal</b> the texture and FX, <b>yellow</b> the vocals.
+      </p>
+      <p>
+        Each channel carries the same name as its Playlist track, and the step buttons are empty.
+        A channel is a seat for an instrument, not the instrument itself.
+      </p>
+      <ul class="rack-key">
+        <li><i style="background:#e06a35"></i> drums · Kick 4OTF … Drum Fills</li>
+        <li><i style="background:#8b56d6"></i> bass · Sub Bass … Bass FX</li>
+        <li><i style="background:#2f8fe0"></i> harmony · Piano House … Arpeggio</li>
+        <li><i style="background:#1fb59f"></i> texture · Vinyl Noise … Reverse FX</li>
+        <li><i style="background:#d7a51d"></i> vocals · Vocal Chops, Vocal Sample</li>
+      </ul>
+      <div class="note" style="margin-top: 4mm;">
+        <b>Empty is correct</b>
+        No samples, no plugins, no MIDI notes. The patterns are named slots, not loops.
+      </div>
+      <figure class="inset-fig">
+        <img src="captures/channel-settings-kick.png" alt="The Channel Settings window for Kick 4OTF: the File field reads (none) — no sample is loaded">
+        <figcaption>Kick 4OTF · Channel settings · File: none</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>03</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 4 — CHANNEL RACK, AUTOMATION ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">03</span>
+    <span class="label">Understanding the Template</span>
+  </div>
+  <h1>Then the automation channels.</h1>
+  <p class="lede">
+    Same rack, <b>23</b> more channels. Same order as the Playlist's <b>AUTO</b> rows: cutoff drops and
+    rises, ducking, fades, the Lead Synth modulation.
+  </p>
+  <div class="rack-row">
+    <figure class="rack-fig">
+      <img src="captures/channel-rack-automation.png" alt="FL Studio Channel Rack scrolled to the automation channels: 23 native automation clips with their curves, from AUTO Piano Cutoff Drop 1 to AUTO Lead Delay Mix Drop 2">
+      <figcaption>FL Studio 26.2.2 · Channel Rack · 23 automation channels</figcaption>
+    </figure>
+    <div class="rack-side">
+      <h2>Channels, not tracks.</h2>
+      <p>
+        They live in the same Channel Rack as the instruments and have the same names as the 23 automation
+        rows in the Playlist. Each one holds a native automation clip — the curve is the movement.
+      </p>
+      <p>
+        Titles name the target: <b>Piano Cutoff</b>, <b>Piano Rise</b>, <b>Organ Cutoff</b>, <b>Pads Cutoff</b>,
+        <b>Bass Duck</b>, <b>Arp Step</b>, <b>Clap Rise</b>, <b>Vinyl Fade</b>, <b>Lead Drive</b>, <b>Lead Motion</b>,
+        <b>Lead Rate</b>, <b>Lead Delay Mix</b>.
+      </p>
+      <div class="note" style="margin-top: 4mm;">
+        <b>Movement, drawn in advance</b>
+        The automation rows are templates too: eight bars of curve are a starting point, to be retuned by ear.
+      </div>
+    </div>
+  </div>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>03</b> / 09</span>
+  </div>
+</section>
 <!-- ============================== PAGE 3 — ARRANGEMENT MAP ============================== -->
 <section class="page">
   <div class="run">
     <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
-    <span>Classic House · 124 BPM · design proof</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
   </div>
 
   <div class="chapter">
@@ -509,6 +715,276 @@
     </div>
   </div>
 
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>04</b> / 09</span>
+  </div>
+</section>
+
+
+<!-- ============================== PAGE 04-A — SECTION CLOSE-UP ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">04</span>
+    <span class="label">The Macro Timeline</span>
+  </div>
+  <h1>Bars 1–48: the opening.</h1>
+  <p class="lede">Intro 1, Intro 2, Build 1. The arrangement starts with fewer clips, not more: a skeleton, then the kick, then the bass — and drop 1A begins at bar 49.</p>
+  <figure class="sec-fig">
+    <img src="captures/section-04-A.png" alt="FL Studio Playlist, bars 1 to 48: Intro 1 is a skeleton, Intro 2 brings the kick and shaker, Build 1 adds the house bass">
+    <figcaption>FL Studio 26.2.2 · Playlist · bars 1–48</figcaption>
+  </figure>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>04</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 04-B — SECTION CLOSE-UP ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">04</span>
+    <span class="label">The Macro Timeline</span>
+  </div>
+  <h1>Bars 49–112: the thesis.</h1>
+  <p class="lede">Drop 1A and Drop 1B. Every row is at work. This is the block the rest of the track is carved from — written first, subtracted outward.</p>
+  <figure class="sec-fig">
+    <img src="captures/section-04-B.png" alt="FL Studio Playlist, bars 49 to 107 of the Drop 1A to Drop 1B section (49–112): the dense block, nearly every instrument track filled">
+    <figcaption>FL Studio 26.2.2 · Playlist · bars 49–107 of 49–112</figcaption>
+  </figure>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>04</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 04-C — SECTION CLOSE-UP ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">04</span>
+    <span class="label">The Macro Timeline</span>
+  </div>
+  <h1>Bars 113–176: the middle.</h1>
+  <p class="lede">Harmonic Break, Build 2 and Drop 2. The empty rows of the Break are as deliberate as the full ones of the drop — that is the subtraction at work.</p>
+  <figure class="sec-fig">
+    <img src="captures/section-04-C.png" alt="FL Studio Playlist, bars 113 to 171 of the Break to Drop 2 section (113–176): the Break thins the drums and bass, Build 2 returns layers, Drop 2 is full again">
+    <figcaption>FL Studio 26.2.2 · Playlist · bars 113–171 of 113–176</figcaption>
+  </figure>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>04</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 04-D — SECTION CLOSE-UP ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">04</span>
+    <span class="label">The Macro Timeline</span>
+  </div>
+  <h1>Bars 177–224: the tail.</h1>
+  <p class="lede">Outro 1 and Outro 2. The rows thin out one layer at a time until the bare skeleton at bar 224 — the same place the Intro started from.</p>
+  <figure class="sec-fig">
+    <img src="captures/section-04-D.png" alt="FL Studio Playlist, bars 177 to 224: Outro 1 and Outro 2, the instrument rows thinning to a bare skeleton at the end">
+    <figcaption>FL Studio 26.2.2 · Playlist · bars 177–224</figcaption>
+  </figure>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>04</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 06 — AUTOMATION ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">06</span>
+    <span class="label">Automation &amp; Movement</span>
+  </div>
+  <h1>The curve is the sentence.</h1>
+  <p class="lede">
+    One of the <b>23</b> automation clips in the template. Its title says exactly what it does:
+    the section, the bars, the target and the shape.
+  </p>
+
+  <figure class="auto-fig">
+    <img src="captures/automation-clip-intro.png" alt="An automation clip in the FL Studio Playlist titled INTRO - bars 1-16 - Disco Pads filter cutoff - exponential rise, its envelope rising exponentially towards the right">
+    <figcaption>FL Studio 26.2.2 · Playlist · one automation clip, full size</figcaption>
+  </figure>
+
+  <div class="auto-read">
+    <div><span>Where</span><b>INTRO · bars 1–16</b></div>
+    <div><span>What moves</span><b>Disco Pads filter cutoff</b></div>
+    <div><span>How</span><b>exponential rise</b></div>
+  </div>
+
+  <p style="margin-top: 6mm; max-width: 150mm;">
+    The clip sits on the <b>Disco Pads</b> automation row and runs from bar 1 to 16 — the whole first Intro. Its
+    envelope opens the filter slowly, then all at once: the pad enters closed and arrives open. Native FL Studio
+    automation, not a rendered sample. Move the point at bar 16 and the arrival moves with it.
+  </p>
+
+  <div class="note" style="margin-top: 4mm; max-width: 150mm;">
+    <b>A starting point, not a decree</b>
+    The curves are generic. A darker pad patch needs a different floor; tune the range by ear once the sound is in.
+  </div>
+
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>06</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 5 — PATTERN PICKER ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">07</span>
+    <span class="label">Production Workflow</span>
+  </div>
+  <h1>A slot has a name.</h1>
+  <p class="lede">
+    The pattern picker is the template's index: <b>117 patterns</b>, each named for the section and the
+    instrument it belongs to. You pick the slot, then you write it.
+  </p>
+  <div class="rack-row">
+    <figure class="pp-fig">
+      <img src="captures/pattern-picker-kick.png" alt="The FL Studio pattern picker, showing the eight named Kick 4OTF patterns: INTRO VARIATION, BUILD-UP, DROP 1, MAIN GROOVE, BUILD-UP 2, DROP 2, GROOVE VARIATION and OUTRO">
+      <figcaption>FL Studio 26.2.2 · pattern picker · Kick 4OTF</figcaption>
+    </figure>
+    <div class="rack-side">
+      <h2>Eight patterns, one instrument.</h2>
+      <p>
+        Kick 4OTF has eight named slots: <b>INTRO VARIATION</b>, <b>BUILD-UP</b>, <b>DROP 1</b>, <b>MAIN GROOVE</b>,
+        <b>BUILD-UP 2</b>, <b>DROP 2</b>, <b>GROOVE VARIATION</b>, <b>OUTRO</b>. The name tells you the section before
+        you open it.
+      </p>
+      <p>
+        The same naming runs through every track — 117 patterns for 28 instruments. Pick the pattern that belongs
+        to the bar you are in; leave the rest empty.
+      </p>
+      <div class="note" style="margin-top: 4mm;">
+        <b>A name is a brief</b>
+        "DROP 2 - Kick 4OTF" is the kick for the second drop — a slot with an address, not a loop to reuse everywhere.
+      </div>
+    </div>
+  </div>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>07</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 6 — MIXER ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">07</span>
+    <span class="label">Production Workflow</span>
+  </div>
+  <h1>The mixer follows the names.</h1>
+  <p class="lede">
+    Twenty-eight instrument inserts — Master plus one per track — named and coloured exactly like the Channel Rack.
+    Playlist, rack, mixer: the same name at every stage.
+  </p>
+  <figure class="mixer-fig">
+    <img src="captures/mixer-inserts.png" alt="The FL Studio mixer: Master and 28 insert channels, each named and coloured like its instrument — Kick 4OTF through Vocal Sample">
+    <figcaption>FL Studio 26.2.2 · Mixer · Master + inserts 1–28, the same names and colours as the Channel Rack</figcaption>
+  </figure>
+  <figure class="zoom-fig">
+    <img src="captures/mixer-zoom.png" alt="Zoom on the first mixer inserts: Kick 4OTF, Clap / Snare, Closed Hi-Hat, Open Hi-Hat, Shaker / Tambourine, Percussion / Congas, Ride / Cymbal, Ghost Snare, Drum Fills — the effect slots are empty">
+    <figcaption>Inserts 1–9 · the slots read (none): the routing is a framework, the effects are yours</figcaption>
+  </figure>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>07</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 08 — FINAL VALIDATION ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <div class="chapter">
+    <span class="num">08</span>
+    <span class="label">Final Validation</span>
+  </div>
+  <h1>Before you bounce.</h1>
+  <p class="lede">
+    A last pass over the arithmetic and the file. The arrangement is a framework; the check is yours.
+  </p>
+
+  <figure class="trans-fig">
+    <img src="captures/transport-end.png" alt="FL Studio transport at the end of the song: 124.000 BPM and the M:S:CS counter reading 7 minutes, 13.54 seconds">
+    <figcaption>FL Studio 26.2.2 · transport · 124.000 BPM · M:S:CS at bar 224: 7:13:54 — 7 min 13.54 s ≈ 7:14</figcaption>
+  </figure>
+
+  <p style="margin-top: 5mm; max-width: 160mm;">
+    Two hundred and twenty-four bars at 124 BPM is <b>7:13:54</b> on the FL Studio clock. The display reads
+    <b>M:S:CS</b> — minutes, seconds, centiseconds: 7 minutes and 13.54 seconds, the &ldquo;7:14&rdquo; the guide rounds to.
+    The counter says the same at the end of the song. If it does not, something is longer than the template says it is.
+  </p>
+
+  <p class="hd" style="margin-top: 5mm;">The checklist</p>
+  <div class="checklist">
+    <div class="check-item"><i></i><span><b>Playhead at 224</b> — M:S:CS counter reads 7:13:54: 7 min 13.54 s.</span></div>
+    <div class="check-item"><i></i><span><b>Every instrument track</b> has its instrument loaded.</span></div>
+    <div class="check-item"><i></i><span><b>Drop 1B is the thesis</b> — written first, then subtracted outward.</span></div>
+    <div class="check-item"><i></i><span><b>Automation retuned by ear</b> — sidechain, LPF floors, HPF rises, reverb swells.</span></div>
+    <div class="check-item"><i></i><span><b>Six micro-breaks</b> — 31–32, 45–48, 79–80, 111–112, 141–144, 175–176.</span></div>
+    <div class="check-item"><i></i><span><b>Headroom</b> — master peaks leave 3–6 dB of clean headroom.</span></div>
+    <div class="check-item"><i></i><span><b>Tails to silence</b> — every decay ends by bar 224.</span></div>
+    <div class="check-item"><i></i><span><b>Export</b> — stems or the master as unclipped 24-bit WAV.</span></div>
+  </div>
+
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>08</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 4 — PLATE ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM<span class="proof-mark"> · design proof</span></span>
+  </div>
+  <p class="plate-kicker">04 — The Macro Timeline · the project</p>
+  <h1 style="font-size: 22pt; margin: 0 0 2mm;">The arrangement in the Playlist.</h1>
+  <figure class="plate">
+    <img src="captures/playlist-full.png" alt="Full FL Studio Playlist of the template: 28 instrument tracks and 23 automation rows across 224 bars, with the Drop 1B block densest around bars 81 to 112">
+    <figcaption>
+      The whole project, unchanged: 51 named rows — 28 instrument tracks and 23 automation rows — across
+      224 bars. More clips on a row at Drop 1B (81–112); the Break (113–128) is what is left after erasing.
+    </figcaption>
+  </figure>
   <div class="folio">
     <span>accidentallyseriousproducer.com</span>
     <span><b>04</b> / 09</span>
