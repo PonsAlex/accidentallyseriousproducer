@@ -3067,5 +3067,16 @@
     "status": "active",
     "createdAt": "2026-12-19T14:32:16.626Z",
     "updatedAt": "2026-12-19T14:32:16.626Z"
+  },
+  {
+    "id": "waves-audio-curves-equator",
+    "slug": "waves-audio-curves-equator",
+    "programId": "waves-audio",
+    "name": "Curves Equator",
+    "category": "plugin",
+    "description": "Curves Equator",
+    "status": "active",
+    "createdAt": "2026-12-21T15:44:30.628Z",
+    "updatedAt": "2026-12-21T15:44:30.628Z"
   }
 ]

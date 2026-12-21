@@ -3012,5 +3012,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-19T14:32:16.626Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-waves-audio-curves-equator",
+    "productId": "waves-audio-curves-equator",
+    "programId": "waves-audio",
+    "destinationUrl": "https://www.waves.com/account/free-curves-equator",
+    "fallbackUrl": "https://www.waves.com/account/free-curves-equator",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-21T15:44:30.628Z",
+    "allowFallback": true
   }
 ]

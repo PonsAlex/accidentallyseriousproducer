@@ -306,5 +306,9 @@
   "soniccouture-hammersmith-free": {
     "alt": "Three Kontakt instruments side by side: Velvet Room, Hammersmith Free showing a grand piano in a hall with three microphone channels, and Hammersmith Pro's space panel",
     "credit": "Soniccouture"
+  },
+  "waves-curves-equator": {
+    "alt": "The Curves Equator interface: a cyan suppression curve cutting several notches out of a grey spectrum above an orange tilt line, with Shape and Tilt dials, a large central control, and a crossover dial at the right edge",
+    "credit": "Waves Audio"
   }
 }
