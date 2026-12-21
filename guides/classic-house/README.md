@@ -1,6 +1,6 @@
 # Classic House — Production Playbook
 
-Design proof for the rebuilt Classic House guide (December 2026). Ten A4 pages in the
+Design proof for the rebuilt Classic House guide (December 2026). Fourteen A4 pages in the
 new `ASP | Production Playbook` identity: cover, `03 Understanding the Template`
 (the two lists), `03 The rack is the track list` (Channel Rack, instruments),
 `03 Then the automation channels` (Channel Rack, automation), `04 The Macro Timeline`
