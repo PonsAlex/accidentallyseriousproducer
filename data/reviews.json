@@ -2402,6 +2402,42 @@
       "updatedAt": "2026-12-21"
     },
     {
+      "recordId": "13x-audio-heatwave-mb",
+      "blockId": "product-review-13x-audio-heatwave-mb",
+      "publishedAt": "2026-12-21",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "13x Audio - HEATWAVE MB",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-13x-audio-heatwave-mb",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "recordId": "bleass-spectral-gate",
+      "blockId": "product-review-bleass-spectral-gate",
+      "publishedAt": "2026-12-21",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "BLEASS - Spectral Gate",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-bleass-spectral-gate",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "recordId": "riverflux-audio-magnetic-matter",
+      "blockId": "product-review-riverflux-audio-magnetic-matter",
+      "publishedAt": "2026-12-21",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "RiverFlux Audio - Magnetic Matter",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-riverflux-audio-magnetic-matter",
+      "updatedAt": "2026-12-21"
+    },
+    {
       "recordId": "waves-curves-equator",
       "blockId": "product-review-waves-curves-equator",
       "publishedAt": "2026-12-21",

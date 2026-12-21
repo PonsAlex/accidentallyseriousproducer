@@ -3078,5 +3078,38 @@
     "status": "active",
     "createdAt": "2026-12-21T15:44:30.628Z",
     "updatedAt": "2026-12-21T15:44:30.628Z"
+  },
+  {
+    "id": "bleass-spectral-gate",
+    "slug": "bleass-spectral-gate",
+    "programId": "bleass",
+    "name": "Spectral Gate",
+    "category": "plugin",
+    "description": "Spectral Gate",
+    "status": "active",
+    "createdAt": "2026-12-21T21:53:45.718Z",
+    "updatedAt": "2026-12-21T21:53:45.718Z"
+  },
+  {
+    "id": "13x-audio-heatwave-mb",
+    "slug": "13x-audio-heatwave-mb",
+    "programId": "13x-audio",
+    "name": "HEATWAVE MB",
+    "category": "plugin",
+    "description": "HEATWAVE MB",
+    "status": "active",
+    "createdAt": "2026-12-21T21:53:45.875Z",
+    "updatedAt": "2026-12-21T21:53:45.875Z"
+  },
+  {
+    "id": "riverflux-audio-magnetic-matter",
+    "slug": "riverflux-audio-magnetic-matter",
+    "programId": "riverflux-audio",
+    "name": "Magnetic Matter",
+    "category": "plugin",
+    "description": "Magnetic Matter",
+    "status": "active",
+    "createdAt": "2026-12-21T21:53:46.050Z",
+    "updatedAt": "2026-12-21T21:53:46.050Z"
   }
 ]
