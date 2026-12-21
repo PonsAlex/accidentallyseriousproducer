@@ -125,16 +125,16 @@
     font-family: var(--mono); font-size: 7pt; letter-spacing: 0.24em; color: var(--muted); text-transform: uppercase;
   }
   .cover-top .ed { font-family: var(--mono); font-size: 6.6pt; letter-spacing: 0.16em; color: var(--dim); text-transform: uppercase; }
-  .cover-mid { margin-top: 34mm; }
+  .cover-mid { margin-top: 9mm; }
   .cover-kicker {
     font-family: var(--mono); font-size: 7.6pt; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent);
     margin: 0 0 5mm;
   }
-  .cover h1 { font-size: 58pt; line-height: 0.97; margin: 0; letter-spacing: -0.035em; }
+  .cover h1 { font-size: 50pt; line-height: 0.97; margin: 0; letter-spacing: -0.035em; }
   .cover h1 .thin { font-weight: 300; color: #b9b5ad; }
   .cover .sub { margin: 6mm 0 0; font-size: 11.5pt; line-height: 1.5; color: #cfcbc3; max-width: 128mm; }
   .cover .sub b { color: var(--ink); }
-  .cover .rule { height: 0.5pt; background: var(--line-strong); margin: 9mm 0 6mm; }
+  .cover .rule { height: 0.5pt; background: var(--line-strong); margin: 5mm 0 4mm; }
   .cover .meta {
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 5mm;
     font-family: var(--mono); font-size: 7pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim);
@@ -150,6 +150,31 @@
     display: inline-flex; align-items: center; gap: 2mm;
     font-family: var(--mono); font-size: 6.4pt; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
     border: 0.5pt dashed rgba(255,122,0,.55); border-radius: 20px; padding: 1.4mm 3.2mm;
+  }
+
+
+  .cover-figure { margin: auto 0 0; }
+  .cover-figure img {
+    display: block; width: 100%; height: auto;
+    border: 0.4pt solid var(--line); border-radius: 2.4mm;
+  }
+  .cover-figure figcaption {
+    margin-top: 2mm;
+    font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .plate { margin: 3mm 0 0; }
+  .plate img {
+    display: block; width: 160mm; height: auto; margin: 0 auto;
+    border: 0.4pt solid var(--line); border-radius: 1.6mm;
+  }
+  .plate figcaption {
+    margin-top: 2.4mm; font-size: 8pt; line-height: 1.45; color: var(--muted);
+    max-width: 160mm; margin-left: auto; margin-right: auto;
+  }
+  .plate-kicker {
+    margin: 7mm 0 2mm; font-family: var(--mono); font-size: 7pt; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--accent);
   }
 
   /* ---------- placeholder figure ---------- */
@@ -269,14 +294,13 @@
       <div><b>10</b> sections</div>
     </div>
 
-    <div class="ph hero">
-      <span class="ph-tag">Placeholder · not a capture</span>
-      <span class="ph-title">Hero — Playlist, 224 bars</span>
-      <span class="ph-note">Full-width FL Studio Playlist with the ten colour markers, next to the title block.</span>
-    </div>
+    <figure class="cover-figure">
+      <img src="captures/playlist-instruments.png" alt="FL Studio Playlist of the Classic House template: 28 instrument tracks from Kick 4OTF to Vocal Sample, ten sections across 224 bars">
+      <figcaption>FL Studio 26.2.2 · Playlist, 28 instrument tracks · 224 bars</figcaption>
+    </figure>
 
     <div class="cover-foot">
-      <span>Design proof — placeholder captures only</span>
+      <span>Design proof · first capture in place · FL Studio 26.2.2</span>
       <span>accidentallyseriousproducer.com</span>
     </div>
   </div>
@@ -509,6 +533,28 @@
     </div>
   </div>
 
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>04</b> / 09</span>
+  </div>
+</section>
+
+
+<!-- ============================== PAGE 4 — PLATE ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <p class="plate-kicker">04 — The Macro Timeline · the project</p>
+  <h1 style="font-size: 22pt; margin: 0 0 2mm;">The arrangement in the Playlist.</h1>
+  <figure class="plate">
+    <img src="captures/playlist-full.png" alt="Full FL Studio Playlist of the template: 28 instrument tracks and 23 automation rows across 224 bars, with the Drop 1B block densest around bars 81 to 112">
+    <figcaption>
+      The whole project, unchanged: 51 named rows — 28 instrument tracks and 23 automation rows — across
+      224 bars. More clips on a row at Drop 1B (81–112); the Break (113–128) is what is left after erasing.
+    </figcaption>
+  </figure>
   <div class="folio">
     <span>accidentallyseriousproducer.com</span>
     <span><b>04</b> / 09</span>

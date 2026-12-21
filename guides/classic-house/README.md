@@ -1,12 +1,19 @@
 # Classic House — Production Playbook
 
-Design proof for the rebuilt Classic House guide (December 2026). Three A4 pages in the
+Design proof for the rebuilt Classic House guide (December 2026). Four A4 pages in the
 new `ASP | Production Playbook` identity: cover, `03 Understanding the Template`,
-`04 The Macro Timeline` (vector arrangement map).
+`04 The Macro Timeline` (vector arrangement map) and the full Playlist plate.
 
-Everything marked **PLACEHOLDER · NOT A CAPTURE** is a reserved slot for an FL Studio
-screenshot yet to be taken. The arrangement map is vector and real: ten sections,
-bars 1–224, energy percentages from the template README.
+The cover carries the first real capture — the Playlist, stitched from the three
+pieces the editor sent (`captures/playlist-instruments.png`). The plate page carries
+the whole project (`captures/playlist-full.png`, 51 rows). Everything marked
+**PLACEHOLDER · NOT A CAPTURE** is a reserved slot for an FL Studio screenshot yet to
+be taken. The arrangement map is vector and real: ten sections, bars 1–224, energy
+percentages from the template README.
+
+Captures pending: Channel Rack (03-A, 03-B), the empty channel (03-C), the bar
+close-ups (04-A–D), the automation clip (06-B), the pattern picker (07-A), the Mixer
+(07-B, only if routed) and the transport (08-A). `capture-brief.md` lists them.
 
 ## Rebuild the proof
 
