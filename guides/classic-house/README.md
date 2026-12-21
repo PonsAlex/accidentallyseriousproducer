@@ -1,12 +1,12 @@
 # Classic House — Production Playbook
 
-Design proof for the rebuilt Classic House guide (December 2026). Nine A4 pages in the
+Design proof for the rebuilt Classic House guide (December 2026). Ten A4 pages in the
 new `ASP | Production Playbook` identity: cover, `03 Understanding the Template`
 (the two lists), `03 The rack is the track list` (Channel Rack, instruments),
 `03 Then the automation channels` (Channel Rack, automation), `04 The Macro Timeline`
 (vector arrangement map), `06 The curve is the sentence` (an automation clip),
-`07 A slot has a name` (pattern picker), `07 The mixer follows the names` (Mixer) and
-the full Playlist plate.
+`07 A slot has a name` (pattern picker), `07 The mixer follows the names` (Mixer),
+`08 Before you bounce` (final validation) and the full Playlist plate.
 
 Real captures in place (FL Studio 26.2.2):
 

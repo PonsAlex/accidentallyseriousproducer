@@ -241,6 +241,22 @@
   }
   .auto-read b { font-size: 12.5pt; letter-spacing: -0.015em; font-weight: 700; }
 
+
+  .trans-fig { margin: 5mm 0 0; }
+  .trans-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .trans-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; margin-top: 5mm; }
+  .check-item {
+    display: flex; gap: 2.5mm; align-items: baseline;
+    padding: 1.9mm 0; border-bottom: 0.4pt solid var(--line);
+    font-size: 8.5pt; line-height: 1.4; color: #e3dfd7;
+  }
+  .check-item i { display: inline-block; width: 2.7mm; height: 2.7mm; border: 0.7pt solid var(--accent); flex: none; }
+  .check-item b { color: var(--ink); }
+
   /* ---------- placeholder figure ---------- */
   .ph {
     border: 0.6pt dashed var(--line-strong);
@@ -807,6 +823,49 @@
   <div class="folio">
     <span>accidentallyseriousproducer.com</span>
     <span><b>07</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 08 — FINAL VALIDATION ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <div class="chapter">
+    <span class="num">08</span>
+    <span class="label">Final Validation</span>
+  </div>
+  <h1>Before you bounce.</h1>
+  <p class="lede">
+    A last pass over the arithmetic and the file. The arrangement is a framework; the check is yours.
+  </p>
+
+  <figure class="trans-fig">
+    <img src="captures/transport-bar.png" alt="FL Studio transport: 124.000 BPM, and the time display switched to Min:Sec reading 0:00:00 at the start of the song">
+    <figcaption>FL Studio 26.2.2 · transport · 124.000 BPM · time display in Min:Sec</figcaption>
+  </figure>
+
+  <p style="margin-top: 5mm; max-width: 160mm;">
+    Two hundred and twenty-four bars at 124 BPM is <b>7:14</b>. Move the playhead to bar 224 and the Min:Sec
+    counter tells you the same number. If it does not, something is longer than the template says it is.
+  </p>
+
+  <p class="hd" style="margin-top: 5mm;">The checklist</p>
+  <div class="checklist">
+    <div class="check-item"><i></i><span><b>Playhead at 224</b> — the counter reads ≈ 7:14 in Min:Sec.</span></div>
+    <div class="check-item"><i></i><span><b>Every instrument track</b> has its instrument loaded.</span></div>
+    <div class="check-item"><i></i><span><b>Drop 1B is the thesis</b> — written first, then subtracted outward.</span></div>
+    <div class="check-item"><i></i><span><b>Automation retuned by ear</b> — sidechain, LPF floors, HPF rises, reverb swells.</span></div>
+    <div class="check-item"><i></i><span><b>Six micro-breaks</b> — 31–32, 45–48, 79–80, 111–112, 141–144, 175–176.</span></div>
+    <div class="check-item"><i></i><span><b>Headroom</b> — master peaks leave 3–6 dB of clean headroom.</span></div>
+    <div class="check-item"><i></i><span><b>Tails to silence</b> — every decay ends by bar 224.</span></div>
+    <div class="check-item"><i></i><span><b>Export</b> — stems or the master as unclipped 24-bit WAV.</span></div>
+  </div>
+
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>08</b> / 09</span>
   </div>
 </section>
 
