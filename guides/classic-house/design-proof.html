@@ -177,6 +177,26 @@
     text-transform: uppercase; color: var(--accent);
   }
 
+
+  .rack-row { display: flex; gap: 8mm; margin-top: 5mm; align-items: flex-start; }
+  .rack-fig { margin: 0; width: 78mm; flex: none; }
+  .rack-fig img {
+    display: block; width: 100%; height: auto;
+    border: 0.4pt solid var(--line); border-radius: 2mm;
+  }
+  .rack-fig figcaption {
+    margin-top: 1.8mm;
+    font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .rack-side { flex: 1; padding-top: 1mm; }
+  .rack-side h2 { font-size: 15pt; letter-spacing: -0.015em; margin: 0 0 3mm; }
+  .rack-side p { font-size: 9.4pt; line-height: 1.55; color: #cfcbc3; margin: 0 0 3mm; }
+  .rack-side p b { color: var(--ink); }
+  .rack-key { margin: 4mm 0 0; padding: 0; list-style: none; border-top: 0.4pt solid var(--line); }
+  .rack-key li { display: flex; gap: 2.5mm; align-items: baseline; padding: 1.6mm 0; border-bottom: 0.4pt solid var(--line); font-size: 8.4pt; color: #e3dfd7; }
+  .rack-key li i { display: inline-block; width: 2.6mm; height: 2.6mm; border-radius: 1px; font-style: normal; flex: none; }
+
   /* ---------- placeholder figure ---------- */
   .ph {
     border: 0.6pt dashed var(--line-strong);
@@ -330,12 +350,6 @@
     <div class="stat"><b>23</b><span>automation rows</span></div>
   </div>
 
-  <div class="ph wide" style="height: 50mm; margin-top: 5mm;">
-    <span class="ph-tag">Placeholder · not a capture</span>
-    <span class="ph-title">Channel Rack — 28 instrument channels + 23 automation</span>
-    <span class="ph-note">One channel per Playlist row, same names, colour-coded by role.</span>
-  </div>
-
   <p class="hd" style="margin-top: 5mm;">The twenty-eight instrument tracks</p>
   <ol class="trackgrid">
         <li><i>01</i>Kick 4OTF</li>
@@ -406,6 +420,98 @@
   </div>
 </section>
 
+
+<!-- ============================== PAGE 3 — CHANNEL RACK, INSTRUMENTS ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <div class="chapter">
+    <span class="num">03</span>
+    <span class="label">Understanding the Template</span>
+  </div>
+  <h1>The rack is the track list.</h1>
+  <p class="lede">
+    One channel per Playlist row. The first <b>twenty-eight</b> are the instruments; the automation
+    follows them in the same rack.
+  </p>
+  <div class="rack-row">
+    <figure class="rack-fig">
+      <img src="captures/channel-rack-instruments.png" alt="FL Studio Channel Rack: 28 numbered instrument channels from Kick 4OTF to Vocal Sample, each with an empty step-sequencer pattern">
+      <figcaption>FL Studio 26.2.2 · Channel Rack · channels 1–28</figcaption>
+    </figure>
+    <div class="rack-side">
+      <h2>Numbered 1 to 28.</h2>
+      <p>
+        Colour is the role: <b>orange</b> the drums and percussion, <b>purple</b> the bass, <b>blue</b> the
+        harmony, <b>teal</b> the texture and FX, <b>yellow</b> the vocals.
+      </p>
+      <p>
+        Each channel carries the same name as its Playlist track, and the step buttons are empty.
+        A channel is a seat for an instrument, not the instrument itself.
+      </p>
+      <ul class="rack-key">
+        <li><i style="background:#e06a35"></i> drums · Kick 4OTF … Drum Fills</li>
+        <li><i style="background:#8b56d6"></i> bass · Sub Bass … Bass FX</li>
+        <li><i style="background:#2f8fe0"></i> harmony · Piano House … Arpeggio</li>
+        <li><i style="background:#1fb59f"></i> texture · Vinyl Noise … Reverse FX</li>
+        <li><i style="background:#d7a51d"></i> vocals · Vocal Chops, Vocal Sample</li>
+      </ul>
+      <div class="note" style="margin-top: 4mm;">
+        <b>Empty is correct</b>
+        No samples, no plugins, no MIDI notes. The patterns are named slots, not loops.
+      </div>
+    </div>
+  </div>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>03</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 4 — CHANNEL RACK, AUTOMATION ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <div class="chapter">
+    <span class="num">03</span>
+    <span class="label">Understanding the Template</span>
+  </div>
+  <h1>Then the automation channels.</h1>
+  <p class="lede">
+    Same rack, <b>23</b> more channels. Same order as the Playlist's <b>AUTO</b> rows: cutoff drops and
+    rises, ducking, fades, the Lead Synth modulation.
+  </p>
+  <div class="rack-row">
+    <figure class="rack-fig">
+      <img src="captures/channel-rack-automation.png" alt="FL Studio Channel Rack scrolled to the automation channels: 23 native automation clips with their curves, from AUTO Piano Cutoff Drop 1 to AUTO Lead Delay Mix Drop 2">
+      <figcaption>FL Studio 26.2.2 · Channel Rack · 23 automation channels</figcaption>
+    </figure>
+    <div class="rack-side">
+      <h2>Channels, not tracks.</h2>
+      <p>
+        They live in the same Channel Rack as the instruments and have the same names as the 23 automation
+        rows in the Playlist. Each one holds a native automation clip — the curve is the movement.
+      </p>
+      <p>
+        Titles name the target: <b>Piano Cutoff</b>, <b>Piano Rise</b>, <b>Organ Cutoff</b>, <b>Pads Cutoff</b>,
+        <b>Bass Duck</b>, <b>Arp Step</b>, <b>Clap Rise</b>, <b>Vinyl Fade</b>, <b>Lead Drive</b>, <b>Lead Motion</b>,
+        <b>Lead Rate</b>, <b>Lead Delay Mix</b>.
+      </p>
+      <div class="note" style="margin-top: 4mm;">
+        <b>Movement, drawn in advance</b>
+        The automation rows are templates too: eight bars of curve are a starting point, to be retuned by ear.
+      </div>
+    </div>
+  </div>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>03</b> / 09</span>
+  </div>
+</section>
 <!-- ============================== PAGE 3 — ARRANGEMENT MAP ============================== -->
 <section class="page">
   <div class="run">
