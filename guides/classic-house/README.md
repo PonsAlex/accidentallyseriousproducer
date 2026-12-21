@@ -76,3 +76,24 @@ Checked against `Classic House - 124 BPM#0.flp` saved by **FL Studio 26.2.2**:
 
 - Captures must be taken in FL Studio 2026.2 or later (the template is paused since
   15/12 because of the Image-Line security advisory).
+
+## Review pass (21/12) and the final edition
+
+- 04-A now reads **bars 1–48** (capture cropped at bar 48) and 04-D **bars 177–224**
+  (cropped at the end of bar 224). The page titles of 04-B and 04-C carry the
+  section limits **49–112** and **113–176**; their captures stop at 107 and 171
+  (captions say "of 49–112" / "of 113–176").
+- The cover now says **28 instrument tracks** (the template also has 23 automation rows).
+- 08 explains the clock: the display is **M:S:CS** — minutes, seconds, centiseconds;
+  7:13:54 = 7 min 13.54 s ≈ 7:14.
+- Proof marks (running heads, cover note) carry the `proof-mark` class. Set
+  `<html data-edition="final">` to drop them for the final edition; the proof stays
+  `data-edition="proof"`.
+
+## Sync before publishing
+
+The site guide (`classic-house-template.html`) and the paused ZIP still describe the
+older template (24 named tracks: 13 + 11). They must be rewritten from the same facts
+as the playbook: 28 instrument tracks, 23 automation rows, 117 patterns, 51 Channel
+Rack channels, 224 bars, 124 BPM, 96 PPQ, 7:13:54. One source of truth before either
+goes public.
