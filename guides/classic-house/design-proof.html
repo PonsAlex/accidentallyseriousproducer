@@ -173,6 +173,23 @@
   .ph.wide { height: 74mm; }
   .ph.tall { height: 92mm; }
 
+
+  .trackgrid {
+    display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(7, auto);
+    grid-auto-flow: column; column-gap: 5mm;
+    list-style: none; margin: 0; padding: 0;
+    border-top: 0.4pt solid var(--line);
+  }
+  .trackgrid li {
+    display: flex; gap: 2mm; align-items: baseline;
+    padding: 1.05mm 0; border-bottom: 0.4pt solid var(--line);
+    font-size: 7.4pt; color: #e3dfd7; letter-spacing: -0.005em;
+  }
+  .trackgrid li i {
+    font-style: normal; font-family: var(--mono); font-size: 5.8pt; color: var(--dim);
+    letter-spacing: 0.04em; flex: none; width: 4.6mm;
+  }
+
   /* ---------- stats strip ---------- */
   .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 8mm 0 0; }
   .stat {
@@ -248,7 +265,7 @@
     <div class="meta">
       <div><b>224</b> bars</div>
       <div><b>124</b> BPM</div>
-      <div><b>24</b> named tracks</div>
+      <div><b>28</b> tracks</div>
       <div><b>10</b> sections</div>
     </div>
 
@@ -285,46 +302,78 @@
   <div class="stats">
     <div class="stat"><b>224</b><span>bars · ~7:14</span></div>
     <div class="stat"><b>124</b><span>BPM · 4/4</span></div>
-    <div class="stat"><b>24</b><span>named Playlist tracks</span></div>
-    <div class="stat"><b>10</b><span>sections</span></div>
+    <div class="stat"><b>28</b><span>instrument tracks</span></div>
+    <div class="stat"><b>23</b><span>automation rows</span></div>
   </div>
 
-  <div class="cols">
-    <div>
-      <div class="ph wide">
-        <span class="ph-tag">Placeholder · not a capture</span>
-        <span class="ph-title">Channel Rack — 13 musical tracks</span>
-        <span class="ph-note">One instrument per track, same names as the Playlist, colour-coded by role.</span>
-      </div>
-      <p style="margin-top: 4mm;">
-        <b style="color:var(--ink)">13 musical tracks</b> carry the music: kick, clap, hats, shaker, congas, bass,
-        piano, organ stabs, pads, vocal chops, impacts and fills. The other <b style="color:var(--ink)">11 rows</b> are
-        automation: two HPF build ramps, two reverb swells, LPF cycles on piano, organ and pads, and sidechain
-        ducking for bass, piano, organ and pads.
-      </p>
-    </div>
-    <div>
-      <p class="hd">The thirteen</p>
-      <ul class="tracklist">
-        <li>KICK_4OTF <span>drums</span></li>
-        <li>CLAP_SNARE <span>drums</span></li>
-        <li>HATS_CLOSED <span>drums</span></li>
-        <li>HATS_OPEN <span>drums</span></li>
-        <li>SHAKER_TAMB <span>percussion</span></li>
-        <li>PERC_CONGAS <span>percussion</span></li>
-        <li>DRUM_FILLS <span>drums</span></li>
-        <li>BASS_HOUSE <span>bass</span></li>
-        <li>PIANO_HOUSE <span>harmony</span></li>
-        <li>ORGAN_STABS <span>harmony</span></li>
-        <li>PADS_DISCO <span>harmony</span></li>
-        <li>VOCAL_CHOPS <span>texture</span></li>
-        <li>FX_IMPACTS <span>transitions</span></li>
-      </ul>
-      <div class="note" style="margin-top: 4mm;">
-        <b>Empty is correct</b>
-        No samples, no plugins, no MIDI notes. The patterns are named slots, not loops — the music is yours to write.
-      </div>
-    </div>
+  <div class="ph wide" style="height: 50mm; margin-top: 5mm;">
+    <span class="ph-tag">Placeholder · not a capture</span>
+    <span class="ph-title">Channel Rack — 28 instrument channels + 23 automation</span>
+    <span class="ph-note">One channel per Playlist row, same names, colour-coded by role.</span>
+  </div>
+
+  <p class="hd" style="margin-top: 5mm;">The twenty-eight instrument tracks</p>
+  <ol class="trackgrid">
+        <li><i>01</i>Kick 4OTF</li>
+        <li><i>02</i>Clap / Snare</li>
+        <li><i>03</i>Closed Hi-Hat</li>
+        <li><i>04</i>Open Hi-Hat</li>
+        <li><i>05</i>Shaker / Tambourine</li>
+        <li><i>06</i>Percussion / Congas</li>
+        <li><i>07</i>Ride / Cymbal</li>
+        <li><i>08</i>Ghost Snare</li>
+        <li><i>09</i>Drum Fills</li>
+        <li><i>10</i>Sub Bass</li>
+        <li><i>11</i>House Bass</li>
+        <li><i>12</i>Bass Pluck</li>
+        <li><i>13</i>Bass Stabs</li>
+        <li><i>14</i>Bass FX</li>
+        <li><i>15</i>Piano House</li>
+        <li><i>16</i>Organ Stabs</li>
+        <li><i>17</i>Disco Pads</li>
+        <li><i>18</i>Strings</li>
+        <li><i>19</i>Lead Synth</li>
+        <li><i>20</i>Arpeggio</li>
+        <li><i>21</i>Vinyl Noise</li>
+        <li><i>22</i>Atmospheric Textures</li>
+        <li><i>23</i>Risers</li>
+        <li><i>24</i>Impacts</li>
+        <li><i>25</i>Downlifters</li>
+        <li><i>26</i>Reverse FX</li>
+        <li><i>27</i>Vocal Chops</li>
+        <li><i>28</i>Vocal Sample</li>
+  </ol>
+
+  <p class="hd" style="margin-top: 4mm;">The twenty-three automation rows — each named AUTO &lt;target&gt;</p>
+  <ol class="trackgrid">
+        <li><i>01</i>Piano Cutoff Drop 1</li>
+        <li><i>02</i>Piano Cutoff Drop 2</li>
+        <li><i>03</i>Piano Rise Build 1</li>
+        <li><i>04</i>Piano Rise Build 2</li>
+        <li><i>05</i>Organ Cutoff Main</li>
+        <li><i>06</i>Organ Cutoff Groove Var</li>
+        <li><i>07</i>Pads Cutoff Breakdown</li>
+        <li><i>08</i>Pads Intro Open</li>
+        <li><i>09</i>Vinyl Fade Out</li>
+        <li><i>10</i>Bass Duck Drop 1</li>
+        <li><i>11</i>Bass Duck Drop 2</li>
+        <li><i>12</i>Bass Duck Main</li>
+        <li><i>13</i>Pads Fade Breakdown</li>
+        <li><i>14</i>Arp Step Main</li>
+        <li><i>15</i>Arp Step Groove Var</li>
+        <li><i>16</i>Clap Rise Build 1</li>
+        <li><i>17</i>Clap Fade Outro</li>
+        <li><i>18</i>Vinyl Rise Intro Var</li>
+        <li><i>19</i>Lead Drive Drop 1</li>
+        <li><i>20</i>Lead Motion Drop 2</li>
+        <li><i>21</i>Lead Rate Main</li>
+        <li><i>22</i>Lead Delay Mix Drop 1</li>
+        <li><i>23</i>Lead Delay Mix Drop 2</li>
+  </ol>
+
+  <div class="note" style="margin-top: 4mm;">
+    <b>Empty is correct</b>
+    No samples, no plugins, no MIDI notes. The patterns are named slots, not loops — the music is yours to write.
   </div>
 
   <div class="folio">

@@ -23,9 +23,16 @@ The HTML is the source: A4 portrait, 210 × 297 mm, dark theme, Inter / IBM Plex
 with system fallbacks. No build step and no dependency — the PDF is the print of the
 page.
 
+## Template facts (read from the revised project)
+
+Checked against `Classic House - 124 BPM#0.flp` saved by **FL Studio 26.2.2**:
+
+- **28 instrument tracks** (Kick 4OTF … Vocal Sample) and **23 automation rows**
+  (`AUTO Piano Cutoff Drop 1` … `AUTO Lead Delay Mix Drop 2`) — 51 named Playlist rows.
+- **224 bars**, 124 BPM, 96 PPQ; 117 patterns; 51 Channel Rack channels (one per row).
+- The older README in the paused ZIP said 24 named tracks (13 + 11) and is superseded.
+
 ## Open questions before the full playbook
 
-- Track count: the template README says 24 named Playlist tracks (13 musical + 11 automation);
-  the landing-page brief says 28. Confirm against the FLP.
 - Captures must be taken in FL Studio 2026.2 or later (the template is paused since
   15/12 because of the Image-Line security advisory).
