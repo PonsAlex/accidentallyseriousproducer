@@ -121,12 +121,12 @@ about more than the number of rows, or whether the map is re-read.
 
 ## The package (21/12)
 
-`downloads/classic-house-template.zip` — 2,201,375 bytes (2.1 MB), three files at the root:
+`downloads/classic-house-template.zip` — 2,201,327 bytes (2.1 MB), three files at the root; the editor’s `guides/classic-house/Classic House - 124 BPM#0.zip` is the same archive:
 
 - `Classic House - 124 BPM#0.flp` — the revised FL Studio 26.2.2 project (301,182 bytes;
   identical to the file in MyTemplates).
-- `Production Playbook - Classic House 124 BPM.pdf` — the final edition (14 pages).
-- `README.txt` — source: `guides/classic-house/zip-readme.txt`.
+- `production-playbook.pdf` — the final edition (14 pages).
+- `README.txt` — source: `guides/classic-house/zip-readme.txt` (NOT the internal `README.md`).
 
 The download is live again on the guide page (`/downloads/classic-house-template.zip`);
 the security note now only states the FL Studio 2026.2+ requirement.
