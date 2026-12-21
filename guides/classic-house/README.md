@@ -97,3 +97,23 @@ older template (24 named tracks: 13 + 11). They must be rewritten from the same 
 as the playbook: 28 instrument tracks, 23 automation rows, 117 patterns, 51 Channel
 Rack channels, 224 bars, 124 BPM, 96 PPQ, 7:13:54. One source of truth before either
 goes public.
+
+## Method block — draft (21/12)
+
+The approved proof (#236) is merged. This branch starts the content rewrite in the
+agreed order: method → step by step → validation.
+
+- `facts.md` — the single source of truth: 224 bars, 124 BPM, 96 PPQ, 7:13:54
+  (M:S:CS), 51 named rows = 28 instrument tracks + 23 automation rows, 117 patterns,
+  the ten sections, and the clips-active-per-section counts read from the FLP.
+- `drafts/01-introduction.md` — the problem and the proposal.
+- `drafts/02-arrangement-philosophy.md` — vertical vs. horizontal, the energy score,
+  the thesis.
+- `drafts/05-subtractive-method.md` — write the thesis, carry it, erase.
+
+**Open editorial question.** The revised FLP has **14 instrument tracks active in
+Drop 1B**, 18 in Drop 1A and 19 in Drop 2 (automation: 6 / 4 / 4). The old sentence
+"Drop 1B, all channels active" is retired. The proof page 04-B has been corrected
+("every row is at work" → the block sentence) and its alt text says "most instrument
+rows". The map still puts 100% at Drop 1B and Drop 2: decide whether that scale is
+about more than the number of rows, or whether the map is re-read.
