@@ -197,6 +197,35 @@
   .rack-key li { display: flex; gap: 2.5mm; align-items: baseline; padding: 1.6mm 0; border-bottom: 0.4pt solid var(--line); font-size: 8.4pt; color: #e3dfd7; }
   .rack-key li i { display: inline-block; width: 2.6mm; height: 2.6mm; border-radius: 1px; font-style: normal; flex: none; }
 
+
+  .inset-fig { margin: 4mm 0 0; width: 60mm; }
+  .inset-fig img {
+    display: block; width: 100%; height: auto;
+    border: 0.4pt solid var(--line); border-radius: 2mm;
+  }
+  .inset-fig figcaption {
+    margin-top: 1.5mm; font-family: var(--mono); font-size: 6pt; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .pp-fig { margin: 0; width: 70mm; flex: none; }
+  .pp-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 2mm; }
+  .pp-fig figcaption {
+    margin-top: 1.8mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .mixer-fig { margin: 4mm 0 0; }
+  .mixer-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .mixer-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .zoom-fig { margin: 4mm 0 0; width: 96mm; }
+  .zoom-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .zoom-fig figcaption {
+    margin-top: 1.6mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+
   /* ---------- placeholder figure ---------- */
   .ph {
     border: 0.6pt dashed var(--line-strong);
@@ -462,6 +491,10 @@
         <b>Empty is correct</b>
         No samples, no plugins, no MIDI notes. The patterns are named slots, not loops.
       </div>
+      <figure class="inset-fig">
+        <img src="captures/channel-settings-kick.png" alt="The Channel Settings window for Kick 4OTF: the File field reads (none) — no sample is loaded">
+        <figcaption>Kick 4OTF · Channel settings · File: none</figcaption>
+      </figure>
     </div>
   </div>
   <div class="folio">
@@ -645,6 +678,78 @@
   </div>
 </section>
 
+
+<!-- ============================== PAGE 5 — PATTERN PICKER ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <div class="chapter">
+    <span class="num">07</span>
+    <span class="label">Production Workflow</span>
+  </div>
+  <h1>A slot has a name.</h1>
+  <p class="lede">
+    The pattern picker is the template's index: <b>117 patterns</b>, each named for the section and the
+    instrument it belongs to. You pick the slot, then you write it.
+  </p>
+  <div class="rack-row">
+    <figure class="pp-fig">
+      <img src="captures/pattern-picker-kick.png" alt="The FL Studio pattern picker, showing the eight named Kick 4OTF patterns: INTRO VARIATION, BUILD-UP, DROP 1, MAIN GROOVE, BUILD-UP 2, DROP 2, GROOVE VARIATION and OUTRO">
+      <figcaption>FL Studio 26.2.2 · pattern picker · Kick 4OTF</figcaption>
+    </figure>
+    <div class="rack-side">
+      <h2>Eight patterns, one instrument.</h2>
+      <p>
+        Kick 4OTF has eight named slots: <b>INTRO VARIATION</b>, <b>BUILD-UP</b>, <b>DROP 1</b>, <b>MAIN GROOVE</b>,
+        <b>BUILD-UP 2</b>, <b>DROP 2</b>, <b>GROOVE VARIATION</b>, <b>OUTRO</b>. The name tells you the section before
+        you open it.
+      </p>
+      <p>
+        The same naming runs through every track — 117 patterns for 28 instruments. Pick the pattern that belongs
+        to the bar you are in; leave the rest empty.
+      </p>
+      <div class="note" style="margin-top: 4mm;">
+        <b>A name is a brief</b>
+        "DROP 2 - Kick 4OTF" is the kick for the second drop — a slot with an address, not a loop to reuse everywhere.
+      </div>
+    </div>
+  </div>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>07</b> / 09</span>
+  </div>
+</section>
+
+<!-- ============================== PAGE 6 — MIXER ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <div class="chapter">
+    <span class="num">07</span>
+    <span class="label">Production Workflow</span>
+  </div>
+  <h1>The mixer follows the names.</h1>
+  <p class="lede">
+    Twenty-eight instrument inserts — Master plus one per track — named and coloured exactly like the Channel Rack.
+    Playlist, rack, mixer: the same name at every stage.
+  </p>
+  <figure class="mixer-fig">
+    <img src="captures/mixer-inserts.png" alt="The FL Studio mixer: Master and 28 insert channels, each named and coloured like its instrument — Kick 4OTF through Vocal Sample">
+    <figcaption>FL Studio 26.2.2 · Mixer · Master + inserts 1–28, the same names and colours as the Channel Rack</figcaption>
+  </figure>
+  <figure class="zoom-fig">
+    <img src="captures/mixer-zoom.png" alt="Zoom on the first mixer inserts: Kick 4OTF, Clap / Snare, Closed Hi-Hat, Open Hi-Hat, Shaker / Tambourine, Percussion / Congas, Ride / Cymbal, Ghost Snare, Drum Fills — the effect slots are empty">
+    <figcaption>Inserts 1–9 · the slots read (none): the routing is a framework, the effects are yours</figcaption>
+  </figure>
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>07</b> / 09</span>
+  </div>
+</section>
 
 <!-- ============================== PAGE 4 — PLATE ============================== -->
 <section class="page">

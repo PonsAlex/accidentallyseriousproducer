@@ -1,10 +1,11 @@
 # Classic House — Production Playbook
 
-Design proof for the rebuilt Classic House guide (December 2026). Six A4 pages in the
+Design proof for the rebuilt Classic House guide (December 2026). Eight A4 pages in the
 new `ASP | Production Playbook` identity: cover, `03 Understanding the Template`
 (the two lists), `03 The rack is the track list` (Channel Rack, instruments),
 `03 Then the automation channels` (Channel Rack, automation), `04 The Macro Timeline`
-(vector arrangement map) and the full Playlist plate.
+(vector arrangement map), the full Playlist plate, `07 A slot has a name`
+(pattern picker) and `07 The mixer follows the names` (Mixer).
 
 Real captures in place (FL Studio 26.2.2):
 
@@ -12,13 +13,18 @@ Real captures in place (FL Studio 26.2.2):
   on the cover, `captures/playlist-full.png` on the plate page (51 rows);
 - the Channel Rack, `captures/channel-rack-instruments.png` and
   `captures/channel-rack-automation.png`, cropped from the full-desktop captures
-  (the original 3360 × 1080 on two screens is in the attachments only).
+  (the original 3360 × 1080 on two screens is in the attachments only);
+- the empty channel: `captures/channel-settings-kick.png` (Kick 4OTF, File: none);
+- the Mixer: `captures/mixer-inserts.png` (1971 × 500) and its zoom `captures/mixer-zoom.png`;
+- the pattern picker: `captures/pattern-picker-kick.png` (the eight Kick 4OTF patterns)
+  and `captures/pattern-picker-full.png` — the five pieces stitched (166 × 3658, 115
+  rows). **Two rows are missing from the capture**: #83 `BREAKDOWN - Strings` and
+  #84 `DROP 2 - Strings` (the editor's piece 4 starts at `OUTRO - Strings`).
 
 The arrangement map is vector and real: ten sections, bars 1–224, energy percentages
 from the template README.
 
-Captures pending: the empty channel (03-C), the bar close-ups (04-A–D), the automation
-clip (06-B), the pattern picker (07-A), the Mixer (07-B, only if routed) and the
+Captures pending: the bar close-ups (04-A–D), the automation clip (06-B) and the
 transport (08-A). `capture-brief.md` lists them.
 
 ## Rebuild the proof
