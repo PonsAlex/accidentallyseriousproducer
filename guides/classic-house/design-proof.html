@@ -226,6 +226,21 @@
     text-transform: uppercase; color: var(--dim);
   }
 
+
+  .auto-fig { margin: 6mm 0 0; }
+  .auto-fig img { display: block; width: 100%; height: auto; border: 0.4pt solid var(--line); border-radius: 1.6mm; }
+  .auto-fig figcaption {
+    margin-top: 1.8mm; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.13em;
+    text-transform: uppercase; color: var(--dim);
+  }
+  .auto-read { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 6mm; }
+  .auto-read div { border-top: 0.6pt solid var(--line-strong); padding-top: 2.4mm; }
+  .auto-read span {
+    display: block; font-family: var(--mono); font-size: 6.2pt; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 1.6mm;
+  }
+  .auto-read b { font-size: 12.5pt; letter-spacing: -0.015em; font-weight: 700; }
+
   /* ---------- placeholder figure ---------- */
   .ph {
     border: 0.6pt dashed var(--line-strong);
@@ -678,6 +693,50 @@
   </div>
 </section>
 
+
+<!-- ============================== PAGE 06 — AUTOMATION ============================== -->
+<section class="page">
+  <div class="run">
+    <span><b>ASP</b> <span class="sep">|</span> Production Playbook</span>
+    <span>Classic House · 124 BPM · design proof</span>
+  </div>
+  <div class="chapter">
+    <span class="num">06</span>
+    <span class="label">Automation &amp; Movement</span>
+  </div>
+  <h1>The curve is the sentence.</h1>
+  <p class="lede">
+    One of the <b>23</b> automation clips in the template. Its title says exactly what it does:
+    the section, the bars, the target and the shape.
+  </p>
+
+  <figure class="auto-fig">
+    <img src="captures/automation-clip-intro.png" alt="An automation clip in the FL Studio Playlist titled INTRO - bars 1-16 - Disco Pads filter cutoff - exponential rise, its envelope rising exponentially towards the right">
+    <figcaption>FL Studio 26.2.2 · Playlist · one automation clip, full size</figcaption>
+  </figure>
+
+  <div class="auto-read">
+    <div><span>Where</span><b>INTRO · bars 1–16</b></div>
+    <div><span>What moves</span><b>Disco Pads filter cutoff</b></div>
+    <div><span>How</span><b>exponential rise</b></div>
+  </div>
+
+  <p style="margin-top: 6mm; max-width: 150mm;">
+    The clip sits on the <b>Disco Pads</b> automation row and runs from bar 1 to 16 — the whole first Intro. Its
+    envelope opens the filter slowly, then all at once: the pad enters closed and arrives open. Native FL Studio
+    automation, not a rendered sample. Move the point at bar 16 and the arrival moves with it.
+  </p>
+
+  <div class="note" style="margin-top: 4mm; max-width: 150mm;">
+    <b>A starting point, not a decree</b>
+    The curves are generic. A darker pad patch needs a different floor; tune the range by ear once the sound is in.
+  </div>
+
+  <div class="folio">
+    <span>accidentallyseriousproducer.com</span>
+    <span><b>06</b> / 09</span>
+  </div>
+</section>
 
 <!-- ============================== PAGE 5 — PATTERN PICKER ============================== -->
 <section class="page">
