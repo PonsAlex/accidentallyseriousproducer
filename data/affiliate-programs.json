@@ -375,7 +375,7 @@
   {
     "id": "saint-mike-dsp",
     "name": "Saint Mike DSP",
-    "homepage": "https://saintmikedsp.com/plugins/endovel",
+    "homepage": "https://saintmikedsp.com/claim-yulit",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1416,6 +1416,22 @@
     "id": "bleass",
     "name": "BLEASS",
     "homepage": "https://www.bleass.com/spectral-gate/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "mario-nieto-world",
+    "name": "Mario Nieto World",
+    "homepage": "https://marionietoworld.com/microcosms/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "kreativ-sound",
+    "name": "Kreativ Sound",
+    "homepage": "https://kreativ.gumroad.com/l/cwefkn/RUSTCHRISTMAS",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

@@ -3056,5 +3056,38 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-21T21:53:46.050Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-mario-nieto-world-microcosms",
+    "productId": "mario-nieto-world-microcosms",
+    "programId": "mario-nieto-world",
+    "destinationUrl": "https://marionietoworld.com/microcosms/",
+    "fallbackUrl": "https://marionietoworld.com/microcosms/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-22T22:49:35.795Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-saint-mike-dsp-yulit",
+    "productId": "saint-mike-dsp-yulit",
+    "programId": "saint-mike-dsp",
+    "destinationUrl": "https://saintmikedsp.com/claim-yulit",
+    "fallbackUrl": "https://saintmikedsp.com/claim-yulit",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-22T22:49:35.947Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-kreativ-sound-rust-legacy",
+    "productId": "kreativ-sound-rust-legacy",
+    "programId": "kreativ-sound",
+    "destinationUrl": "https://kreativ.gumroad.com/l/cwefkn/RUSTCHRISTMAS",
+    "fallbackUrl": "https://kreativ.gumroad.com/l/cwefkn/RUSTCHRISTMAS",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-22T22:49:36.089Z",
+    "allowFallback": true
   }
 ]
