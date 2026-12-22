@@ -322,5 +322,17 @@
   "riverflux-audio-magnetic-matter": {
     "alt": "RiverFlux Audio's Magnetic Matter artwork: the interface over a dark background with a glowing gold magnetic field in the centre, prints 1× 2× 4× 8×, mix 75%, and knobs Field, Structure, Coercivity, Coupling, Capacity and Remanence — 'Saturation that remembers. Yours free. Free version 0.4.0'.",
     "credit": "RiverFlux Audio"
+  },
+  "mario-nieto-world-microcosms": {
+    "alt": "The Microcosms banner: 'LOOK CLOSER. 5 FREE PLUGINS' beside a glowing golden orb, with five thumbnail cards below — Orbits (a solar system), Genesis (an organism), Arbor (a tree of light), Mycelium (a living network) and Fireflies (a night clearing).",
+    "credit": "Mario Nieto World"
+  },
+  "saint-mike-dsp-yulit": {
+    "alt": "YULIT's artwork: a dark purple crystal wrapped in a violet ring and a violet glow, with a few small shapes at its left.",
+    "credit": "Saint Mike DSP"
+  },
+  "kreativ-sound-rust-legacy": {
+    "alt": "The Rust Legacy cover: rust spreading across a grey metal surface, with the text 'Rust Legacy — Lo-Fi & Experimental Loops — Kreativ Sound'.",
+    "credit": "Kreativ Sound"
   }
 }
