@@ -342,5 +342,13 @@
   "full-bucket-music-subverb": {
     "alt": "The Full Bucket Subverb interface: Predelay, Size, Strain, Damp and Length dials in the Parameters panel, Spread, Mix and Volume in Output, a Stereo/Mono input switch, and the Version 1.0.0 label.",
     "credit": "Full Bucket Music"
+  },
+  "karanyi-sounds-polyscape-analogue-mk2": {
+    "alt": "The Polyscape Analogue MK2 interface: a vintage synth panel with Pure PW selected, Filter and LFO sections, a large golden Fusion knob, Dimension, Soft Sat and Phaser controls, an Echoluxe reverb and delay panel, and synth modules Sub Rect, XS Solidwave, Pure PW, SoftSynth and Silk Road along the bottom.",
+    "credit": "Karanyi Sounds"
+  },
+  "ik-multimedia-tonex-white-2a-black-76": {
+    "alt": "Two AmpliTube FX pedals on a studio desk: the black Black 76 with input and output meters, attack, release, ratio and GR LEDs, and the cream White 2A with Gain, Peak Reduction, Limit/Comp switch and GR LEDs.",
+    "credit": "IK Multimedia"
   }
 }

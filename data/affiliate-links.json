@@ -3111,5 +3111,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-23T11:35:58.424Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-karanyi-sounds-polyscape-analogue-mk2",
+    "productId": "karanyi-sounds-polyscape-analogue-mk2",
+    "programId": "karanyi-sounds",
+    "destinationUrl": "https://karanyisounds.com/products/polyscape-analogue-mk2",
+    "fallbackUrl": "https://karanyisounds.com/products/polyscape-analogue-mk2",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-23T15:47:13.092Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-ik-multimedia-tonex-white-2a-black-76",
+    "productId": "ik-multimedia-tonex-white-2a-black-76",
+    "programId": "ik-multimedia",
+    "destinationUrl": "https://ikmultimedia.com/en-us/blogs/news/2-free-new-legendary-fx-tonex-board-tonex-rig",
+    "fallbackUrl": "https://ikmultimedia.com/en-us/blogs/news/2-free-new-legendary-fx-tonex-board-tonex-rig",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-23T15:47:13.238Z",
+    "allowFallback": true
   }
 ]
