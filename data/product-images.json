@@ -334,5 +334,13 @@
   "kreativ-sound-rust-legacy": {
     "alt": "The Rust Legacy cover: rust spreading across a grey metal surface, with the text 'Rust Legacy — Lo-Fi & Experimental Loops — Kreativ Sound'.",
     "credit": "Kreativ Sound"
+  },
+  "w-a-production-creative-producer-christmas-bundle": {
+    "alt": "The Creative Producer Christmas Bundle artwork: a Christmas tree built from W. A. Production pack covers — ChromaBox, Noizzer, Study Time, Hardstyle Hysteria 2, Essential Pop Lab, Retro Voltage Synthwave, Tech House Fame Vocals, UK Garage FL Studio Course, Riddim Prisoner, Future House Apex and Progressive House Lifted — under a gold star.",
+    "credit": "W. A. Production"
+  },
+  "full-bucket-music-subverb": {
+    "alt": "The Full Bucket Subverb interface: Predelay, Size, Strain, Damp and Length dials in the Parameters panel, Spread, Mix and Volume in Output, a Stereo/Mono input switch, and the Version 1.0.0 label.",
+    "credit": "Full Bucket Music"
   }
 }
