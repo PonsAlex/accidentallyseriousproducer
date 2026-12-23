@@ -727,7 +727,7 @@
   {
     "id": "full-bucket-music",
     "name": "Full Bucket Music",
-    "homepage": "https://www.fullbucket.de/music/mps.html",
+    "homepage": "https://www.fullbucket.de/music/fbsubverb.html",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1432,6 +1432,14 @@
     "id": "kreativ-sound",
     "name": "Kreativ Sound",
     "homepage": "https://kreativ.gumroad.com/l/cwefkn/RUSTCHRISTMAS",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "w-a-production",
+    "name": "W. A. Production",
+    "homepage": "https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"

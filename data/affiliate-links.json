@@ -3089,5 +3089,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-22T22:49:36.089Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-w-a-production-creative-producer-christmas-bundle",
+    "productId": "w-a-production-creative-producer-christmas-bundle",
+    "programId": "w-a-production",
+    "destinationUrl": "https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle",
+    "fallbackUrl": "https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-23T11:35:58.299Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-full-bucket-music-subverb",
+    "productId": "full-bucket-music-subverb",
+    "programId": "full-bucket-music",
+    "destinationUrl": "https://www.fullbucket.de/music/fbsubverb.html",
+    "fallbackUrl": "https://www.fullbucket.de/music/fbsubverb.html",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-23T11:35:58.424Z",
+    "allowFallback": true
   }
 ]
