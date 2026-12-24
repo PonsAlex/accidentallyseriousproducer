@@ -3144,5 +3144,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-24T12:04:16.993Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-hornet-plugins-rhygenerator-one-mk2",
+    "productId": "hornet-plugins-rhygenerator-one-mk2",
+    "programId": "hornet-plugins",
+    "destinationUrl": "https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/",
+    "fallbackUrl": "https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-24T13:04:17.849Z",
+    "allowFallback": true
   }
 ]

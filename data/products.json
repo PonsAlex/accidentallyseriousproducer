@@ -3199,5 +3199,16 @@
     "status": "active",
     "createdAt": "2026-12-24T12:04:16.993Z",
     "updatedAt": "2026-12-24T12:04:16.993Z"
+  },
+  {
+    "id": "hornet-plugins-rhygenerator-one-mk2",
+    "slug": "hornet-plugins-rhygenerator-one-mk2",
+    "programId": "hornet-plugins",
+    "name": "RhyGenerator One MK2",
+    "category": "plugin",
+    "description": "RhyGenerator One MK2",
+    "status": "active",
+    "createdAt": "2026-12-24T13:04:17.849Z",
+    "updatedAt": "2026-12-24T13:04:17.849Z"
   }
 ]

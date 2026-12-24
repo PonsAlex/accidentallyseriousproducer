@@ -354,5 +354,9 @@
   "omni-omniplugins-ten-new-instruments": {
     "alt": "A collage of ten Omni instrument interfaces on a black background, captioned 'OMNI: TEN NEW INSTRUMENTS // MERRY CHRISTMAS & HAPPY 2027' — Hejnał, Zew, Kwas, Krzem, Klucz, Brzask, Pływ, Wir, Ślizg and Wiatr DX7.",
     "credit": "Omni"
+  },
+  "hornet-rhygenerator-one-mk2": {
+    "alt": "The RhyGenerator One MK2 interface: a dark panel with Pattern reading 'Euclidean · 7 / 16 hits', sixteen step buttons with steps 1, 4, 6, 8, 11, 13 and 15 lit blue; Rhythm with Steps 16, Hits 7, Shift 0, Rate 1/16; MIDI output in Note mode on C3, velocity 100, length 100%; Modulation at 10.0 Hz LFO rate.",
+    "credit": "HoRNet Plugins"
   }
 }
