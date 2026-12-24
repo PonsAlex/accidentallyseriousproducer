@@ -1443,5 +1443,13 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "omni",
+    "name": "Omni",
+    "homepage": "https://omnidaw.com/news/christmas-gift-ten-new-instruments-omni-december-2026",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]
