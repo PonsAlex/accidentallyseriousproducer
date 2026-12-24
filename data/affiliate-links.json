@@ -3133,5 +3133,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-23T15:47:13.238Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-omni-omniplugins-ten-new-instruments",
+    "productId": "omni-omniplugins-ten-new-instruments",
+    "programId": "omni",
+    "destinationUrl": "https://omnidaw.com/news/christmas-gift-ten-new-instruments-omni-december-2026",
+    "fallbackUrl": "https://omnidaw.com/news/christmas-gift-ten-new-instruments-omni-december-2026",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-24T12:04:16.993Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-hornet-plugins-rhygenerator-one-mk2",
+    "productId": "hornet-plugins-rhygenerator-one-mk2",
+    "programId": "hornet-plugins",
+    "destinationUrl": "https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/",
+    "fallbackUrl": "https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-24T13:04:17.849Z",
+    "allowFallback": true
   }
 ]

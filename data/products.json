@@ -3188,5 +3188,27 @@
     "status": "active",
     "createdAt": "2026-12-23T15:47:13.238Z",
     "updatedAt": "2026-12-23T15:47:13.238Z"
+  },
+  {
+    "id": "omni-omniplugins-ten-new-instruments",
+    "slug": "omni-omniplugins-ten-new-instruments",
+    "programId": "omni",
+    "name": "OMNiPlugins — Ten New Instruments",
+    "category": "bundle",
+    "description": "OMNiPlugins — Ten New Instruments",
+    "status": "active",
+    "createdAt": "2026-12-24T12:04:16.993Z",
+    "updatedAt": "2026-12-24T12:04:16.993Z"
+  },
+  {
+    "id": "hornet-plugins-rhygenerator-one-mk2",
+    "slug": "hornet-plugins-rhygenerator-one-mk2",
+    "programId": "hornet-plugins",
+    "name": "RhyGenerator One MK2",
+    "category": "plugin",
+    "description": "RhyGenerator One MK2",
+    "status": "active",
+    "createdAt": "2026-12-24T13:04:17.849Z",
+    "updatedAt": "2026-12-24T13:04:17.849Z"
   }
 ]

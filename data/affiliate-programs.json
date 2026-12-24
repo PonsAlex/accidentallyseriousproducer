@@ -183,7 +183,7 @@
   {
     "id": "hornet-plugins",
     "name": "HoRNet Plugins",
-    "homepage": "https://www.hornetplugins.com/plugins/hornet-stereoview/",
+    "homepage": "https://www.hornetplugins.com/plugins/hornet-rhygenerator-one-mk2/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1440,6 +1440,14 @@
     "id": "w-a-production",
     "name": "W. A. Production",
     "homepage": "https://www.waproduction.com/bundles/view/creative-producer-christmas-bundle",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "omni",
+    "name": "Omni",
+    "homepage": "https://omnidaw.com/news/christmas-gift-ten-new-instruments-omni-december-2026",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
