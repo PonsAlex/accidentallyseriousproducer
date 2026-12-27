@@ -183,7 +183,7 @@ export function renderAuditPage(summary, editorial, { header = "", footer = "" }
   <meta property="og:url" content="${canonical}">
   <meta property="og:site_name" content="${SITE_NAME}">
 
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=2026-12-27">
 
   <script type="application/ld+json">
   {
@@ -387,7 +387,7 @@ ${products}
   <meta property="og:url" content="${canonical}">
   <meta property="og:site_name" content="${SITE_NAME}">
 
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=2026-12-27">
 
   <script type="application/ld+json">
   {
