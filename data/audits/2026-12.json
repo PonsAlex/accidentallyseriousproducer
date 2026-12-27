@@ -1,0 +1,310 @@
+{
+  "slug": "audit-dezembro-26",
+  "month": "2026-12",
+  "date": "2026-12-27",
+  "closesMonth": true,
+  "publication": "Plugin Audit",
+  "source": "ASP Radar",
+  "criteria": [
+    "Innovation",
+    "Technical quality",
+    "Practical usefulness",
+    "Originality",
+    "Relevance to the music production market"
+  ],
+  "classifications": [
+    {
+      "name": "Editor's Pick",
+      "meaning": "An exceptional highlight of the edition"
+    },
+    {
+      "name": "Worth Exploring",
+      "meaning": "Worth trying"
+    },
+    {
+      "name": "Interesting",
+      "meaning": "An interesting proposition, with caveats"
+    },
+    {
+      "name": "Niche",
+      "meaning": "Relevant to a specific audience"
+    },
+    {
+      "name": "Low Impact",
+      "meaning": "Limited differentiation from existing alternatives"
+    }
+  ],
+  "editionVerdict": {
+    "title": "The month that went back to the source",
+    "summary": "December's strongest work prefers the source to the imitation: Jade runs the JD-990's original firmware on emulated custom chips, GForce's OB-EZ is the OB-E engine behind a smaller panel, and u-he's Tyrell Pro carries Diva and Repro modelling into the Tyrell line. The most original ideas come from behaviour rather than tone — a magnetic material that remembers how hard it was pushed, a reverb you walk through room by room, strings and pluckers meeting on a cylinder. It was also the month Omni gave ten instruments away with a free DAW. Fidelity and generosity: a better December than most."
+  },
+  "groups": [
+    {
+      "classification": "Editor's Pick",
+      "products": [
+        {
+          "name": "Jade",
+          "manufacturer": "The Usual Suspects",
+          "recordId": "the-usual-suspects-jade",
+          "radarVerdict": "Fire",
+          "description": "An emulation of the Roland JD-990 that runs the original i87/0 microcontroller firmware, with the five custom chips around it emulated. Open source under the GPL.",
+          "verdict": "The edition's most ambitious act of preservation. Jade runs the JD-990's original firmware instead of approximating its sound — five custom chips emulated, open source, and your own ROM required. That is a very high bar for an emulation to clear."
+        },
+        {
+          "name": "BA-Connect",
+          "manufacturer": "Baby Audio",
+          "recordId": "baby-audio-ba-connect",
+          "radarVerdict": "Fire",
+          "description": "Baby Audio's modular canvas: 51 modules — oscillators, filters, sequencers, the company's effects — that connect like blocks, with a multitrack arrangement view.",
+          "verdict": "A recognisable brand taking a real risk: not another effect but a workspace. The free public beta runs until the official release on 23 February 2027, so the modules will change — the idea is already worth exploring."
+        },
+        {
+          "name": "Magnetic Matter",
+          "manufacturer": "RiverFlux Audio",
+          "recordId": "riverflux-audio-magnetic-matter",
+          "radarVerdict": "Fire",
+          "description": "Saturation modelled on a magnetic material that holds on to how hard it was pushed. Seven knobs, up to eight Prints, 40 presets; free version 0.4.0.",
+          "verdict": "An effect built on behaviour rather than tone: a loud moment changes how the next quiet one comes through, and up to eight Prints let you build that memory into a sound. Free, with no key and no paid tier."
+        },
+        {
+          "name": "OMNiPlugins: Ten New Instruments",
+          "manufacturer": "Omni",
+          "recordId": "omni-omniplugins-ten-new-instruments",
+          "radarVerdict": "Fire",
+          "description": "Ten new instruments for the free Omni DAW — a 16-player brass section, a 32-singer choir that performs your words, an acid bass, an 8-bit arranger and more. Over 500 factory sounds.",
+          "verdict": "Ten instruments, each with a distinct idea, given away with a free DAW for Windows and Linux. Zew's choir singing typed words is the headline; Hejnał writing its own brass harmonies is the one that lingers."
+        }
+      ]
+    },
+    {
+      "classification": "Worth Exploring",
+      "products": [
+        {
+          "name": "Tyrell Pro",
+          "manufacturer": "u-he",
+          "recordId": "u-he-tyrell-pro",
+          "radarVerdict": "Fire",
+          "description": "u-he's analogue-modelled synth on the Tyrell N6 lineage, borrowing Diva and Repro modelling. Public beta 0.9.0 for Windows, macOS and Linux.",
+          "verdict": "A serious synth with Diva and Repro modelling under the hood and the Tyrell line's directness on top. It is a public beta, not freeware: the free beta licence card expires, and then the synth costs €49. Worth the download now."
+        },
+        {
+          "name": "Oberheim OB-EZ",
+          "manufacturer": "GForce Software",
+          "recordId": "gforce-software-oberheim-ob-ez",
+          "radarVerdict": "Fire",
+          "description": "The OB-E engine — GForce's Oberheim 8-Voice emulation built with Tom Oberheim and Marcus Ryle — reduced to a one-screen panel, with two oscillators per voice and over 260 presets.",
+          "verdict": "A smaller OB-E that keeps the engine and loses the routing matrix. Free until 12 January 2027, then a paid product at a price not yet stated — a window worth using."
+        },
+        {
+          "name": "VORLAN",
+          "manufacturer": "AdHd Audio Tools",
+          "recordId": "adhd-audio-tools-vorlan",
+          "radarVerdict": "Fire",
+          "description": "A freeware synth pairing a six-operator FM engine with a granular sampler and a wavetable oscillator: two voices per engine, up to 32 voices, 256 presets, version 1.0.1.",
+          "verdict": "Six-operator FM, granular and wavetable in one instrument, with an eight-slot modulation matrix and 256 presets. Name your price; zero is accepted. Freeware this complete is rare now."
+        },
+        {
+          "name": "KHORLO",
+          "manufacturer": "JAS-I",
+          "recordId": "jas-i-khorlo",
+          "radarVerdict": "Fire",
+          "description": "A physically modelled instrument: eight strings on a cylinder, eight pluckers circling at their own speeds, sounding where they cross.",
+          "verdict": "An instrument whose polyrhythms come from geometry — moving a string around the cylinder changes the rhythm, shortening it changes the pitch. One of the month's most original ideas."
+        },
+        {
+          "name": "Enfilade",
+          "manufacturer": "Phantom Exposure",
+          "recordId": "phantom-exposure-enfilade",
+          "radarVerdict": "Fire",
+          "description": "A reverb built as a route through up to five rooms — plaster, concrete FDN hall, stone vault, an upward glass chapel and a dome — with the tail passing from one to the next.",
+          "verdict": "Version 0.12.2, 101 presets, and one very particular idea followed all the way: the reverb is a path rather than a size. Strange in the best sense."
+        },
+        {
+          "name": "Spectral Gate",
+          "manufacturer": "BLEASS",
+          "recordId": "bleass-spectral-gate",
+          "radarVerdict": "Fire",
+          "description": "A spectral dynamics gate that works frequency by frequency — cleaning hiss, hum and room resonances at low thresholds, turning pads glassy and drums glitched when pushed.",
+          "verdict": "BLEASS covers cleaning, tone shaping and outright spectral reshaping in one plugin, and says it stays completely free. Threshold, Tilt Slope, Sharpness, Mid/Side detection, Freeze, Delta and sidechaining make it a complete tool."
+        },
+        {
+          "name": "MELTDOWN",
+          "manufacturer": "13x Audio",
+          "recordId": "13x-audio-meltdown",
+          "radarVerdict": "Fire",
+          "description": "A saturator built around temperature: heat follows the drive and takes about four seconds to cool, with TUBE, TAPE, IRON, TRANS and FRIED sources.",
+          "verdict": "An original control idea that makes saturation change over a take. 4× oversampling, latency reported to the host, eleven presets — free, no account and no email address."
+        },
+        {
+          "name": "AudioCoach",
+          "manufacturer": "AudioCoach.ai",
+          "recordId": "audiocoach-ai",
+          "radarVerdict": "Fire",
+          "description": "An analysis assistant that listens to a track, explains where the low end is fighting or which bus is crowding the vocal, and offers to mix or master it. Free plan; Core tier €19.99 a month.",
+          "verdict": "Feedback aimed at learning rather than a finished song: it analyses, says what to fix, and leaves the fixing to you. The free plan is a real entry tier, and the not-a-generator stance is the right one for anyone trying to learn."
+        }
+      ]
+    },
+    {
+      "classification": "Interesting",
+      "products": [
+        {
+          "name": "Polyscape Analogue MK2",
+          "manufacturer": "Karanyi Sounds",
+          "recordId": "karanyi-sounds-polyscape-analogue-mk2",
+          "radarVerdict": "Fire",
+          "description": "A vintage-flavoured analogue synth instrument: four modules plus a sub layer, Drive, Dimension, Phaser and the Echoluxe reverb and delay. MK2 rebuilds the engine and browser.",
+          "verdict": "A large-sounding instrument with a rebuilt engine, native Apple Silicon and a new browser. The holiday code makes it free for a limited time — an easy way to find out whether the MK2 belongs in your next track."
+        },
+        {
+          "name": "RhyGenerator One MK2",
+          "manufacturer": "HoRNet Plugins",
+          "recordId": "hornet-rhygenerator-one-mk2",
+          "radarVerdict": "Fire",
+          "description": "A single-track Euclidean MIDI generator: steps and hits, a Shift control, editable Custom patterns, and Note, CC, Arpeggio Up/Down and Chord output modes.",
+          "verdict": "A tidy utility: it generates MIDI, not audio, on one channel and one sequence, free forever rather than as a promotion. Enough to be useful for rhythmic ideas, not a sequencer replacement."
+        },
+        {
+          "name": "SynthMaster 2",
+          "manufacturer": "KV331 Audio",
+          "recordId": "kv331-synthmaster-2",
+          "radarVerdict": "Fire",
+          "description": "The long-running semi-modular synth with virtual-analogue, wavetable, additive, vector and audio-in oscillators, two thousand presets and eleven effect types.",
+          "verdict": "A mature synth with an enormous range. The desktop plugin and universal iOS app are currently $0.00 with $49 struck through, and no end date is published — early is the right position."
+        },
+        {
+          "name": "Woodwinds Suite",
+          "manufacturer": "Bovo",
+          "recordId": "bovo-woodwinds-suite",
+          "radarVerdict": "Fire",
+          "description": "Four physically modelled woodwinds — flute, oboe, B♭ clarinet and bassoon — each a separate plugin, sharing four acoustic spaces.",
+          "verdict": "Not a sample library but a different instrument: modelling gives the winds their own limits and their own life under the hand. An ambitious freeware release with expressive controls."
+        },
+        {
+          "name": "Microcosms",
+          "manufacturer": "Mario Nieto World",
+          "recordId": "mario-nieto-world-microcosms",
+          "radarVerdict": "Fire",
+          "description": "Five generative instruments — Orbits, Genesis, Arbor, Mycelium and Fireflies — for VST3, AU, MIDI FX and a Windows standalone app.",
+          "verdict": "Five small worlds that play themselves, never the same way twice. Free, delivered by email; a charming, genuinely generative idea for ambient work."
+        },
+        {
+          "name": "Loot Bridge",
+          "manufacturer": "Loot Audio",
+          "recordId": "loot-audio-loot-bridge",
+          "radarVerdict": "Fire",
+          "description": "Free plugins that stream a 415,175-sound catalogue inside the DAW, sync to the project tempo and drag lossless WAVs or MIDI to the timeline.",
+          "verdict": "A different answer to the sample-library delivery problem: browse and pull only what you need. The four plugins are free forever, with a guest allowance for streaming."
+        }
+      ]
+    },
+    {
+      "classification": "Niche",
+      "products": [
+        {
+          "name": "Thrift Store FM",
+          "manufacturer": "Lloyd Stellar",
+          "recordId": "lloyd-stellar-thrift-store-fm",
+          "radarVerdict": "Fire",
+          "description": "An emulation of the Yamaha PSS-480 home keyboard: two-operator FM, 28 voices, its presets, panel and drum section. Free on Windows, macOS and Linux.",
+          "verdict": "A loving model of a cheap keyboard whose thinness is the point. Essential if the PSS-480 is your sound; a curiosity for everyone else."
+        },
+        {
+          "name": "bathROOMS",
+          "manufacturer": "Hot Shower Audio",
+          "recordId": "hot-shower-audio-bathrooms",
+          "radarVerdict": "Fire",
+          "description": "A reverb made of five real bathrooms — lavender, parquet, cave, greenhouse and balcony — with position, surface, temp and wash controls and a duck-shaped sidechain ducker.",
+          "verdict": "Specific rather than cute: the controls follow the rooms and the results are distinctive. Pay what you want, down to zero — niche by design."
+        },
+        {
+          "name": "D'Orchestra Strings",
+          "manufacturer": "Fangtooth Instruments",
+          "recordId": "fangtooth-dorchestra",
+          "radarVerdict": "Fire",
+          "description": "Two sampled vintage Crumar Performers with ring modulation, two XY pads, a 24/12 dB filter, delay and a cosmic shimmer reverb — its own engine, not Kontakt.",
+          "verdict": "A 1979 string machine for people who want that specific sound. Free for life with an account and no Kontakt needed; narrow, and well served."
+        },
+        {
+          "name": "CatCan Delay",
+          "manufacturer": "SoundRave",
+          "recordId": "soundrave-catcan-delay",
+          "radarVerdict": "Stash",
+          "description": "A model of the oil-can delay pedal: two playback heads, a continuous echo-to-reverb blend, a bloom control and true stereo.",
+          "verdict": "Soft, unstable and unlike anything else — the oil-can echo is a sound of its own. Free, and sold in a cat-food tin."
+        },
+        {
+          "name": "Subverb",
+          "manufacturer": "Full Bucket Music",
+          "recordId": "full-bucket-music-subverb",
+          "radarVerdict": "Stash",
+          "description": "A crude algorithmic reverb from the ModulAir maker: Predelay, Size, Strain, Damp and Length plus Spread, Mix and Volume, for Windows and macOS.",
+          "verdict": "An offshoot of ModulAir's tiny reverb with a trashy lo-fi character: exactly your thing or not. Free; donations welcome."
+        },
+        {
+          "name": "White 2A & Black 76",
+          "manufacturer": "IK Multimedia",
+          "recordId": "ik-multimedia-tonex-white-2a-black-76",
+          "radarVerdict": "Stash",
+          "description": "Two AmpliTube compressors — the White 2A optical tube levelling amplifier and the Black 76 FET limiting amplifier — from T-RackS algorithms, a free update for TONEX Board and TONEX Rig.",
+          "verdict": "Good compressors with a hardware gate: free only to TONEX Board and TONEX Rig owners. Niche by requirement, and a real gift for the people it is for."
+        }
+      ]
+    },
+    {
+      "classification": "Low Impact",
+      "products": [
+        {
+          "name": "Hammersmith Free",
+          "manufacturer": "Soniccouture",
+          "recordId": "soniccouture-hammersmith-free",
+          "radarVerdict": "Stash",
+          "description": "A Steinway Model D recorded at British Grove Studios: 21 velocity layers, over 2,000 samples, one stereo microphone pair, in the free Kontakt Player.",
+          "verdict": "A proper sampled piano for free, with sensible compromises. Another entry in a crowded field, and it asks for Kontakt Player — worth it if you need an acoustic piano, not a statement."
+        },
+        {
+          "name": "Free Drum & Percussion Bundle",
+          "manufacturer": "Function Loops",
+          "recordId": "function-loops-free-drum-bundle",
+          "radarVerdict": "Stash",
+          "description": "Five former retail drum packs in one download: around a thousand 24-bit WAVs of kicks, snares, hats, percussion, loops and matching bass and melodic one-shots.",
+          "verdict": "A thousand royalty-free drum samples for nothing. Generous, and another pile of one-shots and loops in a market that never runs out of them."
+        },
+        {
+          "name": "Ultimate Producer Bundle",
+          "manufacturer": "Glitchedtones",
+          "recordId": "glitchedtones-ultimate-producer-bundle",
+          "radarVerdict": "Digital Furniture",
+          "description": "Twenty-eight libraries in one download: 1,467 Serum presets, 396 Cthulhu presets, 4,211 loops and 12 GB of loops, one-shots and MIDI.",
+          "verdict": "Most of the value is in playable presets rather than raw material, but twenty-eight libraries is a lot to sort for the two you will use. Another huge bundle in a month of them."
+        },
+        {
+          "name": "StereoView",
+          "manufacturer": "HoRNet Plugins",
+          "recordId": "hornet-plugins-stereoview",
+          "radarVerdict": "Digital Furniture",
+          "description": "A free goniometer and correlation meter with three display modes and a frequency-dependent view of the stereo field.",
+          "verdict": "A useful meter if you are on Intel or Windows: Apple Silicon is not supported, which decides it for a large part of the audience. Metering is a solved category."
+        },
+        {
+          "name": "CROWN CLIP",
+          "manufacturer": "Ashborne Audio",
+          "recordId": "ashborne-audio-crown-clip",
+          "radarVerdict": "Digital Furniture",
+          "description": "A free soft clipper and look-ahead limiter with a LOW END filter that keeps kick and 808 out of the clipper, three characters, 4× oversampling, MATCH and DELTA.",
+          "verdict": "A capable clipper with sensible ideas — the low-end filter and DELTA are genuinely useful — in a category that already has free answers. Worth a look if you have none."
+        },
+        {
+          "name": "Jingle Jazmine",
+          "manufacturer": "Ocean Swift",
+          "recordId": "ocean-swift-jingle-jazmine",
+          "radarVerdict": "Digital Furniture",
+          "description": "A modelled snow-globe instrument — music box, celesta, glass, temple bells and gong — with sixteen presets, running in the free Devocean Player.",
+          "verdict": "A charming Christmas novelty with modelling under the hood, but a seasonal idea with a short season. Free, in a free player."
+        }
+      ]
+    }
+  ],
+  "editorialNote": "These classifications represent a critical editorial assessment of the products featured in the radar, not laboratory testing or independent instrument-by-instrument comparisons. No hands-on testing was carried out for this edition: every judgement is based on the published evidence cited in the radar. Prices, availability, and promotional terms should be verified on the manufacturers' websites.",
+  "tagline": "Plugin Audit — The source, not the approximation."
+}
