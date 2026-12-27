@@ -2502,8 +2502,9 @@ asp-partner-banner {
 .audit-criteria {
   margin: 2.6rem 0;
   padding: 1.2rem 1.4rem;
-  border: 1px solid var(--line, #d8d4cc);
-  background: var(--paper, #f7f4ee);
+  border: 1px solid var(--line, #34343a);
+  background: var(--panel, #1d1d21);
+  color: var(--text, #f4f1ea);
 }
 
 .audit-criteria h2 {
