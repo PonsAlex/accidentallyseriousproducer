@@ -2556,6 +2556,66 @@
       "endsAtDate": null,
       "href": "/go/link-omni-omniplugins-ten-new-instruments",
       "updatedAt": "2026-12-24"
+    },
+    {
+      "recordId": "13x-audio-vocalette",
+      "blockId": "product-review-13x-audio-vocalette",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "13x Audio - VOCALETTE",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-13x-audio-vocalette",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "acustica-audio-rigel",
+      "blockId": "product-review-acustica-audio-rigel",
+      "publishedAt": "2027-01-01",
+      "verdict": "Digital Furniture",
+      "status": "Free",
+      "productName": "Acustica Audio - Rigel",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-acustica-audio-rigel",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "cure-audio-ukg-vol-1",
+      "blockId": "product-review-cure-audio-ukg-vol-1",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Cure Audio - UKG Vol. 1",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-cure-audio-ukg-vol-1",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "izotope-trash",
+      "blockId": "product-review-izotope-trash",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Last Chance",
+      "productName": "iZotope - Trash",
+      "startsAtDate": "2026-12-26",
+      "endsAtDate": "2027-01-03",
+      "href": "/go/link-izotope-trash",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "ocean-swift-pianina-simplistic",
+      "blockId": "product-review-ocean-swift-pianina-simplistic",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Ocean Swift - Pianina Simplistic",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-ocean-swift-pianina-simplistic",
+      "updatedAt": "2027-01-01"
     }
   ]
 }

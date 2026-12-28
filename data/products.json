@@ -3210,5 +3210,60 @@
     "status": "active",
     "createdAt": "2026-12-24T13:04:17.849Z",
     "updatedAt": "2026-12-24T13:04:17.849Z"
+  },
+  {
+    "id": "ocean-swift-pianina-simplistic",
+    "slug": "ocean-swift-pianina-simplistic",
+    "programId": "ocean-swift",
+    "name": "Pianina Simplistic",
+    "category": "plugin",
+    "description": "Pianina Simplistic",
+    "status": "active",
+    "createdAt": "2026-12-28T21:27:22.392Z",
+    "updatedAt": "2026-12-28T21:27:22.392Z"
+  },
+  {
+    "id": "izotope-trash",
+    "slug": "izotope-trash",
+    "programId": "izotope",
+    "name": "Trash",
+    "category": "plugin",
+    "description": "Trash",
+    "status": "active",
+    "createdAt": "2026-12-28T21:27:22.533Z",
+    "updatedAt": "2026-12-28T21:27:22.533Z"
+  },
+  {
+    "id": "13x-audio-vocalette",
+    "slug": "13x-audio-vocalette",
+    "programId": "13x-audio",
+    "name": "VOCALETTE",
+    "category": "plugin",
+    "description": "VOCALETTE",
+    "status": "active",
+    "createdAt": "2026-12-28T21:27:22.658Z",
+    "updatedAt": "2026-12-28T21:27:22.658Z"
+  },
+  {
+    "id": "acustica-audio-rigel",
+    "slug": "acustica-audio-rigel",
+    "programId": "acustica-audio",
+    "name": "Rigel",
+    "category": "plugin",
+    "description": "Rigel",
+    "status": "active",
+    "createdAt": "2026-12-28T21:27:22.861Z",
+    "updatedAt": "2026-12-28T21:27:22.861Z"
+  },
+  {
+    "id": "cure-audio-ukg-vol-1",
+    "slug": "cure-audio-ukg-vol-1",
+    "programId": "cure-audio",
+    "name": "UKG Vol. 1",
+    "category": "sample-pack",
+    "description": "UKG Vol. 1",
+    "status": "active",
+    "createdAt": "2026-12-28T21:27:23.123Z",
+    "updatedAt": "2026-12-28T21:27:23.123Z"
   }
 ]

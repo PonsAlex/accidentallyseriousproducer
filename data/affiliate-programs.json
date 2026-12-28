@@ -63,7 +63,7 @@
   {
     "id": "acustica-audio",
     "name": "Acustica Audio",
-    "homepage": "https://www.acustica-audio.com/shop/products/VISTA",
+    "homepage": "https://www.acustica-audio.com/shop/products/rigel",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -671,7 +671,7 @@
   {
     "id": "13x-audio",
     "name": "13x Audio",
-    "homepage": "https://13x.audio/products/heatwave-mb",
+    "homepage": "https://13x.audio/products/vocalette",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1239,7 +1239,7 @@
   {
     "id": "ocean-swift",
     "name": "Ocean Swift",
-    "homepage": "https://oceanswift.net/product/jingle-jazmine/",
+    "homepage": "https://oceanswift.net/product/pianina-simplistic/",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1448,6 +1448,22 @@
     "id": "omni",
     "name": "Omni",
     "homepage": "https://omnidaw.com/news/christmas-gift-ten-new-instruments-omni-december-2026",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "izotope",
+    "name": "iZotope",
+    "homepage": "https://izotope.jp/jp/news/year-end-sale-2026/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "cure-audio",
+    "name": "Cure Audio",
+    "homepage": "https://cure.audio/products/ukg-vol-1",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
