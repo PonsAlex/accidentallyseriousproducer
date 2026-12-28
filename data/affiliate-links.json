@@ -3155,5 +3155,60 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-24T13:04:17.849Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-ocean-swift-pianina-simplistic",
+    "productId": "ocean-swift-pianina-simplistic",
+    "programId": "ocean-swift",
+    "destinationUrl": "https://oceanswift.net/product/pianina-simplistic/",
+    "fallbackUrl": "https://oceanswift.net/product/pianina-simplistic/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-28T21:27:22.392Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-izotope-trash",
+    "productId": "izotope-trash",
+    "programId": "izotope",
+    "destinationUrl": "https://izotope.jp/jp/news/year-end-sale-2026/",
+    "fallbackUrl": "https://izotope.jp/jp/news/year-end-sale-2026/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-28T21:27:22.533Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-13x-audio-vocalette",
+    "productId": "13x-audio-vocalette",
+    "programId": "13x-audio",
+    "destinationUrl": "https://13x.audio/products/vocalette",
+    "fallbackUrl": "https://13x.audio/products/vocalette",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-28T21:27:22.658Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-acustica-audio-rigel",
+    "productId": "acustica-audio-rigel",
+    "programId": "acustica-audio",
+    "destinationUrl": "https://www.acustica-audio.com/shop/products/rigel",
+    "fallbackUrl": "https://www.acustica-audio.com/shop/products/rigel",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-28T21:27:22.861Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-cure-audio-ukg-vol-1",
+    "productId": "cure-audio-ukg-vol-1",
+    "programId": "cure-audio",
+    "destinationUrl": "https://cure.audio/products/ukg-vol-1",
+    "fallbackUrl": "https://cure.audio/products/ukg-vol-1",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-28T21:27:23.123Z",
+    "allowFallback": true
   }
 ]

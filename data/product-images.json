@@ -358,5 +358,25 @@
   "hornet-rhygenerator-one-mk2": {
     "alt": "The RhyGenerator One MK2 interface: a dark panel with Pattern reading 'Euclidean · 7 / 16 hits', sixteen step buttons with steps 1, 4, 6, 8, 11, 13 and 15 lit blue; Rhythm with Steps 16, Hits 7, Shift 0, Rate 1/16; MIDI output in Note mode on C3, velocity 100, length 100%; Modulation at 10.0 Hz LFO rate.",
     "credit": "HoRNet Plugins"
+  },
+  "ocean-swift-pianina-simplistic": {
+    "alt": "The Pianina Simplistic interface: brushed-metal panels on a dark background — Tine selected under Character, Bright 24%, Grit 6%, Bark 88%, Bark Time 500ms, Dynamics 28.0dB, Touch 50%, Chorus Dimension Mode 2, Volume 47%; Decay 7.00s, Key Track 60%, Damper 260ms, Symmetry 35%, Drive 45%, Hammer 20%, Hammer Tone 50%, Thump 15%, Age 15%, Tone 0%.",
+    "credit": "Ocean Swift"
+  },
+  "izotope-trash": {
+    "alt": "The iZotope Trash interface: a spectrum display across the top, the Trash drive knob, Tilt and Mix, two central display panels labelled Amp Drainer / Cactus and Allston 2x10 / Fishbowl, and a Convolve section above the Envelope, Filter and input/output gain controls.",
+    "credit": "iZotope"
+  },
+  "13x-audio-vocalette": {
+    "alt": "The VOCALETTE interface: a pitch-and-time editor with a vocal shown as pink notes on a piano-roll grid, the lyric 'row, row, your boat gently down in the stream' beneath them, a Stack list (Lead, Double, Harmony), Note controls such as Correct −9 c, Target E4, Drift 100%, Confidence 79%, and a macro row with Tighten 70%, Outliers 25 c, Phrase Ends KEEP, Vibrato 60 c, Breaths −4.0 dB, Align 80% and Harmony 80%.",
+    "credit": "13x Audio"
+  },
+  "acustica-audio-rigel": {
+    "alt": "The Rigel interface: a 1/3-octave spectrum view from 20 Hz to 20 kHz with orange bars, peak and RMS meters reading L −4.6 and R −8.1 dBFS, and controls for channel, mode and meter under the Spectrum, Level and Vector tabs.",
+    "credit": "Acustica Audio"
+  },
+  "cure-audio-ukg-vol-1": {
+    "alt": "The UKG Vol. 1 cover: a yellow sample-pack box with black fluid shapes and the text 'UKG Vol. 1 Sample Pack'.",
+    "credit": "Cure Audio"
   }
 }
