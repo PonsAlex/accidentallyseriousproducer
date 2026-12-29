@@ -951,7 +951,7 @@
   {
     "id": "safari-audio",
     "name": "Safari Audio",
-    "homepage": "https://safariaudio.com/products/gorilla-drive-vst-plugin",
+    "homepage": "https://safariaudio.com/products/the-camel-strip-wildin-channel-strip",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1031,7 +1031,7 @@
   {
     "id": "push-and-groove",
     "name": "Push and Groove",
-    "homepage": "https://pushandgroove.com/ixbus-core/",
+    "homepage": "https://payhip.com/b/UbxaE",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1054,8 +1054,8 @@
   },
   {
     "id": "semedo",
-    "name": "semedo",
-    "homepage": "https://ko-fi.com/s/0db7a0cf81",
+    "name": "Semedo",
+    "homepage": "https://ko-fi.com/s/3df01c5ce6",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1464,6 +1464,46 @@
     "id": "cure-audio",
     "name": "Cure Audio",
     "homepage": "https://cure.audio/products/ukg-vol-1",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "vsynths",
+    "name": "Vsynths",
+    "homepage": "https://vsynths.store/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "opal-studios",
+    "name": "Opal Studios",
+    "homepage": "https://opalstudios.gumroad.com/l/lumimorph",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "jack-miele-productions",
+    "name": "Jack Miele Productions",
+    "homepage": "https://jackmiele.com/session-drums/",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "production-music-live",
+    "name": "Production Music Live",
+    "homepage": "https://www.productionmusiclive.com/pages/free-downloads?confirmed=1&freebie=pml-tommi",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "abletunes",
+    "name": "abletunes",
+    "homepage": "https://www.youtube.com/playlist?list=PLcW9_2rfqfAM",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
