@@ -2570,6 +2570,18 @@
       "updatedAt": "2027-01-01"
     },
     {
+      "recordId": "abletunes-mixing-mastering-house-music",
+      "blockId": "product-review-abletunes-mixing-mastering-house-music",
+      "publishedAt": "2027-01-01",
+      "verdict": "Digital Furniture",
+      "status": "Free",
+      "productName": "abletunes - Mixing & Mastering House Music in Ableton Live",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-abletunes-mixing-mastering-house-music-in-ableton-live",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "recordId": "acustica-audio-rigel",
       "blockId": "product-review-acustica-audio-rigel",
       "publishedAt": "2027-01-01",
@@ -2606,6 +2618,18 @@
       "updatedAt": "2027-01-01"
     },
     {
+      "recordId": "jack-miele-session-drums",
+      "blockId": "product-review-jack-miele-session-drums",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Jack Miele Productions - JMP Session Drums",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-jack-miele-productions-jmp-session-drums",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "recordId": "ocean-swift-pianina-simplistic",
       "blockId": "product-review-ocean-swift-pianina-simplistic",
       "publishedAt": "2027-01-01",
@@ -2615,6 +2639,78 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-ocean-swift-pianina-simplistic",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "opal-studios-lumimorph",
+      "blockId": "product-review-opal-studios-lumimorph",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Opal Studios - LumiMorph",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-opal-studios-lumimorph",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "production-music-live-tommi",
+      "blockId": "product-review-production-music-live-tommi",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Production Music Live - Tommi",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-production-music-live-tommi",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "push-and-groove-modulast",
+      "blockId": "product-review-push-and-groove-modulast",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Push and Groove - MODULAST",
+      "startsAtDate": null,
+      "endsAtDate": "2027-01-10",
+      "href": "/go/link-push-and-groove-modulast",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "safari-audio-the-camel-strip",
+      "blockId": "product-review-safari-audio-the-camel-strip",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Safari Audio - The Camel Strip",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-safari-audio-the-camel-strip-wildin-channel-strip",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "semedo-fire-eq4d",
+      "blockId": "product-review-semedo-fire-eq4d",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Semedo - Fire EQ4D",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-semedo-fire-eq4d",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "vsynths",
+      "blockId": "product-review-vsynths",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Vsynths - twelve classic synths in one app",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-vsynths-vsynths",
       "updatedAt": "2027-01-01"
     }
   ]

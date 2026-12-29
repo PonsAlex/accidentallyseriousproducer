@@ -3265,5 +3265,93 @@
     "status": "active",
     "createdAt": "2026-12-28T21:27:23.123Z",
     "updatedAt": "2026-12-28T21:27:23.123Z"
+  },
+  {
+    "id": "semedo-fire-eq4d",
+    "slug": "semedo-fire-eq4d",
+    "programId": "semedo",
+    "name": "Fire EQ4D",
+    "category": "plugin",
+    "description": "Fire EQ4D",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:54.954Z",
+    "updatedAt": "2026-12-29T22:23:54.954Z"
+  },
+  {
+    "id": "vsynths-vsynths",
+    "slug": "vsynths-vsynths",
+    "programId": "vsynths",
+    "name": "Vsynths",
+    "category": "bundle",
+    "description": "Vsynths",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:55.104Z",
+    "updatedAt": "2026-12-29T22:23:55.104Z"
+  },
+  {
+    "id": "opal-studios-lumimorph",
+    "slug": "opal-studios-lumimorph",
+    "programId": "opal-studios",
+    "name": "LumiMorph",
+    "category": "plugin",
+    "description": "LumiMorph",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:55.245Z",
+    "updatedAt": "2026-12-29T22:23:55.245Z"
+  },
+  {
+    "id": "safari-audio-the-camel-strip-wildin-channel-strip",
+    "slug": "safari-audio-the-camel-strip-wildin-channel-strip",
+    "programId": "safari-audio",
+    "name": "The Camel Strip - Wildin Channel Strip",
+    "category": "plugin",
+    "description": "The Camel Strip - Wildin Channel Strip",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:55.397Z",
+    "updatedAt": "2026-12-29T22:23:55.397Z"
+  },
+  {
+    "id": "jack-miele-productions-jmp-session-drums",
+    "slug": "jack-miele-productions-jmp-session-drums",
+    "programId": "jack-miele-productions",
+    "name": "JMP Session Drums",
+    "category": "sample-pack",
+    "description": "JMP Session Drums",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:55.559Z",
+    "updatedAt": "2026-12-29T22:23:55.559Z"
+  },
+  {
+    "id": "production-music-live-tommi",
+    "slug": "production-music-live-tommi",
+    "programId": "production-music-live",
+    "name": "Tommi",
+    "category": "preset-pack",
+    "description": "Tommi",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:55.708Z",
+    "updatedAt": "2026-12-29T22:23:55.708Z"
+  },
+  {
+    "id": "abletunes-mixing-mastering-house-music-in-ableton-live",
+    "slug": "abletunes-mixing-mastering-house-music-in-ableton-live",
+    "programId": "abletunes",
+    "name": "Mixing & Mastering House Music in Ableton Live",
+    "category": "course",
+    "description": "Mixing & Mastering House Music in Ableton Live",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:55.857Z",
+    "updatedAt": "2026-12-29T22:23:55.857Z"
+  },
+  {
+    "id": "push-and-groove-modulast",
+    "slug": "push-and-groove-modulast",
+    "programId": "push-and-groove",
+    "name": "MODULAST",
+    "category": "plugin",
+    "description": "MODULAST",
+    "status": "active",
+    "createdAt": "2026-12-29T22:23:56.013Z",
+    "updatedAt": "2026-12-29T22:23:56.013Z"
   }
 ]

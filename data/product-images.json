@@ -378,5 +378,37 @@
   "cure-audio-ukg-vol-1": {
     "alt": "The UKG Vol. 1 cover: a yellow sample-pack box with black fluid shapes and the text 'UKG Vol. 1 Sample Pack'.",
     "credit": "Cure Audio"
+  },
+  "semedo-fire-eq4d": {
+    "alt": "The SEMEDO FIRE EQ4D interface: a dark equalizer panel with a colourful spectrum drawing many split EQ bands and an orange ATTACK node; the Band 2 strip shows Bell, Stereo, Standard, 58.0 Hz, +3.00 dB and Q 1.000. A sidebar lists Smart Profiles such as Lead Vocal - Female and Lead Vocal - Male.",
+    "credit": "Semedo"
+  },
+  "vsynths": {
+    "alt": "Three Vsynths instruments on a black background: the hardware-style J106 panel, the wooden-cheeked MD with its oscillators, mixer and filter, and the dark Spice panel with its glowing orange circle.",
+    "credit": "Vsynths"
+  },
+  "opal-studios-lumimorph": {
+    "alt": "The LumiMorph interface on a dark navy background: a glowing blue diamond pad labelled CHORUS, FLANGER, TREMOLO and PHASER at its corners, with a cyan dot in the centre; the text reads 'LumiMorph made by Opal' and 'Blendable effects plugin'.",
+    "credit": "Opal Studios"
+  },
+  "safari-audio-the-camel-strip": {
+    "alt": "The Camel Strip interface on a weathered hardware panel: PREAMP with gain, pan, pad and trim; an EQ with high, high-mid, low-mid and low bands; a DYNAMICS panel with compressor, transient and gate controls; a white frequency-spectrum display and a gain reduction meter.",
+    "credit": "Safari Audio"
+  },
+  "jack-miele-session-drums": {
+    "alt": "The JMP Session Drums cover reading 'Session Drums — Jack Miele Productions — The Studios Of New Orleans', beside a VU meter graphic, with a man looking down over a large mixing console.",
+    "credit": "Jack Miele Productions"
+  },
+  "production-music-live-tommi": {
+    "alt": "The Tommi cover: a dark green box reading 'TOMMI — Tom & Groove Creator by Yannek Maunz', with a preview of the Max for Live device showing its tom grid and GET MIDI / GET AUDIO buttons.",
+    "credit": "Production Music Live"
+  },
+  "abletunes-mixing-mastering-house-music": {
+    "alt": "The course thumbnail: 'FREE COURSE / 6 HOURS — MIXING & MASTERING HOUSE MUSIC in Ableton Live with Guido Werner', beside an Ableton Live arrangement and an EQ screenshot.",
+    "credit": "abletunes"
+  },
+  "push-and-groove-modulast": {
+    "alt": "The MODULAST interface: a hardware-style modular synthesizer with bamboo plants on the left, knotwork panels, patch cables in pink, yellow, blue and green, modules including CLK-2, SEQ-2, WAV-1, LPG-1, VCF-1, MIX-1, RAMUS, GHO-2 and DLY-2, and Push and Groove branding.",
+    "credit": "Push and Groove"
   }
 }

@@ -3210,5 +3210,93 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-28T21:27:23.123Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-semedo-fire-eq4d",
+    "productId": "semedo-fire-eq4d",
+    "programId": "semedo",
+    "destinationUrl": "https://ko-fi.com/s/3df01c5ce6",
+    "fallbackUrl": "https://ko-fi.com/s/3df01c5ce6",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:54.954Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-vsynths-vsynths",
+    "productId": "vsynths-vsynths",
+    "programId": "vsynths",
+    "destinationUrl": "https://vsynths.store/",
+    "fallbackUrl": "https://vsynths.store/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:55.104Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-opal-studios-lumimorph",
+    "productId": "opal-studios-lumimorph",
+    "programId": "opal-studios",
+    "destinationUrl": "https://opalstudios.gumroad.com/l/lumimorph",
+    "fallbackUrl": "https://opalstudios.gumroad.com/l/lumimorph",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:55.245Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-safari-audio-the-camel-strip-wildin-channel-strip",
+    "productId": "safari-audio-the-camel-strip-wildin-channel-strip",
+    "programId": "safari-audio",
+    "destinationUrl": "https://safariaudio.com/products/the-camel-strip-wildin-channel-strip",
+    "fallbackUrl": "https://safariaudio.com/products/the-camel-strip-wildin-channel-strip",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:55.397Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-jack-miele-productions-jmp-session-drums",
+    "productId": "jack-miele-productions-jmp-session-drums",
+    "programId": "jack-miele-productions",
+    "destinationUrl": "https://jackmiele.com/session-drums/",
+    "fallbackUrl": "https://jackmiele.com/session-drums/",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:55.559Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-production-music-live-tommi",
+    "productId": "production-music-live-tommi",
+    "programId": "production-music-live",
+    "destinationUrl": "https://www.productionmusiclive.com/pages/free-downloads?confirmed=1&freebie=pml-tommi",
+    "fallbackUrl": "https://www.productionmusiclive.com/pages/free-downloads?confirmed=1&freebie=pml-tommi",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:55.708Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-abletunes-mixing-mastering-house-music-in-ableton-live",
+    "productId": "abletunes-mixing-mastering-house-music-in-ableton-live",
+    "programId": "abletunes",
+    "destinationUrl": "https://www.youtube.com/playlist?list=PLcW9_2rfqfAM",
+    "fallbackUrl": "https://www.youtube.com/playlist?list=PLcW9_2rfqfAM",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:55.857Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-push-and-groove-modulast",
+    "productId": "push-and-groove-modulast",
+    "programId": "push-and-groove",
+    "destinationUrl": "https://payhip.com/b/UbxaE",
+    "fallbackUrl": "https://payhip.com/b/UbxaE",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-29T22:23:56.013Z",
+    "allowFallback": true
   }
 ]
