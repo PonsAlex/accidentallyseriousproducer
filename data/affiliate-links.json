@@ -3298,5 +3298,16 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-29T22:23:56.013Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-the-usual-suspects-bluegiant",
+    "productId": "the-usual-suspects-bluegiant",
+    "programId": "the-usual-suspects",
+    "destinationUrl": "https://theusualsuspects.io/downloads/bluegiant",
+    "fallbackUrl": "https://theusualsuspects.io/downloads/bluegiant",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-30T22:50:36.529Z",
+    "allowFallback": true
   }
 ]

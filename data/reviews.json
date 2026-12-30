@@ -2702,6 +2702,18 @@
       "updatedAt": "2027-01-01"
     },
     {
+      "recordId": "the-usual-suspects-bluegiant",
+      "blockId": "product-review-the-usual-suspects-bluegiant",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "The Usual Suspects - BlueGiant",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-the-usual-suspects-bluegiant",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "recordId": "vsynths",
       "blockId": "product-review-vsynths",
       "publishedAt": "2027-01-01",
