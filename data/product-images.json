@@ -410,5 +410,9 @@
   "push-and-groove-modulast": {
     "alt": "The MODULAST interface: a hardware-style modular synthesizer with bamboo plants on the left, knotwork panels, patch cables in pink, yellow, blue and green, modules including CLK-2, SEQ-2, WAV-1, LPG-1, VCF-1, MIX-1, RAMUS, GHO-2 and DLY-2, and Push and Groove branding.",
     "credit": "Push and Groove"
+  },
+  "the-usual-suspects-bluegiant": {
+    "alt": "The BlueGiant interface, a dense blue Supernova II-style control panel: sections for Arp, Voice, Effects, Oscillators, Filter, LFOs, Envelopes, Modulators and Output, full of knobs and small numeric displays. The header reads BLUE GIANT by The Usual Suspects, UnitSyn, Prog A000.",
+    "credit": "The Usual Suspects"
   }
 }

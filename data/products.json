@@ -3353,5 +3353,16 @@
     "status": "active",
     "createdAt": "2026-12-29T22:23:56.013Z",
     "updatedAt": "2026-12-29T22:23:56.013Z"
+  },
+  {
+    "id": "the-usual-suspects-bluegiant",
+    "slug": "the-usual-suspects-bluegiant",
+    "programId": "the-usual-suspects",
+    "name": "BlueGiant",
+    "category": "plugin",
+    "description": "BlueGiant",
+    "status": "active",
+    "createdAt": "2026-12-30T22:50:36.529Z",
+    "updatedAt": "2026-12-30T22:50:36.529Z"
   }
 ]
