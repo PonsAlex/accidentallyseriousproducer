@@ -3309,5 +3309,49 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-30T22:50:36.529Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-sanner-audio-productions-trommler-t1",
+    "productId": "sanner-audio-productions-trommler-t1",
+    "programId": "sanner-audio-productions",
+    "destinationUrl": "https://knocco.com/en/trommler-t1.html",
+    "fallbackUrl": "https://knocco.com/en/trommler-t1.html",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-31T20:17:07.324Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-13x-audio-zgr",
+    "productId": "13x-audio-zgr",
+    "programId": "13x-audio",
+    "destinationUrl": "https://13x.audio/beta",
+    "fallbackUrl": "https://13x.audio/beta",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-31T20:17:07.482Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-bhavdeep-ghai-omenzynth",
+    "productId": "bhavdeep-ghai-omenzynth",
+    "programId": "bhavdeep-ghai",
+    "destinationUrl": "https://bhavdeepghai.gumroad.com/l/omenzynth",
+    "fallbackUrl": "https://bhavdeepghai.gumroad.com/l/omenzynth",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-31T20:17:07.627Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-producer-lab-wildkeys",
+    "productId": "producer-lab-wildkeys",
+    "programId": "producer-lab",
+    "destinationUrl": "https://www.producerlab.net/pages/wildkeys",
+    "fallbackUrl": "https://www.producerlab.net/pages/wildkeys",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2026-12-31T20:17:07.770Z",
+    "allowFallback": true
   }
 ]

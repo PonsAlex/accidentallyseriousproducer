@@ -414,5 +414,21 @@
   "the-usual-suspects-bluegiant": {
     "alt": "The BlueGiant interface, a dense blue Supernova II-style control panel: sections for Arp, Voice, Effects, Oscillators, Filter, LFOs, Envelopes, Modulators and Output, full of knobs and small numeric displays. The header reads BLUE GIANT by The Usual Suspects, UnitSyn, Prog A000.",
     "credit": "The Usual Suspects"
+  },
+  "sanner-audio-trommler-t1": {
+    "alt": "The Trommler T1 interface: a dark drum machine with a waveform display reading 'BD Synth: Kick', analogue oscillator and pitch/filter envelopes, a 24-pad grid of drum and percussion pads (BD, SD, CH, OH, LT, MT, PH, RD, CY and more), a 16-step sequence strip with pattern A9 and step length 32, an Effects Matrix (delay, reverb, distortion, bitcrusher, modulation), a multiband EQ and compressor, and a master bus.",
+    "credit": "Sanner Audio Productions"
+  },
+  "13x-audio-zgr": {
+    "alt": "The ZGR cover for sound ZGR 010 Square One: a black-and-purple card with the title in white, a black geometric spiral on purple, and five values below — Tone 15, Decay 49, Echo 67, Width 50, Drive 25. A pink button reads PRINT PUBLISH, and arrows point to BROWSE and B-SIDE.",
+    "credit": "13x Audio"
+  },
+  "bhavdeep-ghai-omenzynth": {
+    "alt": "The Omenzynth interface headed 'Synth page: oscillators, filters, envelopes and LFOs': the Osc A panel with a wavetable display reading Saw, the Sub oscillator, an envelope graph, envelope and LFO selects, and Filter 1 and Filter 2 above an on-screen keyboard. The preset shown is Supersaw Regatta.",
+    "credit": "Bhavdeep Ghai"
+  },
+  "producer-lab-wildkeys": {
+    "alt": "Wildkeys artwork: a vintage electric piano on chrome legs, a reel-to-reel tape recorder on a tree stump and a white upright piano with a bench, standing in a sunlit meadow with trees behind.",
+    "credit": "Producer Lab"
   }
 }
