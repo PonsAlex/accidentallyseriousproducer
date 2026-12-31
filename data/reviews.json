@@ -2570,6 +2570,18 @@
       "updatedAt": "2027-01-01"
     },
     {
+      "recordId": "13x-audio-zgr",
+      "blockId": "product-review-13x-audio-zgr",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "13x Audio - ZGR",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-13x-audio-zgr",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "recordId": "abletunes-mixing-mastering-house-music",
       "blockId": "product-review-abletunes-mixing-mastering-house-music",
       "publishedAt": "2027-01-01",
@@ -2591,6 +2603,18 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-acustica-audio-rigel",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "bhavdeep-ghai-omenzynth",
+      "blockId": "product-review-bhavdeep-ghai-omenzynth",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Bhavdeep Ghai - Omenzynth",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-bhavdeep-ghai-omenzynth",
       "updatedAt": "2027-01-01"
     },
     {
@@ -2654,6 +2678,18 @@
       "updatedAt": "2027-01-01"
     },
     {
+      "recordId": "producer-lab-wildkeys",
+      "blockId": "product-review-producer-lab-wildkeys",
+      "publishedAt": "2027-01-01",
+      "verdict": "Stash",
+      "status": "Free",
+      "productName": "Producer Lab - Wildkeys",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-producer-lab-wildkeys",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "recordId": "production-music-live-tommi",
       "blockId": "product-review-production-music-live-tommi",
       "publishedAt": "2027-01-01",
@@ -2687,6 +2723,18 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-safari-audio-the-camel-strip-wildin-channel-strip",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "sanner-audio-trommler-t1",
+      "blockId": "product-review-sanner-audio-trommler-t1",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "Sanner Audio - Trommler T1",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-sanner-audio-productions-trommler-t1",
       "updatedAt": "2027-01-01"
     },
     {

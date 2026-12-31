@@ -3364,5 +3364,49 @@
     "status": "active",
     "createdAt": "2026-12-30T22:50:36.529Z",
     "updatedAt": "2026-12-30T22:50:36.529Z"
+  },
+  {
+    "id": "sanner-audio-productions-trommler-t1",
+    "slug": "sanner-audio-productions-trommler-t1",
+    "programId": "sanner-audio-productions",
+    "name": "Trommler T1",
+    "category": "plugin",
+    "description": "Trommler T1",
+    "status": "active",
+    "createdAt": "2026-12-31T20:17:07.324Z",
+    "updatedAt": "2026-12-31T20:17:07.324Z"
+  },
+  {
+    "id": "13x-audio-zgr",
+    "slug": "13x-audio-zgr",
+    "programId": "13x-audio",
+    "name": "ZGR",
+    "category": "plugin",
+    "description": "ZGR",
+    "status": "active",
+    "createdAt": "2026-12-31T20:17:07.482Z",
+    "updatedAt": "2026-12-31T20:17:07.482Z"
+  },
+  {
+    "id": "bhavdeep-ghai-omenzynth",
+    "slug": "bhavdeep-ghai-omenzynth",
+    "programId": "bhavdeep-ghai",
+    "name": "Omenzynth",
+    "category": "plugin",
+    "description": "Omenzynth",
+    "status": "active",
+    "createdAt": "2026-12-31T20:17:07.627Z",
+    "updatedAt": "2026-12-31T20:17:07.627Z"
+  },
+  {
+    "id": "producer-lab-wildkeys",
+    "slug": "producer-lab-wildkeys",
+    "programId": "producer-lab",
+    "name": "Wildkeys",
+    "category": "plugin",
+    "description": "Wildkeys",
+    "status": "active",
+    "createdAt": "2026-12-31T20:17:07.770Z",
+    "updatedAt": "2026-12-31T20:17:07.770Z"
   }
 ]

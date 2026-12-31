@@ -671,7 +671,7 @@
   {
     "id": "13x-audio",
     "name": "13x Audio",
-    "homepage": "https://13x.audio/products/vocalette",
+    "homepage": "https://13x.audio/beta",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
@@ -1504,6 +1504,30 @@
     "id": "abletunes",
     "name": "abletunes",
     "homepage": "https://www.youtube.com/playlist?list=PLcW9_2rfqfAM",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "sanner-audio-productions",
+    "name": "Sanner Audio Productions",
+    "homepage": "https://knocco.com/en/trommler-t1.html",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "bhavdeep-ghai",
+    "name": "Bhavdeep Ghai",
+    "homepage": "https://bhavdeepghai.gumroad.com/l/omenzynth",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "producer-lab",
+    "name": "Producer Lab",
+    "homepage": "https://www.producerlab.net/pages/wildkeys",
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
