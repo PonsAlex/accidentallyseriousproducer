@@ -1531,5 +1531,21 @@
     "affiliateDisclosureRequired": true,
     "paidTrafficAllowed": false,
     "status": "active"
+  },
+  {
+    "id": "mpesynth",
+    "name": "MPESYNTH",
+    "homepage": "https://www.mpesynth.com/pressling",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
+  },
+  {
+    "id": "cold-iron-circuitworks",
+    "name": "Cold Iron Circuitworks",
+    "homepage": "https://www.audioloom.com/cold-iron-circuitworks/anachrosphere",
+    "affiliateDisclosureRequired": true,
+    "paidTrafficAllowed": false,
+    "status": "active"
   }
 ]

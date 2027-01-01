@@ -430,5 +430,13 @@
   "producer-lab-wildkeys": {
     "alt": "Wildkeys artwork: a vintage electric piano on chrome legs, a reel-to-reel tape recorder on a tree stump and a white upright piano with a bench, standing in a sunlit meadow with trees behind.",
     "credit": "Producer Lab"
+  },
+  "mpesynth-pressling": {
+    "alt": "The Pressling interface showing the preset Tin Carousel from the 'Celesta · Music box · bells' bank: RESPONDS TO Press, Glide and Timbre buttons, Listen 1–3, a C1–C6 ruler, and four Macros — Space 10%, Echo 3%, Chorus −0.94, Width 200%. Version 0.184.3 appears at the top right.",
+    "credit": "MPESYNTH"
+  },
+  "cold-iron-circuitworks-anachrosphere": {
+    "alt": "The Anachrosphere interface: a dark wood panel with brass handles, the Cold Iron Circuitworks crest, a golden frequency scale from 20 Hz to 20 kHz and five knobs labelled ORDER, APERTURE, ATTUNEMENT, DENSITY and ENTROPY.",
+    "credit": "Cold Iron Circuitworks"
   }
 }

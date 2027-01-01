@@ -2618,6 +2618,18 @@
       "updatedAt": "2027-01-01"
     },
     {
+      "recordId": "cold-iron-circuitworks-anachrosphere",
+      "blockId": "product-review-cold-iron-circuitworks-anachrosphere",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Last Chance",
+      "productName": "Cold Iron Circuitworks - Anachrosphere",
+      "startsAtDate": null,
+      "endsAtDate": "2027-01-02",
+      "href": "/go/link-cold-iron-circuitworks-anachrosphere",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "recordId": "cure-audio-ukg-vol-1",
       "blockId": "product-review-cure-audio-ukg-vol-1",
       "publishedAt": "2027-01-01",
@@ -2651,6 +2663,18 @@
       "startsAtDate": null,
       "endsAtDate": null,
       "href": "/go/link-jack-miele-productions-jmp-session-drums",
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "recordId": "mpesynth-pressling",
+      "blockId": "product-review-mpesynth-pressling",
+      "publishedAt": "2027-01-01",
+      "verdict": "Fire",
+      "status": "Free",
+      "productName": "MPESYNTH - Pressling",
+      "startsAtDate": null,
+      "endsAtDate": null,
+      "href": "/go/link-mpesynth-pressling",
       "updatedAt": "2027-01-01"
     },
     {

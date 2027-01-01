@@ -3353,5 +3353,27 @@
     "requiresReview": false,
     "lastVerifiedAt": "2026-12-31T20:17:07.770Z",
     "allowFallback": true
+  },
+  {
+    "id": "link-mpesynth-pressling",
+    "productId": "mpesynth-pressling",
+    "programId": "mpesynth",
+    "destinationUrl": "https://www.mpesynth.com/pressling",
+    "fallbackUrl": "https://www.mpesynth.com/pressling",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2027-01-01T22:48:10.971Z",
+    "allowFallback": true
+  },
+  {
+    "id": "link-cold-iron-circuitworks-anachrosphere",
+    "productId": "cold-iron-circuitworks-anachrosphere",
+    "programId": "cold-iron-circuitworks",
+    "destinationUrl": "https://www.audioloom.com/cold-iron-circuitworks/anachrosphere",
+    "fallbackUrl": "https://www.audioloom.com/cold-iron-circuitworks/anachrosphere",
+    "status": "active",
+    "requiresReview": false,
+    "lastVerifiedAt": "2027-01-01T22:48:11.175Z",
+    "allowFallback": true
   }
 ]
