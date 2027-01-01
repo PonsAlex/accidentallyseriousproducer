@@ -3408,5 +3408,27 @@
     "status": "active",
     "createdAt": "2026-12-31T20:17:07.770Z",
     "updatedAt": "2026-12-31T20:17:07.770Z"
+  },
+  {
+    "id": "mpesynth-pressling",
+    "slug": "mpesynth-pressling",
+    "programId": "mpesynth",
+    "name": "Pressling",
+    "category": "plugin",
+    "description": "Pressling",
+    "status": "active",
+    "createdAt": "2027-01-01T22:48:10.971Z",
+    "updatedAt": "2027-01-01T22:48:10.971Z"
+  },
+  {
+    "id": "cold-iron-circuitworks-anachrosphere",
+    "slug": "cold-iron-circuitworks-anachrosphere",
+    "programId": "cold-iron-circuitworks",
+    "name": "Anachrosphere",
+    "category": "plugin",
+    "description": "Anachrosphere",
+    "status": "active",
+    "createdAt": "2027-01-01T22:48:11.175Z",
+    "updatedAt": "2027-01-01T22:48:11.175Z"
   }
 ]
